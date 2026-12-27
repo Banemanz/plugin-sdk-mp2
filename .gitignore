@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.dll
+*.exe
+*.asi
+*.ras
+*.obj
+*.pdb
+*.zip
+build/
