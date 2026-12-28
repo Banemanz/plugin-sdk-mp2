@@ -47,3 +47,9 @@ for name,symbol,r,p in rows:
     assert export_rva(pe,symbol)==rva,(name,symbol)
     assert struct.unpack_from('<I',pe.b,pe.off(rva))[0]==int(p,16),(name,symbol)
 print("PASS scene lists, native slots, dynamic object vtable, lifecycle sites and 26 named exports")
+
+# Native hierarchy and bounds dispatch; verified original Steam instructions.
+for r,h in [(0x3a54,'8b8f0001000085c97405'),(0x3a73,'8b870001000085c07423'),(0x2dc3,'8b8600010000'),(0x2e1a,'898600010000'),(0x2c13,'8b16ff5238'),(0x2c18,'d986cc000000')]:
+    check(e,r,h)
+check(g,0xc5e00,'518b89c00200008b01ff5028d91c24d9042459c3')
+print('PASS parent transform/attachment, dirty radius update and display radius virtual dispatch')
