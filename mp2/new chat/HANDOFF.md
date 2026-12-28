@@ -7,3 +7,7 @@ See [scene/light and weather research](../research/SCENE_LIGHTS_AND_PROPS.md). N
 
 ## v0.16 hierarchy continuation
 NoirFX v0.15 visual F9 confirmation establishes visible world-shader replacement, not shadow success. Runtime recorded zero depth casts despite 635566 dynamic-object returns. Native parent field +0x100, world matrix +0x68 and radius getter/recalculation slots +0x28/+0x38 independently verified. See scene_lights.hpp and research/SCENE_LIGHTS_AND_PROPS.md. v0.16 follows a live mesh's bounded ancestor chain and queries the original display radius, also adding immediate UP depth replay for identified props. No in-game validation yet. Preserve source-only SDK and avoid diagnostic-only builds.
+
+
+## Native physical light layouts (v0.17 research)
+Exact primary vtables, local/world transform distinction, RGB scaling, range, cone and attenuation fields recovered from original Steam engine/driver. See [native light records](../research/NATIVE_LIGHT_RECORDS.md). Source-only native_light_layout.hpp and tools/check_native_lights.py; no runtime SDK ASI. Offline byte/slot checks pass. NoirFX v0.16 user confirms improved but faint/camera-linked shadows; v0.17 world-anchored projection and native record snapshot remain untested in-game.

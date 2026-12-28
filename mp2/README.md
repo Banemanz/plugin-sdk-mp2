@@ -18,3 +18,7 @@ The working NoirFX tracer feature is evidence for the image-loader interface. It
 
 ## Native scene, prop and weather continuation
 See [scene/light and weather research](research/SCENE_LIGHTS_AND_PROPS.md). New source-only headers: scene_lights.hpp, dynamic_objects.hpp and weather.hpp. Scene slots begin at 2; volume slots are not physical emitters. Dynamic display-object identity is transient and may differ from child meshes. FusionRainDroplets supplies useful weather/collision leads; 26 export names/RVAs/prefixes and three driver lifecycle sites independently checked, upstream-only structure offsets kept separate. No runtime ASI or original assets. NoirFX v0.15 prop shadow changes require visual testing. Recheck with tools/verify_scene_weather.py.
+
+
+## Native physical light layouts (v0.17 research)
+Exact primary vtables, local/world transform distinction, RGB scaling, range, cone and attenuation fields recovered from original Steam engine/driver. See [native light records](research/NATIVE_LIGHT_RECORDS.md). Source-only native_light_layout.hpp and tools/check_native_lights.py; no runtime SDK ASI. Offline byte/slot checks pass. NoirFX v0.16 user confirms improved but faint/camera-linked shadows; v0.17 world-anchored projection and native record snapshot remain untested in-game.
