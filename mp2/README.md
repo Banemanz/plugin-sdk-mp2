@@ -14,3 +14,7 @@ Target: original Steam PC x86 module revisions. Headers provide module-relative 
 Use the game-specific include directory. Build plugins independently with a Win32 target. Module timestamp and image size checks are revision guards, not cryptographic validation. Always verify original bytes, ownership, calling convention and hook conflicts before writing process memory. Runtime signatures can differ from on-disk Steam EXE due to executable unpacking/patching; never assume retail VA equals Steam RVA.
 
 The working NoirFX tracer feature is evidence for the image-loader interface. It does not establish working dynamic shadows or complete engine coverage. No original game binaries, game assets or shader source are distributed. No license has been selected on behalf of the owner.
+
+
+## Native scene, prop and weather continuation
+See [scene/light and weather research](research/SCENE_LIGHTS_AND_PROPS.md). New source-only headers: scene_lights.hpp, dynamic_objects.hpp and weather.hpp. Scene slots begin at 2; volume slots are not physical emitters. Dynamic display-object identity is transient and may differ from child meshes. FusionRainDroplets supplies useful weather/collision leads; 26 export names/RVAs/prefixes and three driver lifecycle sites independently checked, upstream-only structure offsets kept separate. No runtime ASI or original assets. NoirFX v0.15 prop shadow changes require visual testing. Recheck with tools/verify_scene_weather.py.
