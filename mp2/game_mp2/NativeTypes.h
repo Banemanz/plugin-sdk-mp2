@@ -65,6 +65,14 @@ class X_InputReaderInterface;
 class X_RigidBodyCharacter;
 class X_SharedDBWeapon;
 class X_WeaponInventory;
+class X_Level;
+class X_LevelMesh;
+class X_LevelPointLight;
+class X_LevelRuntimeExit;
+class X_LevelRuntimeRoomContainer;
+class X_ObjectInRoom;
+class X_SharedDBLevel;
+class X_SharedDBLevelContainer;
 // Verified float layouts; no native constructors or class-by-value ABI implied.
 template<class T> struct M_Vector3Template;
 template<> struct M_Vector3Template<float> { float x,y,z; };

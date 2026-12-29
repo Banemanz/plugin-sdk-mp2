@@ -11,5 +11,6 @@ public:
     static bool IsAvailable(const char* decoratedName=nullptr) noexcept;
     static X_SharedDB * getInstance();
     X_SharedDBSurfaceMaterialContainer const * getSurfaceMaterialContainer() const;
+    X_SharedDBLevelContainer const * getLevelContainer() const;
 };
 }

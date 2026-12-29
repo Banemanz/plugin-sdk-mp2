@@ -11,5 +11,6 @@ public:
     static bool IsAvailable(const char* decoratedName=nullptr) noexcept;
     static constexpr unsigned kVolume=0x70;
     X_LevelVolumeLighting const * getVolumeLighting() const;
+    P_VirtualObject * getMesh() const;
 };
 }

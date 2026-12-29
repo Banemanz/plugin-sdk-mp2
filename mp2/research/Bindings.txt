@@ -128,8 +128,20 @@ isInRoom|bool|void|K|1430|8b510433||?isInRoom@X_LevelRuntimeObjectBase@@QBE_NXZ
 isRenderedThisFrame|bool|void|K|14b0|8b49608b||?isRenderedThisFrame@X_LevelRuntimeObjectBase@@QBE_NXZ
 @X_LevelRuntimeRoom|X_LevelRuntimeMFC.dll
 getLevelRoom|X_LevelRoom const *|void|K|4c90|8b4114c3||?getLevelRoom@X_LevelRuntimeRoom@@QBEPBVX_LevelRoom@@XZ
+getBoundingBoxMax|M_Vector3Template<float> const &|void|K|13e0|8d4144c3||?getBoundingBoxMax@X_LevelRuntimeRoom@@QBEABV?$M_Vector3Template@M@@XZ
+getBoundingBoxMin|M_Vector3Template<float> const &|void|K|13d0|8d4138c3||?getBoundingBoxMin@X_LevelRuntimeRoom@@QBEABV?$M_Vector3Template@M@@XZ
+getFirstContainedObject|X_ObjectInRoom *|void|K|4ce0|8b411cc3||?getFirstContainedObject@X_LevelRuntimeRoom@@QBEPAVX_ObjectInRoom@@XZ
+getRoomContainer|X_LevelRuntimeRoomContainer const *|void|K|13b0|8b4118c3||?getRoomContainer@X_LevelRuntimeRoom@@QBEPBVX_LevelRuntimeRoomContainer@@XZ
+getRuntimeExit|X_LevelRuntimeExit *|int|K|5870|8b41088b||?getRuntimeExit@X_LevelRuntimeRoom@@QBEPAVX_LevelRuntimeExit@@H@Z
+getRuntimeExitCount|int|void|K|5460|8b510885||?getRuntimeExitCount@X_LevelRuntimeRoom@@QBEHXZ
+getRuntimeRoomByRoomIndex|X_LevelRuntimeRoom *|int|K|4ca0|8b4918e9||?getRuntimeRoomByRoomIndex@X_LevelRuntimeRoom@@QBEPAV1@H@Z
+getRuntimeRoomCount|int|void|K|4cb0|8b4918e9||?getRuntimeRoomCount@X_LevelRuntimeRoom@@QBEHXZ
+getStaticMesh|P_VirtualObject *|int|K|4cd0|8b4914ff||?getStaticMesh@X_LevelRuntimeRoom@@QBEPAVP_VirtualObject@@H@Z
+getStaticMeshCount|int|void|K|4cc0|b8010000||?getStaticMeshCount@X_LevelRuntimeRoom@@QBEHXZ
+usesSkyBoxMaterial|bool|void|K|4c80|8a819600||?usesSkyBoxMaterial@X_LevelRuntimeRoom@@QBE_NXZ
 @X_LevelRoom|X_LevelMFC.dll
 getVolumeLighting|X_LevelVolumeLighting const *|void|K|bf60|8b4170c3||?getVolumeLighting@X_LevelRoom@@QBEPBVX_LevelVolumeLighting@@XZ
+getMesh|P_VirtualObject *|void|K|bf10|8b4968e9||?getMesh@X_LevelRoom@@QBEPAVP_VirtualObject@@XZ
 @X_SharedDBSurfaceMaterial|X_SharedDBMFC.dll
 canReceiveShadows|bool|void|K|26ec0|8a413ac3||?canReceiveShadows@X_SharedDBSurfaceMaterial@@QBE_NXZ
 castNoShadows|bool|void|K|2eb70|8a413bc3||?castNoShadows@X_SharedDBSurfaceMaterial@@QBE_NXZ
@@ -137,6 +149,7 @@ isSkyBox|bool|void|K|2eb20|8a4132c3||?isSkyBox@X_SharedDBSurfaceMaterial@@QBE_NX
 @X_SharedDB|X_SharedDBMFC.dll
 getInstance|X_SharedDB *|void|S|1000|a1480206|ff000000|?getInstance@X_SharedDB@@SIPAV1@XZ
 getSurfaceMaterialContainer|X_SharedDBSurfaceMaterialContainer const *|void|K|1060|8b01c3cc||?getSurfaceMaterialContainer@X_SharedDB@@QBEPBVX_SharedDBSurfaceMaterialContainer@@XZ
+getLevelContainer|X_SharedDBLevelContainer const *|void|K|160a0|8b4130c3||?getLevelContainer@X_SharedDB@@QBEPBVX_SharedDBLevelContainer@@XZ
 @X_InputControlButton|X_Inputmfc.dll
 get|bool|void|K|3100|568bf18b||?get@X_InputControlButton@@QBE_NXZ
 getReleased|bool|void|K|32a0|568bf18b||?getReleased@X_InputControlButton@@QBE_NXZ
@@ -288,3 +301,40 @@ getReferenceCount|int|void|K|30ef0|8b4108c3||?getReferenceCount@P_Primitive@@QBE
 @P_Statistics|e2mfc.dll
 getRenderedTextureAmount|int|void|S|290e0|e88bffff||?getRenderedTextureAmount@P_Statistics@@SIHXZ
 getRenderedTextureCount|int|void|S|290f0|e87bffff||?getRenderedTextureCount@P_Statistics@@SIHXZ
+@X_SharedDBLevel|X_SharedDBMFC.dll
+getAmbientColor|M_Vector3Template<float> const &|void|K|109f0|8d818800||?getAmbientColor@X_SharedDBLevel@@QBEABV?$M_Vector3Template@M@@XZ
+getFogColor|M_Vector3Template<float> const &|void|K|10a70|8d810d01||?getFogColor@X_SharedDBLevel@@QBEABV?$M_Vector3Template@M@@XZ
+getFogEnd|float|void|K|10a90|d9811d01||?getFogEnd@X_SharedDBLevel@@QBEMXZ
+getFogStart|float|void|K|10a80|d9811901||?getFogStart@X_SharedDBLevel@@QBEMXZ
+getUpVector|M_Vector3Template<float> const &|void|K|109e0|8d417cc3||?getUpVector@X_SharedDBLevel@@QBEABV?$M_Vector3Template@M@@XZ
+isFoggingEnabled|bool|void|K|10a60|8a810c01||?isFoggingEnabled@X_SharedDBLevel@@QBE_NXZ
+@X_LevelRuntimeRoomContainer|X_LevelRuntimeMFC.dll
+getRoom|X_LevelRuntimeRoom *|int|K|8780|8b41048b||?getRoom@X_LevelRuntimeRoomContainer@@QBEPAVX_LevelRuntimeRoom@@H@Z
+getRooms|int|void|K|8600|8b510485||?getRooms@X_LevelRuntimeRoomContainer@@QBEHXZ
+getStaticMesh|P_VirtualObject *|int|K|8790|8b41148b||?getStaticMesh@X_LevelRuntimeRoomContainer@@QBEPAVP_VirtualObject@@H@Z
+getStaticMeshes|int|void|K|8620|8b511485||?getStaticMeshes@X_LevelRuntimeRoomContainer@@QBEHXZ
+@X_ObjectInRoom|X_LevelRuntimeMFC.dll
+getNextObjectInRoom|X_ObjectInRoom *|void|K|b1e0|8b01c3cc||?getNextObjectInRoom@X_ObjectInRoom@@QBEPAV1@XZ
+getParentObject|X_LevelRuntimeObjectBase *|void|K|9910|8b4108c3||?getParentObject@X_ObjectInRoom@@QBEPAVX_LevelRuntimeObjectBase@@XZ
+getParentRoom|X_LevelRuntimeRoom *|void|K|9950|8b410cc3||?getParentRoom@X_ObjectInRoom@@QBEPAVX_LevelRuntimeRoom@@XZ
+@X_LevelRuntimeExit|X_LevelRuntimeMFC.dll
+getCenter|M_Vector3Template<float> const &|void|K|9920|8d4110c3||?getCenter@X_LevelRuntimeExit@@QBEABV?$M_Vector3Template@M@@XZ
+getDestinationRoom|X_LevelRuntimeRoom *|void|K|9980|8b4924ff||?getDestinationRoom@X_LevelRuntimeExit@@QBEPAVX_LevelRuntimeRoom@@XZ
+getRadius|float|void|K|9930|d9411cc3||?getRadius@X_LevelRuntimeExit@@QBEMXZ
+isEnabled|bool|void|K|98e0|8a4105c3||?isEnabled@X_LevelRuntimeExit@@QBE_NXZ
+@X_Level|X_LevelMFC.dll
+getDynamicMesh|X_LevelDynamicMesh const *|int|K|16f0|8b442404||?getDynamicMesh@X_Level@@QBEPBVX_LevelDynamicMesh@@H@Z
+getDynamicMeshCount|int|void|K|afd0|8b4154c3||?getDynamicMeshCount@X_Level@@QBEHXZ
+getPointLight|X_LevelPointLight const *|int|K|1690|8b442404||?getPointLight@X_Level@@QBEPBVX_LevelPointLight@@H@Z
+getPointLightCount|int|void|K|1680|8b4134c3||?getPointLightCount@X_Level@@QBEHXZ
+getRoom|X_LevelRoom const *|int|K|15d0|8b442404||?getRoom@X_Level@@QBEPBVX_LevelRoom@@H@Z
+getRoomCount|int|void|K|15c0|8b410cc3||?getRoomCount@X_Level@@QBEHXZ
+@X_LevelPointLight|X_LevelMFC.dll
+getLight|P_PointLight *|void|K|c510|8b4104c3||?getLight@X_LevelPointLight@@QBEPAVP_PointLight@@XZ
+getRoomIndex|int|void|K|bc10|8b4108c3||?getRoomIndex@X_LevelPointLight@@QBEHXZ
+isConstructed|bool|void|K|c530|8a410cc3||?isConstructed@X_LevelPointLight@@QBE_NXZ
+@X_LevelDynamicMesh|X_LevelMFC.dll
+dynamicLightmapped|bool|void|K|c530|8a410cc3||?dynamicLightmapped@X_LevelDynamicMesh@@QBE_NXZ
+getLevelMesh|X_LevelMesh *|void|K|bc10|8b4108c3||?getLevelMesh@X_LevelDynamicMesh@@QBEPAVX_LevelMesh@@XZ
+getMesh|P_VirtualObject *|void|K|3c70|8b4908e9||?getMesh@X_LevelDynamicMesh@@QBEPAVP_VirtualObject@@XZ
+getMeshMidpoint|M_Vector3Template<float> const &|void|K|3ca0|8b4908e9||?getMeshMidpoint@X_LevelDynamicMesh@@QBEABV?$M_Vector3Template@M@@XZ
