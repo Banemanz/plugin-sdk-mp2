@@ -1,0 +1,20 @@
+#pragma once
+#include "NativeTypes.h"
+namespace mp2 {
+// Borrowed native object view. No native size, inheritance or allocation implied.
+class P_PrimitiveInstance {
+public:
+    P_PrimitiveInstance()=delete;
+    P_PrimitiveInstance(const P_PrimitiveInstance&)=delete;
+    P_PrimitiveInstance& operator=(const P_PrimitiveInstance&)=delete;
+    ~P_PrimitiveInstance()=delete;
+    static bool IsAvailable(const char* decoratedName=nullptr) noexcept;
+    static constexpr unsigned kNativeStride=0x42,kPrimitive=4,kOutputPrimitive=8,kMaterial=0xc,kEnabled=0x41;
+    P_OutputPrimitive * getOutputPrimitive() const;
+    unsigned int getPixelShaderConstantCount() const;
+    P_Primitive * getPrimitive() const;
+    unsigned int getVertexShaderConstantCount() const;
+    bool isEnabled() const;
+    P_Material * getMaterial() const;
+};
+}
