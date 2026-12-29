@@ -1,5 +1,5 @@
 # Plugin SDK — Max Payne
 
-Source-only reverse-engineering SDK inspired by GTA PluginSDK. Game-specific code lives in `mp2/`; a future `mp1/` can coexist without sharing addresses or ABI assumptions.
+A source-only native modding SDK inspired by [PluginSDK](https://github.com/DK22Pac/plugin-sdk). All game-specific code lives under [mp2/](mp2/README.md), so a future mp1/ can have its own independent ABI and addresses.
 
-See [Max Payne 2 SDK](mp2/README.md). No runtime SDK ASI, original game binaries, assets, or mandatory graphics mod. Each plugin builds independently.
+No SDK DLL or ASI is installed in the game. Plugins statically link the wrappers they use. Original game binaries and assets are not distributed.

@@ -1,24 +1,63 @@
 # Max Payne 2 PluginSDK
-Source-only SDK for mod authors, inspired by GTA PluginSDK. Nothing here needs to be installed by players. All game-specific code is under mp2/ to permit a separate mp1/ later.
 
-Target: original Steam PC x86 module revisions. Headers provide module-relative RVAs, guarded typed calls and opaque object views, not complete C++ class layouts. Do not allocate or derive from opaque engine types. No automatic hooks or runtime SDK ASI.
+Target: original Steam PC x86. Following the GTA PluginSDK layout rather than organizing the public API around mods or research topics.
 
-- include/mp2sdk/addresses.hpp: module revisions, exports and native layouts.
-- include/mp2sdk/engine.hpp: Windows x86 guarded native calls (C++17; Windows SDK).
-- include/mp2sdk/renderer.hpp: native scene, materials, shadows and driver research.
-- include/mp2sdk/image.hpp: verified image loading and bullet-trail asset.
-- include/mp2sdk/fusionfix.hpp: independently matched FusionFix hook sites and pattern metadata.
-- tools/scan.py: generate searchable export/import inventories and SHA-256 fingerprints from your own game binaries.
-- research/REFERENCES.md: evidence, upstream references and limitations.
+```text
+mp2/
+  plugin_mp2.h
+  CMakeLists.txt
+  game_mp2/
+    X_Character.h / X_Character.cpp
+    P_Camera.h / P_Camera.cpp
+    P_Driver.h / P_Driver.cpp
+    P_Scene.h / P_Scene.cpp
+    P_VirtualObject.h / P_VirtualObject.cpp
+    P_PrimitiveInstance.h / P_PrimitiveInstance.cpp
+    ... native classes
+  shared/PluginBase.h / PluginBase.cpp
+  research/
+  tools/
+  tests/
+  new chat/
+```
 
-Use the game-specific include directory. Build plugins independently with a Win32 target. Module timestamp and image size checks are revision guards, not cryptographic validation. Always verify original bytes, ownership, calling convention and hook conflicts before writing process memory. Runtime signatures can differ from on-disk Steam EXE due to executable unpacking/patching; never assume retail VA equals Steam RVA.
+## Scope
 
-The working NoirFX tracer feature is evidence for the image-loader interface. It does not establish working dynamic shadows or complete engine coverage. No original game binaries, game assets or shader source are distributed. No license has been selected on behalf of the owner.
+39 native class pairs, 148 callable exported functions and a checked initialized-driver data accessor. Signatures are recovered from the original Microsoft-decorated exports, checked against the original PE export RVAs and executable section bytes. ABI includes x86 thiscall, static fastcall, references and pointer returns. Direct-suffixed wrappers deliberately invoke a named native virtual implementation instead of redispatching through a guessed vtable.
 
+These are **borrowed opaque native object views**, not complete reconstructed class layouts. Their constructors, copies and destructors are deleted. Do not allocate, delete, inherit, use sizeof as the engine's object size, or reinterpret a base/derived pointer without a proven adjustment. Offsets are constants for verified fields only. Caller is responsible for live ownership, correct native subtype, indexes, render/game thread and game state.
 
-## Native scene, prop and weather continuation
-See [scene/light and weather research](research/SCENE_LIGHTS_AND_PROPS.md). New source-only headers: scene_lights.hpp, dynamic_objects.hpp and weather.hpp. Scene slots begin at 2; volume slots are not physical emitters. Dynamic display-object identity is transient and may differ from child meshes. FusionRainDroplets supplies useful weather/collision leads; 26 export names/RVAs/prefixes and three driver lifecycle sites independently checked, upstream-only structure offsets kept separate. No runtime ASI or original assets. NoirFX v0.15 prop shadow changes require visual testing. Recheck with tools/verify_scene_weather.py.
+## Build
 
+```cmd
+cmake -S mp2 -B build/mp2 -A Win32
+cmake --build build/mp2 --config Release
+```
 
-## Native physical light layouts (v0.17 research)
-Exact primary vtables, local/world transform distinction, RGB scaling, range, cone and attenuation fields recovered from original Steam engine/driver. See [native light records](research/NATIVE_LIGHT_RECORDS.md). Source-only native_light_layout.hpp and tools/check_native_lights.py; no runtime SDK ASI. Offline byte/slot checks pass. NoirFX v0.16 user confirms improved but faint/camera-linked shadows; v0.17 world-anchored projection and native record snapshot remain untested in-game.
+Or add_subdirectory(mp2) from an ASI project's CMakeLists and link plugin_sdk::mp2. Include plugin_mp2.h or individual game_mp2/ClassName.h. No runtime SDK module. Code is standard Windows x86 C++17.
+
+```cpp
+#include "plugin_mp2.h"
+
+void ApplyFog(mp2::P_Scene* scene) {
+    if (scene && mp2::P_Scene::IsAvailable("?setFogEnd@P_Scene@@QAEXM@Z"))
+        scene->setFogEnd(120.0f);
+}
+```
+
+Call only during the native object lifetime and correct game-thread context. IsAvailable(symbol) checks one exact decorated export; without an argument it checks all bindings in that class. RequireAddress fails fast if a caller invokes an unavailable binding; check before calling, especially if another ASI detours that entry. No fake default return values, no automatic bypass of another mod's hook. A module may unload between callbacks; no cached absolute addresses. P_Driver::GetInitializedDriver returns a borrowed pointer or null; it does not create or retain a device.
+
+## Reverse engineering
+
+- [Bindings](research/Bindings.txt): exact selected exported signatures and masked prefixes.
+- [Native primitive dispatch](research/GRAPHICS_PRIMITIVES.md): actual primitive identity and triangle subset encoding.
+- [Original research references](research/REFERENCES.md): provenance and earlier findings.
+- [Class census](research/CLASS_CENSUS.md): next labelled owners to reconstruct.
+- research/metadata: historical metadata snapshots, not public SDK headers.
+- research/prototypes: portable, non-runtime research helpers.
+
+Generate complete export/import inventories from your own installed binaries using tools/scan.py. Use tools/class_catalog.py for class groups. Ghidra users can import the original exported labels with tools/ghidra/ImportMp2Exports.py after verifying the module SHA-256. This script is provided for local use; Ghidra itself was not available in the development container.
+
+## Verification
+
+All 39 class translation units, common resolver and smoke test were compiled locally as Windows x86 COFF objects with clang; all 148 exported symbol/RVA/prefix/relocation-mask checks passed against the original Steam DLLs. The Windows game, MSVC build and final ASI linkage were not exercised. The four-byte mask and module stamp/size are revision/conflict guards, not a complete runtime fingerprint. Native allocation, class inheritance, unexported executable methods, runtime hooks and higher-level events remain future work.

@@ -1,5 +1,5 @@
 #pragma once
-#include "level_shadow.hpp"
+#include "LevelShadow.h"
 #include <cstdint>
 #include <cstddef>
 #include <vector>

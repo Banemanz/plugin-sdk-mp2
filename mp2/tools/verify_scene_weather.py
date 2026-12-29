@@ -38,7 +38,7 @@ def export_rva(pe,symbol):
             return int(rva,16) if isinstance(rva,str) else rva
     raise AssertionError(symbol)
 assert export_rva(g,"?getObjectToRender@X_LevelRuntimeDynamicObject@@UAEPAVP_BaseObject@@_NPAVP_Camera@@@Z")==0xc6640
-header=(root/"include/mp2sdk/weather.hpp").read_text()
+header=(root/"research/metadata/weather.txt").read_text()
 rows=re.findall(r'\{"([^"]+)","([^"]+)",(0x[0-9a-f]+),(0x[0-9a-f]+)\}',header)
 assert len(rows)==26
 for name,symbol,r,p in rows:

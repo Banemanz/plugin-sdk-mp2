@@ -1,36 +1,23 @@
-# Evidence and upstream research
+# Native SDK evidence and source references
 
-## Independently examined original PC modules
-Steam x86. Module bases are relocated at runtime. RVA = preferred virtual address minus PE image base. Original renderer module supplied separately. The existing local full inventory contains 14,432 named exports and 10,334 imports; regenerate from owned game files with tools/scan.py. A named export is not proof of object layout or ownership.
+The active SDK is organized by engine class in game_mp2/. Earlier research-only topic headers were moved to research/metadata as text so they remain searchable without forming a public API. Their historical names in older research documents refer to this archived evidence. Existing native light, scene hierarchy and room shadow documents remain applicable as version-specific research. See GRAPHICS_PRIMITIVES.md for the latest original binary findings. The original source-only prototypes remain under research/prototypes/; these are not live renderer hooks.
 
-SHA-256:
-- e2mfc.dll: 9107267fd91d101782f00689431d2faaf7ec8e1984b1a37a189f9c26c09d4d72
-- e2_d3d8_driver_mfc.dll: 9d72637c51f7a17dd9d95b079e5508ecbe8f1799c34395e0876945d741ff11ae
-- KF2MFC.dll: ae16ab1360d20c1478334e9d55b989b782baf6db8a3f5a67d95537f882b469ee
-- X_GameObjectsMFC.dll: 98823044e9ba0e9dfd61c0008c1831a2372cfccd7a287314cc93e50b30ae2628
-- d3d8.dll (supplied FusionFix wrapper): 7212baab459e5bd9b648f03afa11d29869a71d8a1578e679f7479ca0bcbd83fa
+## Upstream references
 
-## FusionFix
-https://github.com/ThirteenAG/WidescreenFixesPack/tree/master/source/MaxPayne2.FusionFix
+- GTA PluginSDK: https://github.com/DK22Pac/plugin-sdk/tree/master/plugin_sa — inspected plugin_sa.h and game_sa class file arrangement.
+- FusionFix: https://github.com/ThirteenAG/WidescreenFixesPack/tree/master/source/MaxPayne2.FusionFix — camera, driver, postprocess, physics, input, portals and mirror research. Original DLL hook signatures were previously independently verified. HookSiteCatalog is archived as metadata/HookSites.txt, not a public mod-named header. The source's commented executable VAs must not be assumed to match the supplied Steam executable.
+- FusionRainDroplets: https://github.com/ThirteenAG/FusionRainDroplets/blob/master/source/MaxPayne2.XboxRainDroplets.cpp — particle lifecycle, weather, sky-material collision and timing.
+- Max Payne 2 Recomp: https://github.com/rv4102/max-payne-2-recomp — module map and recovery reference; exact original Steam binary revision still required.
+- https://github.com/crosire/d3d8to9 — D3D8 wrapper behavior; the supplied wrapper can discard actual DX9 draw results.
+- https://github.com/NVIDIAGameWorks/dxvk-remix — scene reconstruction, not a required runtime.
+- https://github.com/Tatsh/dade — original archive/level formats.
+- https://www.moddb.com/games/max-payne-2/tutorials/official-basic-lighting-tutorial
+- https://www.moddb.com/games/max-payne-2/tutorials/official-dynamic-objects-and-object-animations-tutorial
 
-PostFX.ixx: P_D3D device field +0x100 (IDirect3DDevice8 pointer); wrapper QueryInterface can return IDirect3DDevice9. QI owns a reference, release when done. Device changes on video-mode transitions; reacquire at beginScene and release default-pool resources before reset/freeMode. EndPostProcessing is a useful world-before-HUD boundary. Native pain/bullet-time postprocessing composites the world to the screen here. The supplied Steam EXE does not match the source pattern on disk.
+No third-party implementation or original game assets copied into public SDK. Provenance does not imply that all upstream signatures match Steam; use original binary checks.
 
-e2mfc.ixx: P_Camera::validate/prepare/setFOV, P_BaseObject::invalidateMatrices/calculateObjectToWorldMatrix, sprites and text, R_Script lifecycle. x_gameobjectsmfc.ixx: room portals, mirror matrices, character shadow rendering. Physics.ixx: movement, jump takeoff and gravity. x_inputmfc.ixx: mouse smoothing, input button predicates. See fusionfix.hpp for the 11 unique DLL pattern matches. Upstream code belongs to its authors; do not copy code without checking applicable license.
+## Original game research
 
-## Other useful references
-- https://github.com/rv4102/max-payne-2-recomp — static x86 recompilation, module census, loader, native host interfaces. Addresses need independent binary/version checks; useful for discovery, not a drop-in PC SDK.
-- https://github.com/crosire/d3d8to9 — DX8/DX9 state mapping. Supplied wrapper draw functions discard DX9 HRESULT, so draw counters are not visual proof.
-- https://github.com/NVIDIAGameWorks/dxvk-remix — scene capture, geometry classification, materials and device lifecycle. No RTX runtime dependency intended.
-- https://github.com/Tatsh/dade — RAS/level format tools.
-- https://www.moddb.com/games/max-payne-2/tutorials/official-basic-lighting-tutorial — original lightmap/radiosity workflow.
-- https://www.moddb.com/games/max-payne-2/tutorials/official-dynamic-objects-and-object-animations-tutorial — movable object lighting and authored materials.
+Native object, camera, scene, light, mesh, character, shader, script, input and physics methods recovered from original Steam DLL exports. Source bindings verify module stamp/image size, exact export address, executable ownership and relocation-masked entry bytes. Offline check all 148 against owned DLLs. Historical metadata and verification scripts preserve earlier binary findings. Full export/import inventories can be regenerated using tools/scan.py. Ghidra script imports labels from matching SHA-256 originals. No Ghidra execution in this environment.
 
-## Native material and shadow contracts
-Both MP2_Init.ras and MP2_Data.ras contain identical original skin, eye, shadow receiver, blur and contrast remap shaders; only Init contains shaders.txt. Native character materials have diffuse, _Spec.dds (diffuse fallback) and generated 256x8 specular lookup. KF2 parser reads R_Script descriptor array (16-byte records on x86). The renderer negates the second stored radiosity lobe; signed values are valid. Slots 0/1 may be per-object radiosity proxies rather than physical light sources. Native character shadows are projected silhouettes blending sharp and blurred textures, not scene-wide depth maps. Receiver eligibility does not enable prop casting.
-
-## Runtime evidence
-NoirFX image-loader hook changed BulletTrail_Red.dds (60 compressed blocks) and did not alter Grey. User confirmed orange trails. Dynamic shadow changes now visible according to user report but malformed; no precise visual classification yet. Do not mark shadows as working. No automatic graphics hooks in SDK.
-
-
-## Native scene, prop and weather continuation
-See [scene/light and weather research](SCENE_LIGHTS_AND_PROPS.md). New source-only headers: scene_lights.hpp, dynamic_objects.hpp and weather.hpp. Scene slots begin at 2; volume slots are not physical emitters. Dynamic display-object identity is transient and may differ from child meshes. FusionRainDroplets supplies useful weather/collision leads; 26 export names/RVAs/prefixes and three driver lifecycle sites independently checked, upstream-only structure offsets kept separate. No runtime ASI or original assets. NoirFX v0.15 prop shadow changes require visual testing. Recheck with tools/verify_scene_weather.py.
+Orange tracer confirmed by user, F9 visible world normals confirmed; actual prop shadow correctness remains unresolved. Native materials, volume light, real emitters and per-primitive triangle membership must remain separate. Prior shader replacement and cast counts are not pixel-level evidence.
