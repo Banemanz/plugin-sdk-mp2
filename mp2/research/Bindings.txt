@@ -50,6 +50,9 @@ getDeviceDependentPixelShader|P_DeviceDependentPixelShader *|void|K|1e2e0|518b81
 getDeviceDependentVertexShader|P_DeviceDependentVertexShader *|void|K|1e2b0|518b81c4||?getDeviceDependentVertexShader@P_Material@@QBEPAVP_DeviceDependentVertexShader@@XZ
 getTexture|P_Map *|unsigned int|K|1d380|8b410c8b||?getTexture@P_Material@@QBEPAVP_Map@@I@Z
 getTextureCount|int|void|K|c050|8b510c85||?getTextureCount@P_Material@@QBEHXZ
+isOpaque|bool|void|K|bf90|8b41048a||?isOpaque@P_Material@@QBE_NXZ
+usesAlphaTest|bool|void|K|bfc0|8b41048a||?usesAlphaTest@P_Material@@QBE_NXZ
+isBlendingEnabled|bool|void|K|1c1f0|8b41048a||?isBlendingEnabled@P_Material@@QBE_NXZ
 @P_PrimitiveInstance|e2mfc.dll
 getOutputPrimitive|P_OutputPrimitive *|void|K|30ef0|8b4108c3||?getOutputPrimitive@P_PrimitiveInstance@@QBEPAVP_OutputPrimitive@@XZ
 getPixelShaderConstantCount|unsigned int|void|K|32c90|8b513485||?getPixelShaderConstantCount@P_PrimitiveInstance@@QBEIXZ
@@ -126,6 +129,7 @@ getSecondaryRoom|X_LevelRuntimeRoom *|int|K|22e0|8b442404||?getSecondaryRoom@X_L
 getSecondaryRoomCount|int|void|K|1ac0|8b513c85||?getSecondaryRoomCount@X_LevelRuntimeObjectBase@@QBEHXZ
 isInRoom|bool|void|K|1430|8b510433||?isInRoom@X_LevelRuntimeObjectBase@@QBE_NXZ
 isRenderedThisFrame|bool|void|K|14b0|8b49608b||?isRenderedThisFrame@X_LevelRuntimeObjectBase@@QBE_NXZ
+getTransform|M_Matrix4x3Template<float> const &|void|K|1ab0|8d4108c3||?getTransform@X_LevelRuntimeObjectBase@@QBEABV?$M_Matrix4x3Template@M@@XZ
 @X_LevelRuntimeRoom|X_LevelRuntimeMFC.dll
 getLevelRoom|X_LevelRoom const *|void|K|4c90|8b4114c3||?getLevelRoom@X_LevelRuntimeRoom@@QBEPBVX_LevelRoom@@XZ
 getBoundingBoxMax|M_Vector3Template<float> const &|void|K|13e0|8d4144c3||?getBoundingBoxMax@X_LevelRuntimeRoom@@QBEABV?$M_Vector3Template@M@@XZ

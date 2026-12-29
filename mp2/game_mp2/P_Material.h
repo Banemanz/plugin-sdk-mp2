@@ -17,5 +17,8 @@ public:
     P_DeviceDependentVertexShader * getDeviceDependentVertexShader() const;
     P_Map * getTexture(unsigned int a0) const;
     int getTextureCount() const;
+    bool isOpaque() const;
+    bool usesAlphaTest() const;
+    bool isBlendingEnabled() const;
 };
 }

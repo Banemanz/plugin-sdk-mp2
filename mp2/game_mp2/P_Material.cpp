@@ -12,6 +12,9 @@ constexpr plugin::Binding bindings[]={
     {"?getDeviceDependentVertexShader@P_Material@@QBEPAVP_DeviceDependentVertexShader@@XZ",0x1e2b0,0xc4818b51,0xffffffff},
     {"?getTexture@P_Material@@QBEPAVP_Map@@I@Z",0x1d380,0x8b0c418b,0xffffffff},
     {"?getTextureCount@P_Material@@QBEHXZ",0xc050,0x850c518b,0xffffffff},
+    {"?isOpaque@P_Material@@QBE_NXZ",0xbf90,0x8a04418b,0xffffffff},
+    {"?usesAlphaTest@P_Material@@QBE_NXZ",0xbfc0,0x8a04418b,0xffffffff},
+    {"?isBlendingEnabled@P_Material@@QBE_NXZ",0x1c1f0,0x8a04418b,0xffffffff},
 };
 }
 bool P_Material::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -46,5 +49,17 @@ P_Map * P_Material::getTexture(unsigned int a0) const {
 int P_Material::getTextureCount() const {
     using Fn=int (__thiscall*)(P_Material const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[7]))(this);
+}
+bool P_Material::isOpaque() const {
+    using Fn=bool (__thiscall*)(P_Material const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this);
+}
+bool P_Material::usesAlphaTest() const {
+    using Fn=bool (__thiscall*)(P_Material const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this);
+}
+bool P_Material::isBlendingEnabled() const {
+    using Fn=bool (__thiscall*)(P_Material const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(this);
 }
 }

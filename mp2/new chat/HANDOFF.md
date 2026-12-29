@@ -15,3 +15,7 @@ Seven new native class pairs and three extended classes add 96 exact bindings: P
 
 ## Native level environment and offscreen room inventory
 Added 43 verified methods in 10 native classes (7 new class pairs), 53 classes/287 bindings total. Level fog/ambient, persistent room object nodes, portal destinations, authored point lights and lightmapped dynamic meshes. See research/LEVEL_ENVIRONMENT_AND_LIGHTMAPS.md for original binary evidence and MP3 shader reference. New class units compiled and all bindings verified offline. Offscreen caster collection not yet wired into NoirFX.
+
+
+## Room-caster ABI continuation
+53 native class pairs, 291 method bindings (four new verified export entries). Added runtime getTransform and P_Material opacity/alpha/blend queries; documented the dynamic object's secondary-base pointer adjustment. See research/ROOM_CASTER_ABI.md. New original binary byte evidence checked; new SDK translation units not independently compiled in this pass. No runtime ASI dependency.

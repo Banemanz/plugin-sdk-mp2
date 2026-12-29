@@ -11,6 +11,7 @@ constexpr plugin::Binding bindings[]={
     {"?getSecondaryRoomCount@X_LevelRuntimeObjectBase@@QBEHXZ",0x1ac0,0x853c518b,0xffffffff},
     {"?isInRoom@X_LevelRuntimeObjectBase@@QBE_NXZ",0x1430,0x3304518b,0xffffffff},
     {"?isRenderedThisFrame@X_LevelRuntimeObjectBase@@QBE_NXZ",0x14b0,0x8b60498b,0xffffffff},
+    {"?getTransform@X_LevelRuntimeObjectBase@@QBEABV?$M_Matrix4x3Template@M@@XZ",0x1ab0,0xc308418d,0xffffffff},
 };
 }
 bool X_LevelRuntimeObjectBase::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -41,5 +42,9 @@ bool X_LevelRuntimeObjectBase::isInRoom() const {
 bool X_LevelRuntimeObjectBase::isRenderedThisFrame() const {
     using Fn=bool (__thiscall*)(X_LevelRuntimeObjectBase const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[6]))(this);
+}
+M_Matrix4x3Template<float> const & X_LevelRuntimeObjectBase::getTransform() const {
+    using Fn=M_Matrix4x3Template<float> const & (__thiscall*)(X_LevelRuntimeObjectBase const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[7]))(this);
 }
 }

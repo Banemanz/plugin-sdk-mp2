@@ -17,5 +17,6 @@ public:
     int getSecondaryRoomCount() const;
     bool isInRoom() const;
     bool isRenderedThisFrame() const;
+    M_Matrix4x3Template<float> const & getTransform() const;
 };
 }
