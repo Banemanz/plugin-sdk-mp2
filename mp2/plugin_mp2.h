@@ -53,3 +53,4 @@
 #include "game_mp2/X_Level.h"
 #include "game_mp2/X_LevelPointLight.h"
 #include "game_mp2/X_LevelDynamicMesh.h"
+#include "game_mp2/P_Buffer.h"

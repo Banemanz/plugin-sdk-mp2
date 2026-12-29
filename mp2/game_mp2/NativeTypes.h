@@ -5,6 +5,7 @@ class G_Color;
 class G_FColor;
 class G_Image;
 class P_BaseObject;
+class P_Buffer;
 class P_CPUDriver;
 class P_Camera;
 class P_D3D;

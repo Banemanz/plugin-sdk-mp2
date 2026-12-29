@@ -342,3 +342,10 @@ dynamicLightmapped|bool|void|K|c530|8a410cc3||?dynamicLightmapped@X_LevelDynamic
 getLevelMesh|X_LevelMesh *|void|K|bc10|8b4108c3||?getLevelMesh@X_LevelDynamicMesh@@QBEPAVX_LevelMesh@@XZ
 getMesh|P_VirtualObject *|void|K|3c70|8b4908e9||?getMesh@X_LevelDynamicMesh@@QBEPAVP_VirtualObject@@XZ
 getMeshMidpoint|M_Vector3Template<float> const &|void|K|3ca0|8b4908e9||?getMeshMidpoint@X_LevelDynamicMesh@@QBEABV?$M_Vector3Template@M@@XZ
+@P_Buffer|e2mfc.dll
+getCPUDriver|P_CPUDriver *|void|K|26b50|8b4126c3||?getCPUDriver@P_Buffer@@QBEPAVP_CPUDriver@@XZ
+getFormat|P_VertexFormat const &|void|K|5350|8d410cc3||?getFormat@P_Buffer@@QBEABVP_VertexFormat@@XZ
+getMaximumCount|unsigned int|void|K|30ee0|8b4104c3||?getMaximumCount@P_Buffer@@QBEIXZ
+getUsedCount|unsigned int|void|K|30ef0|8b4108c3||?getUsedCount@P_Buffer@@QBEIXZ
+isConstructed|bool|void|K|5ef0|8a4125c3||?isConstructed@P_Buffer@@QBE_NXZ
+isLocked|bool|void|K|5f00|8a4124c3||?isLocked@P_Buffer@@QBE_NXZ
