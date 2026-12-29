@@ -1,6 +1,6 @@
 # Labelled native class inventory
 
-Original Steam supplied PE export census: 14,432 named exports and 10,334 imports across scanned modules, including system/runtime and wrapper modules. Restricting to game modules and straightforward MSVC owner names (simple class methods, constructors, destructors and primary vtables) yields 384 module/owner groups and 6,790 named exports. Nested/template names are still retained in the full export inventory. Not all exports are unique functions; some are data, aliases, or multiple overloads. The public SDK currently implements 148 method bindings in 39 native class pairs.
+Original Steam supplied PE export census: 14,432 named exports and 10,334 imports across scanned modules, including system/runtime and wrapper modules. Restricting to game modules and straightforward MSVC owner names (simple class methods, constructors, destructors and primary vtables) yields 384 module/owner groups and 6,790 named exports. Nested/template names are still retained in the full export inventory. Not all exports are unique functions; some are data, aliases, or multiple overloads. The public SDK currently implements 244 method bindings in 46 native class pairs.
 
 Top labelled owners from the original binaries:
 
@@ -36,3 +36,7 @@ Top labelled owners from the original binaries:
 Run `python tools/scan.py "C:/Games/Max Payne 2" build/symbols` and `python tools/class_catalog.py build/symbols/exports.csv build/symbols/class_index.csv`. Include the original renderer DLL in the input directory. Class catalog is discovery only: decode exact signatures with a Microsoft C++ demangler, independently check stack/register ABI and native layout. Ghidra script imports named exports for the exact scanned original binary by SHA-256.
 
 Priority: character properties, weapon arsenal/projectiles, input/AI modes, physics and object lifecycle; camera/room/portal; renderer/material/vertex format; audio and scripting. Avoid inventing methods or publishing whole class sizes based on names alone. Relevant upstream source: https://github.com/DK22Pac/plugin-sdk and https://github.com/rv4102/max-payne-2-recomp (reference only, independent Steam checks required).
+
+
+## Expanded native interfaces (NoirFX v0.18 research)
+Seven new native class pairs and three extended classes add 96 exact bindings: P_VertexFormat, P_Primitive, P_Statistics, X_CharacterProperties, X_CharacterInput, X_PhysicalCharacter and X_WeaponArsenal; plus additional X_Character, P_VirtualObject and X_LevelRuntimeObjectBase methods. All 244 named exports checked against original Steam binaries with relocation masks; changed translation units and umbrella header cross-compiled as x86 COFF. No game runtime tests. NoirFX uses separate prop-fitted depth projections and a native room-light sampling path; the SDK remains source-only, class-organized, with no runtime ASI or dependence on graphics modifications.

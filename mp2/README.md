@@ -23,7 +23,7 @@ mp2/
 
 ## Scope
 
-39 native class pairs, 148 callable exported functions and a checked initialized-driver data accessor. Signatures are recovered from the original Microsoft-decorated exports, checked against the original PE export RVAs and executable section bytes. ABI includes x86 thiscall, static fastcall, references and pointer returns. Direct-suffixed wrappers deliberately invoke a named native virtual implementation instead of redispatching through a guessed vtable.
+46 native class pairs, 244 callable exported functions and a checked initialized-driver data accessor. Signatures are recovered from the original Microsoft-decorated exports, checked against the original PE export RVAs and executable section bytes. ABI includes x86 thiscall, static fastcall, references and pointer returns. Direct-suffixed wrappers deliberately invoke a named native virtual implementation instead of redispatching through a guessed vtable.
 
 These are **borrowed opaque native object views**, not complete reconstructed class layouts. Their constructors, copies and destructors are deleted. Do not allocate, delete, inherit, use sizeof as the engine's object size, or reinterpret a base/derived pointer without a proven adjustment. Offsets are constants for verified fields only. Caller is responsible for live ownership, correct native subtype, indexes, render/game thread and game state.
 
@@ -60,4 +60,8 @@ Generate complete export/import inventories from your own installed binaries usi
 
 ## Verification
 
-All 39 class translation units, common resolver and smoke test were compiled locally as Windows x86 COFF objects with clang; all 148 exported symbol/RVA/prefix/relocation-mask checks passed against the original Steam DLLs. The Windows game, MSVC build and final ASI linkage were not exercised. The four-byte mask and module stamp/size are revision/conflict guards, not a complete runtime fingerprint. Native allocation, class inheritance, unexported executable methods, runtime hooks and higher-level events remain future work.
+All 46 class translation units, common resolver and smoke test were compiled locally as Windows x86 COFF objects with clang; all 244 exported symbol/RVA/prefix/relocation-mask checks passed against the original Steam DLLs. The Windows game, MSVC build and final ASI linkage were not exercised. The four-byte mask and module stamp/size are revision/conflict guards, not a complete runtime fingerprint. Native allocation, class inheritance, unexported executable methods, runtime hooks and higher-level events remain future work.
+
+
+## Expanded native interfaces (NoirFX v0.18 research)
+Seven new native class pairs and three extended classes add 96 exact bindings: P_VertexFormat, P_Primitive, P_Statistics, X_CharacterProperties, X_CharacterInput, X_PhysicalCharacter and X_WeaponArsenal; plus additional X_Character, P_VirtualObject and X_LevelRuntimeObjectBase methods. All 244 named exports checked against original Steam binaries with relocation masks; changed translation units and umbrella header cross-compiled as x86 COFF. No game runtime tests. NoirFX uses separate prop-fitted depth projections and a native room-light sampling path; the SDK remains source-only, class-organized, with no runtime ASI or dependence on graphics modifications.

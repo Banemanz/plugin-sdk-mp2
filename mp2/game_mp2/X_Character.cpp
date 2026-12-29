@@ -15,6 +15,14 @@ constexpr plugin::Binding bindings[]={
     {"?isCharacterDead@X_Character@@QBE_NXZ",0xe230,0x015c818a,0xffffffff},
     {"?setShadowAlpha@X_Character@@QAEXM@Z",0xd5e0,0x0508818b,0xffffffff},
     {"?setTimeMultiplier@X_Character@@QAEXM@Z",0xf6c0,0x0424448b,0xffffffff},
+    {"?getCharacterProperties@X_Character@@QBEABVX_CharacterProperties@@XZ",0xdde0,0x01e2818d,0xffffffff},
+    {"?getCurrentPrimaryWeaponID@X_Character@@QBEHXZ",0xdef0,0x01e2c181,0xffffffff},
+    {"?getCurrentSecondaryWeaponID@X_Character@@QBEHXZ",0xdf00,0x01e2c181,0xffffffff},
+    {"?getGroundPosition@X_Character@@QBEABV?$M_Vector3Template@M@@XZ",0xf7a0,0x57f18b56,0xffffffff},
+    {"?getHeadDirection@X_Character@@QBEXAAV?$M_Vector3Template@M@@@Z",0x38de0,0x8af18b56,0xffffffff},
+    {"?getHeadPosition@X_Character@@QBEXAAV?$M_Vector3Template@M@@@Z",0x38e80,0x8af18b56,0xffffffff},
+    {"?getShootingStartPosition@X_Character@@QBEXAAV?$M_Vector3Template@M@@@Z",0x38d40,0x8af18b56,0xffffffff},
+    {"?getVelocity@X_Character@@QBEABV?$M_Vector3Template@M@@XZ",0xdee0,0x0190898b,0xffffffff},
 };
 }
 bool X_Character::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -61,5 +69,37 @@ void X_Character::setShadowAlpha(float a0) {
 void X_Character::setTimeMultiplier(float a0) {
     using Fn=void (__thiscall*)(X_Character*, float);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(this, a0);
+}
+X_CharacterProperties const & X_Character::getCharacterProperties() const {
+    using Fn=X_CharacterProperties const & (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[11]))(this);
+}
+int X_Character::getCurrentPrimaryWeaponID() const {
+    using Fn=int (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[12]))(this);
+}
+int X_Character::getCurrentSecondaryWeaponID() const {
+    using Fn=int (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[13]))(this);
+}
+M_Vector3Template<float> const & X_Character::getGroundPosition() const {
+    using Fn=M_Vector3Template<float> const & (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[14]))(this);
+}
+void X_Character::getHeadDirection(M_Vector3Template<float> & a0) const {
+    using Fn=void (__thiscall*)(X_Character const*, M_Vector3Template<float> &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[15]))(this, a0);
+}
+void X_Character::getHeadPosition(M_Vector3Template<float> & a0) const {
+    using Fn=void (__thiscall*)(X_Character const*, M_Vector3Template<float> &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[16]))(this, a0);
+}
+void X_Character::getShootingStartPosition(M_Vector3Template<float> & a0) const {
+    using Fn=void (__thiscall*)(X_Character const*, M_Vector3Template<float> &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[17]))(this, a0);
+}
+M_Vector3Template<float> const & X_Character::getVelocity() const {
+    using Fn=M_Vector3Template<float> const & (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[18]))(this);
 }
 }

@@ -17,5 +17,10 @@ public:
     int getTriangleMeshCount() const;
     bool isVolumeLightingEnabled() const;
     P_VolumeLight const & getVolumeLighting() const;
+    P_SkinMesh * getSkinMesh(int a0) const;
+    int getSkinMeshCount() const;
+    int getSkinMeshIndex(int a0) const;
+    int getTriangleMeshIndex(int a0) const;
+    bool isSkinOptimizationEnabled() const;
 };
 }

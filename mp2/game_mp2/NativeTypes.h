@@ -57,6 +57,14 @@ class X_SharedDBSurfaceMaterial;
 class X_SharedDBSurfaceMaterialContainer;
 class X_TimeUpdate;
 class X_WeaponArsenal;
+class P_SkinMesh;
+class P_Statistics;
+class P_VertexFormat;
+class X_CharacterProperties;
+class X_InputReaderInterface;
+class X_RigidBodyCharacter;
+class X_SharedDBWeapon;
+class X_WeaponInventory;
 // Verified float layouts; no native constructors or class-by-value ABI implied.
 template<class T> struct M_Vector3Template;
 template<> struct M_Vector3Template<float> { float x,y,z; };

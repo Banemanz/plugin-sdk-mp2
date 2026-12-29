@@ -11,6 +11,11 @@ constexpr plugin::Binding bindings[]={
     {"?getTriangleMeshCount@P_VirtualObject@@QBEHXZ",0x6b50,0x57565553,0xffffffff},
     {"?isVolumeLightingEnabled@P_VirtualObject@@QBE_NXZ",0x6410,0x0154918b,0xffffffff},
     {"?getVolumeLighting@P_VirtualObject@@QBEABUP_VolumeLight@@XZ",0x6430,0x0154818b,0xffffffff},
+    {"?getSkinMesh@P_VirtualObject@@QBEPAVP_SkinMesh@@H@Z",0x6d70,0x0424448b,0xffffffff},
+    {"?getSkinMeshCount@P_VirtualObject@@QBEHXZ",0x6c80,0x57565553,0xffffffff},
+    {"?getSkinMeshIndex@P_VirtualObject@@QBEHH@Z",0x6cf0,0x57565553,0xffffffff},
+    {"?getTriangleMeshIndex@P_VirtualObject@@QBEHH@Z",0x6bc0,0x57565553,0xffffffff},
+    {"?isSkinOptimizationEnabled@P_VirtualObject@@QBE_NXZ",0x5da0,0x014c818a,0xffffffff},
 };
 }
 bool P_VirtualObject::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -41,5 +46,25 @@ bool P_VirtualObject::isVolumeLightingEnabled() const {
 P_VolumeLight const & P_VirtualObject::getVolumeLighting() const {
     using Fn=P_VolumeLight const & (__thiscall*)(P_VirtualObject const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[6]))(this);
+}
+P_SkinMesh * P_VirtualObject::getSkinMesh(int a0) const {
+    using Fn=P_SkinMesh * (__thiscall*)(P_VirtualObject const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[7]))(this, a0);
+}
+int P_VirtualObject::getSkinMeshCount() const {
+    using Fn=int (__thiscall*)(P_VirtualObject const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this);
+}
+int P_VirtualObject::getSkinMeshIndex(int a0) const {
+    using Fn=int (__thiscall*)(P_VirtualObject const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this, a0);
+}
+int P_VirtualObject::getTriangleMeshIndex(int a0) const {
+    using Fn=int (__thiscall*)(P_VirtualObject const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(this, a0);
+}
+bool P_VirtualObject::isSkinOptimizationEnabled() const {
+    using Fn=bool (__thiscall*)(P_VirtualObject const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[11]))(this);
 }
 }

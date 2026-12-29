@@ -20,5 +20,13 @@ public:
     bool isCharacterDead() const;
     void setShadowAlpha(float a0);
     void setTimeMultiplier(float a0);
+    X_CharacterProperties const & getCharacterProperties() const;
+    int getCurrentPrimaryWeaponID() const;
+    int getCurrentSecondaryWeaponID() const;
+    M_Vector3Template<float> const & getGroundPosition() const;
+    void getHeadDirection(M_Vector3Template<float> & a0) const;
+    void getHeadPosition(M_Vector3Template<float> & a0) const;
+    void getShootingStartPosition(M_Vector3Template<float> & a0) const;
+    M_Vector3Template<float> const & getVelocity() const;
 };
 }
