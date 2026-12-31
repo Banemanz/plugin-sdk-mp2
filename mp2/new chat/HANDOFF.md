@@ -1,5 +1,7 @@
 # Current handoff
 
+Read [registry handoff](REGISTRY_HANDOFF.md) and [registry research](../research/OBJECT_REGISTRY.md) first. The latest revision adds checked live character discovery without changing the native binding count. Earlier handoffs remain applicable to the subsystems they describe.
+
 Read [gameplay handoff](GAMEPLAY_HANDOFF.md), [events handoff](EVENTS_HANDOFF.md), [SDK expansion](../research/SDK_EXPANSION.md) and [next steps](NEXT_STEPS.md) first. Current scope: 176 class pairs, 1,392 callable bindings, checked name/identity and ammunition helpers, and optional event adapters. Earlier notes below are historical.
 
 # Continuation

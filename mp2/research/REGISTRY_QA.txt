@@ -1,0 +1,8 @@
+Base 240f15d80503689a98baac89d87a8c0e06d747ca
+Original Steam native evidence: PASS 19 instruction/data sequences, 5 exact named exports.
+X_MessageMFC.dll SHA256 0cb2b59eec07c6fec01e5390f2a06977c8bfd733005eca87218477baec2649de
+X_GameObjectsMFC.dll SHA256 98823044e9ba0e9dfd61c0008c1831a2372cfccd7a287314cc93e50b30ae2628
+Whole remote Bindings.txt audit: 176 owners, 1392 entries, 16 DLLs, 6703 executable named export candidates; all 1392 exact symbol/RVA/four-byte prefix/relocation mask comparisons matched. This audit is of the committed catalog, not full runtime code behavior or all C++ wrapper bodies. Existing verify_bindings.py reproduces catalog/source checks with original DLLs.
+Portable tests: PASS tree lookup, malformed/cyclic nodes, array/free counts, overflow, free/allocated slots, exact character vtable/identity validation, bounded pages, output-capacity and 30000 deterministic malformed-input cases. clang++ ASan/UBSan, -Wall -Wextra -Werror.
+New Registry.cpp and RegistryExample.cpp: PASS clang++ --target=i686-pc-windows-msvc -std=c++17 -O2 -Wall -Wextra -Werror COFF compilation using matching public dependency declarations. The check_x86_compile.py utility was also run against these two new units with a minimal local fixture; 2/2 passed. No complete merged checkout, MSVC link, game runtime or player identity test.
+No new game assets, runtime ASI, guessed player globals, automatic hooks or native allocation.

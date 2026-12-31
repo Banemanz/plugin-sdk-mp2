@@ -1,5 +1,7 @@
 # General-purpose SDK continuation
 
+Current registry continuation: 176 class pairs / 1,392 verified catalog entries, read-only character pool enumeration and validated named character lookup. See [REGISTRY_HANDOFF.md](REGISTRY_HANDOFF.md). Validate against the actual game, establish human-player identity, and recover additional typed entity pools and native lifetimes before publishing spawning interfaces.
+
 Current gameplay continuation: 176 native class pairs / 1,392 named bindings, checked object-name identity and shared ammunition helpers, 36 additional classes and 16 extended classes. Read [GAMEPLAY_HANDOFF.md](GAMEPLAY_HANDOFF.md) and the gameplay QA report before changing native contracts. Live player discovery, entity lifetime, spawning, full gameplay transitions, and full merged Windows/runtime testing remain priorities.
 
 User priority (2026-12-31): broad GTA PluginSDK-like native modding support, not primarily graphics. Preserve original engine names, one class pair per owner, checked module-relative bindings, source-only linkage. Base 8ff1ff3; expansion overlay is additive. Read SDK_EXPANSION.md, MAXFX_LIGHTING_AND_SHADERS.md, AGENTS.md, original research and Bindings.txt. Do not treat 1,103 recovered method entries as complete native layouts or gameplay-tested interfaces.

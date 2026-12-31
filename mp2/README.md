@@ -23,6 +23,8 @@ mp2/
 
 ## Scope
 
+**Registry continuation:** [read-only character discovery](research/OBJECT_REGISTRY.md) adds native character enumeration and checked lookup by identity or authored name. The whole 1,392-binding catalog was independently checked against 16 original Steam DLLs; see [QA](research/REGISTRY_QA.txt). The optional `python mp2/tools/check_x86_compile.py` checks the actual full checkout's x86 COFF compilation without CI. Full merged compilation and in-game validation are still outstanding.
+
 **Current scope: 176 native class pairs, 1,392 public callable bindings, and an optional opt-in event layer.** See [gameplay and object names](research/GAMEPLAY_AND_OBJECT_NAMES.md), [gameplay QA](research/GAMEPLAY_QA.txt), [events and object access](research/EVENTS_AND_OBJECTS.md), and [SDK expansion](research/SDK_EXPANSION.md). The original scope and verification sections below are historical.
 
 Optional gameplay helpers support bounded object-name identity lookup, copied object names, shared ammunition pool inspection and checked pocket-ammo addition. They require live borrowed objects and the game thread; identity lookup does not imply a player pointer, and no weapon spawning or full damage transition is claimed. Runtime validation remains outstanding.
