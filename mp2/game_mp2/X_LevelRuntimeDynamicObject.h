@@ -20,5 +20,7 @@ public:
     P_VirtualObject * getVirtualObjectToAttachDecalsTo();
     P_BaseObject * getObjectToRenderDirect(bool a0, P_Camera * a1);
     float getBoundRadiusDirect() const;
+    bool blocksExplosion() const;
+    bool explosionAffects() const;
 };
 }

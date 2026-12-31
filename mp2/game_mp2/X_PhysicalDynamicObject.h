@@ -18,5 +18,7 @@ public:
     bool isDummy() const;
     bool isHidden() const;
     bool isKeyframed() const;
+    void applySpeedLimits();
+    bool collidesAgainstCharacters() const;
 };
 }

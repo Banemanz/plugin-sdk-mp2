@@ -2,6 +2,7 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native object view. No native size, inheritance or allocation implied.
+class X_ObjectID;
 class X_LevelRuntimeObjectBase {
 public:
     X_LevelRuntimeObjectBase()=delete;
@@ -18,5 +19,14 @@ public:
     bool isInRoom() const;
     bool isRenderedThisFrame() const;
     M_Matrix4x3Template<float> const & getTransform() const;
+    bool doesntGetLit() const;
+    float getBoundRadiusDirect() const;
+    X_ObjectID const * getOIDDirect() const;
+    bool hasBeenRendered(int a0) const;
+    bool isConstructed() const;
+    bool lightsOtherObjects() const;
+    void lookAt(M_Vector3Template<float> const & a0);
+    bool shouldBeRenderedWithAllSecondaryRooms() const;
+    bool wasRenderedInLastFrame() const;
 };
 }

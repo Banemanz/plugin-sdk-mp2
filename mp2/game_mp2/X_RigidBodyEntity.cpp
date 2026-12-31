@@ -13,6 +13,9 @@ constexpr plugin::Binding bindings[]={
     {"?isKeyframed@X_RigidBodyEntity@@QBE_NXZ",0x36d0,0x8b08418b,0xffffffff},
     {"?isPenetrating@X_RigidBodyEntity@@QBE_NI@Z",0x39d0,0x83ec8b55,0xffffffff},
     {"?isPhantom@X_RigidBodyEntity@@UBE_NXZ",0x22560,0xccc3c032,0xffffffff},
+    {"?applySpeedLimits@X_RigidBodyEntity@@QAEXXZ",0x36f0,0x83ec8b55,0xffffffff},
+    {"?forceActivate@X_RigidBodyEntity@@QAEXXZ",0x31c0,0xe908498b,0xffffffff},
+    {"?forceDeactivate@X_RigidBodyEntity@@QAEXXZ",0x31d0,0xe908498b,0xffffffff},
 };
 }
 bool X_RigidBodyEntity::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -51,5 +54,17 @@ bool X_RigidBodyEntity::isPenetrating(unsigned int a0) const {
 bool X_RigidBodyEntity::isPhantomDirect() const {
     using Fn=bool (__thiscall*)(X_RigidBodyEntity const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this);
+}
+void X_RigidBodyEntity::applySpeedLimits() {
+    using Fn=void (__thiscall*)(X_RigidBodyEntity*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this);
+}
+void X_RigidBodyEntity::forceActivate() {
+    using Fn=void (__thiscall*)(X_RigidBodyEntity*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(this);
+}
+void X_RigidBodyEntity::forceDeactivate() {
+    using Fn=void (__thiscall*)(X_RigidBodyEntity*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[11]))(this);
 }
 }

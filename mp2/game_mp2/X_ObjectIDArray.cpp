@@ -7,6 +7,7 @@ constexpr plugin::Binding bindings[]={
     {"?getTimeout@X_ObjectIDArray@@QBEMXZ",0xc300,0xc31441d9,0xffffffff},
     {"?getUsedIDsCount@X_ObjectIDArray@@QBEHXZ",0xc2f0,0x2b04418b,0xffffffff},
     {"?isValidID@X_ObjectIDArray@@QAE_NH@Z",0xc2b0,0x0424448b,0xffffffff},
+    {"?getObjectName@X_ObjectIDArray@@QAEPBDABVX_ObjectID@@@Z",0xc2d0,0x8bf18b56,0xffffffff},
 };
 }
 bool X_ObjectIDArray::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -21,5 +22,9 @@ int X_ObjectIDArray::getUsedIDsCount() const {
 bool X_ObjectIDArray::isValidID(int a0) {
     using Fn=bool (__thiscall*)(X_ObjectIDArray*, int);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[2]))(this, a0);
+}
+char const * X_ObjectIDArray::getObjectName(X_ObjectID const & a0) {
+    using Fn=char const * (__thiscall*)(X_ObjectIDArray*, X_ObjectID const &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[3]))(this, a0);
 }
 }

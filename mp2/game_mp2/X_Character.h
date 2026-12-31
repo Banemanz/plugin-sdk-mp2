@@ -11,6 +11,7 @@ class X_MessageLocalReceivers;
 class X_ObjectID;
 class X_SharedDBSkeleton;
 class X_SharedDBSkin;
+class X_CharacterProperties;
 class X_Character {
 public:
     X_Character()=delete;
@@ -101,5 +102,14 @@ public:
     void setProjectileCollisionsEnabled(bool a0);
     void setShowCrosshair(bool a0);
     void setSniperZoomOn(bool a0);
+    X_CharacterProperties & accessCharacterProperties();
+    X_Crosshair * accessCrosshair();
+    bool fillHealth();
+    bool selectedWeaponIsPrimary() const;
+    void sendVoiceEvent(char const * a0, bool a1);
+    void setDefaultDifficultyLevel();
+    void setForceUpdate();
+    void setLookAtCharacter(X_Character * a0, float a1);
+    bool tryingToChangeWeapon() const;
 };
 }

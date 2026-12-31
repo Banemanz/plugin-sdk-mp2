@@ -1,0 +1,3680 @@
+{
+  "base_commit": "a31ea6464bedbb5cb70413f5d633b1d01cefc9a2",
+  "modules": {
+    "X_AudioMFC.dll": {
+      "sha256": "975efe0460c7417ed15778796c4362f7b24a908800bd53577c0c2a1a4ecebb27",
+      "timestamp": 1066392911,
+      "image_size": 225280
+    },
+    "X_GameObjectsMFC.dll": {
+      "sha256": "98823044e9ba0e9dfd61c0008c1831a2372cfccd7a287314cc93e50b30ae2628",
+      "timestamp": 1066393072,
+      "image_size": 1925120
+    },
+    "X_Inputmfc.dll": {
+      "sha256": "196dd65447d6614c7ede82fb6f4bf902712df1dbfe15df2589d99247dd69c27c",
+      "timestamp": 1066392898,
+      "image_size": 81920
+    },
+    "X_LevelRuntimeMFC.dll": {
+      "sha256": "42565f3579eaf1f2d592cd4b60db9257d1bb1cc5d9f6de17d4a57545c14252b3",
+      "timestamp": 1066392881,
+      "image_size": 118784
+    },
+    "X_MessageMFC.dll": {
+      "sha256": "0cb2b59eec07c6fec01e5390f2a06977c8bfd733005eca87218477baec2649de",
+      "timestamp": 1066392874,
+      "image_size": 135168
+    },
+    "X_ModesMFC.dll": {
+      "sha256": "5491f25aa2d6986511c3af32754108dde2a0220c0aeb69c8db16f0f541c26556",
+      "timestamp": 1066392927,
+      "image_size": 204800
+    },
+    "X_PhysicalSimulationMFC.dll": {
+      "sha256": "cd97cb986712f7f540e7af83353f4980b6c7affc997bd657946b78ec3f77c99f",
+      "timestamp": 1066392855,
+      "image_size": 868352
+    },
+    "X_SharedDBMFC.dll": {
+      "sha256": "02684e6465ea6097a50d01a48d785d98b3197df1966f4ccb1d18e3b576375c54",
+      "timestamp": 1066392826,
+      "image_size": 450560
+    },
+    "rlmfc.dll": {
+      "sha256": "68e4d7d99d8db08bd05d414fa224eae921a72760ed8b93e377f8c51597ea2e61",
+      "timestamp": 1066392718,
+      "image_size": 397312
+    },
+    "sndmfc.dll": {
+      "sha256": "82940ecb52cdf7ccbf9115f88582ae718f6da9ed8d2a0864e6078a067b41782c",
+      "timestamp": 1066392886,
+      "image_size": 106496
+    }
+  },
+  "classes": {
+    "X_GlobalActivationSettings": {
+      "module": "X_ModesMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getCharacterTimeout",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getCharacterTimeout@X_GlobalActivationSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 78448,
+          "prefix": "d901c3cc",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getDynamicObjectTimeout",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getDynamicObjectTimeout@X_GlobalActivationSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 67280,
+          "prefix": "d94104c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_GlobalActivationSettings@@QBE_NXZ",
+          "refs": [],
+          "rva": 61184,
+          "prefix": "8a4108c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_GlobalCinematicSettings": {
+      "module": "X_ModesMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "get2DSoundMinimumPitchMultiplier",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?get2DSoundMinimumPitchMultiplier@X_GlobalCinematicSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 78448,
+          "prefix": "d901c3cc",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "get3DSoundMinimumPitchMultiplier",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?get3DSoundMinimumPitchMultiplier@X_GlobalCinematicSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 67280,
+          "prefix": "d94104c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getMusicMinimumPitchMultiplier",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getMusicMinimumPitchMultiplier@X_GlobalCinematicSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 67296,
+          "prefix": "d94108c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getSkipEstimateLength",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getSkipEstimateLength@X_GlobalCinematicSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 67344,
+          "prefix": "d9412cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getSkipStartBlock",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getSkipStartBlock@X_GlobalCinematicSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 67360,
+          "prefix": "d94130c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getWideScreenMultiplier",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getWideScreenMultiplier@X_GlobalCinematicSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 67312,
+          "prefix": "d9410cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_GlobalCinematicSettings@@QBE_NXZ",
+          "refs": [],
+          "rva": 67264,
+          "prefix": "8a4134c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_GlobalDecalAttributes": {
+      "module": "X_ModesMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getAllocationGranularity",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getAllocationGranularity@X_GlobalDecalAttributes@@QBEHXZ",
+          "refs": [],
+          "rva": 77760,
+          "prefix": "8b4108c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getDetailLevelMultiplier",
+          "ret": "float",
+          "args": [
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?getDetailLevelMultiplier@X_GlobalDecalAttributes@@QBEMH@Z",
+          "refs": [],
+          "rva": 77776,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getMaximumDecalTrianglesPerDynamicObject",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getMaximumDecalTrianglesPerDynamicObject@X_GlobalDecalAttributes@@QBEHXZ",
+          "refs": [],
+          "rva": 77744,
+          "prefix": "8b4104c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getMaximumDecalTrianglesPerRoom",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getMaximumDecalTrianglesPerRoom@X_GlobalDecalAttributes@@QBEHXZ",
+          "refs": [],
+          "rva": 77728,
+          "prefix": "8b01c3cc",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_GlobalDecalAttributes@@QBE_NXZ",
+          "refs": [],
+          "rva": 77712,
+          "prefix": "8a4118c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_GlobalLoadingScreenSettings": {
+      "module": "X_ModesMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getProgressBarHeight",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getProgressBarHeight@X_GlobalLoadingScreenSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 64224,
+          "prefix": "d94144c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getProgressBarScreenX",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getProgressBarScreenX@X_GlobalLoadingScreenSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 64176,
+          "prefix": "d94138c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getProgressBarScreenY",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getProgressBarScreenY@X_GlobalLoadingScreenSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 64192,
+          "prefix": "d9413cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getProgressBarWidth",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getProgressBarWidth@X_GlobalLoadingScreenSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 64208,
+          "prefix": "d94140c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_GlobalLoadingScreenSettings@@QBE_NXZ",
+          "refs": [],
+          "rva": 81616,
+          "prefix": "8a818000",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_GlobalModeSettings": {
+      "module": "X_ModesMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getAttractVideoInputIdleTime",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getAttractVideoInputIdleTime@X_GlobalModeSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 83680,
+          "prefix": "d9417cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_GlobalModeSettings@@QBE_NXZ",
+          "refs": [],
+          "rva": 81616,
+          "prefix": "8a818000",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_GlobalParticleSettings": {
+      "module": "X_ModesMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getScaleDownFactor",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getScaleDownFactor@X_GlobalParticleSettings@@QAEMXZ",
+          "refs": [],
+          "rva": 64112,
+          "prefix": "d94120c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_GlobalParticleSettings@@QBE_NXZ",
+          "refs": [],
+          "rva": 87056,
+          "prefix": "8a01c3cc",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_GlobalStartupSettings": {
+      "module": "X_ModesMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getNonDialogueSoundVolume",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getNonDialogueSoundVolume@X_GlobalStartupSettings@@QBEMXZ",
+          "refs": [],
+          "rva": 64096,
+          "prefix": "d9411cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_GlobalStartupSettings@@QBE_NXZ",
+          "refs": [],
+          "rva": 96912,
+          "prefix": "8a4120c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBLevelContainer": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBLevelContainer@@QBE_NXZ",
+          "refs": [],
+          "rva": 174080,
+          "prefix": "8a413cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isDemoVersion",
+          "ret": "bool",
+          "args": [],
+          "cc": "S",
+          "symbol": "?isDemoVersion@X_SharedDBLevelContainer@@SI_NXZ",
+          "refs": [],
+          "rva": 68512,
+          "prefix": "a0981a06",
+          "mask": "ff000000"
+        }
+      ]
+    },
+    "X_SharedDBSkinContainer": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getObligatoryIndices",
+          "ret": "X_SharedDBObligatoryIndices const *",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getObligatoryIndices@X_SharedDBSkinContainer@@QBEPBVX_SharedDBObligatoryIndices@@XZ",
+          "refs": [
+            "X_SharedDBObligatoryIndices"
+          ],
+          "rva": 139840,
+          "prefix": "8b413cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBSkinContainer@@QBE_NXZ",
+          "refs": [],
+          "rva": 14960,
+          "prefix": "8a4140c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBSkeletonContainer": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBSkeletonContainer@@QBE_NXZ",
+          "refs": [],
+          "rva": 174080,
+          "prefix": "8a413cc3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBProjectileContainer": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBProjectileContainer@@QBE_NXZ",
+          "refs": [],
+          "rva": 174080,
+          "prefix": "8a413cc3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBRagdollContainer": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBRagdollContainer@@QBE_NXZ",
+          "refs": [],
+          "rva": 174080,
+          "prefix": "8a413cc3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBLevelItemContainer": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBLevelItemContainer@@QBE_NXZ",
+          "refs": [],
+          "rva": 174080,
+          "prefix": "8a413cc3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBAnimationContainer": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getAnimationProperties",
+          "ret": "X_SharedDBAnimationProperties const *",
+          "args": [
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?getAnimationProperties@X_SharedDBAnimationContainer@@QBEPBVX_SharedDBAnimationProperties@@H@Z",
+          "refs": [
+            "X_SharedDBAnimationProperties"
+          ],
+          "rva": 18704,
+          "prefix": "8b41048b",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getAnimationPropertiesCount",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getAnimationPropertiesCount@X_SharedDBAnimationContainer@@QBEHXZ",
+          "refs": [],
+          "rva": 14816,
+          "prefix": "8b4110c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getAnimationPropertiesIndex",
+          "ret": "bool",
+          "args": [
+            "int &",
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?getAnimationPropertiesIndex@X_SharedDBAnimationContainer@@QBE_NAAHH@Z",
+          "refs": [],
+          "rva": 18720,
+          "prefix": "8b442408",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getRevertedAnimationIndex",
+          "ret": "int",
+          "args": [
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?getRevertedAnimationIndex@X_SharedDBAnimationContainer@@QBEHH@Z",
+          "refs": [],
+          "rva": 18496,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBAnimationContainer@@QBE_NXZ",
+          "refs": [],
+          "rva": 100640,
+          "prefix": "8a4144c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBAnimationProperties": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getAnimationIndex",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getAnimationIndex@X_SharedDBAnimationProperties@@QBEHXZ",
+          "refs": [],
+          "rva": 4192,
+          "prefix": "8b01c3cc",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getAnimationMessages",
+          "ret": "X_SharedDBAnimationMessages const *",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getAnimationMessages@X_SharedDBAnimationProperties@@QBEPBVX_SharedDBAnimationMessages@@XZ",
+          "refs": [
+            "X_SharedDBAnimationMessages"
+          ],
+          "rva": 14896,
+          "prefix": "8b4104c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBAnimationProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 14848,
+          "prefix": "8a4145c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isLastInstance",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isLastInstance@X_SharedDBAnimationProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 14912,
+          "prefix": "8b41418b",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBAnimationMessages": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getActivationFrame",
+          "ret": "int",
+          "args": [
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?getActivationFrame@X_SharedDBAnimationMessages@@QBEHH@Z",
+          "refs": [],
+          "rva": 89840,
+          "prefix": "8b41048b",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getCount",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getCount@X_SharedDBAnimationMessages@@QBEHXZ",
+          "refs": [],
+          "rva": 4192,
+          "prefix": "8b01c3cc",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBAnimationMessages@@QBE_NXZ",
+          "refs": [],
+          "rva": 14992,
+          "prefix": "8a410cc3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBShootingTarget": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getBoneCount",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getBoneCount@X_SharedDBShootingTarget@@QBEHXZ",
+          "refs": [],
+          "rva": 4336,
+          "prefix": "8b4148c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getFullPenetrationMultiplier",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getFullPenetrationMultiplier@X_SharedDBShootingTarget@@QBEMXZ",
+          "refs": [],
+          "rva": 159440,
+          "prefix": "d94124c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getMaterialIndex",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getMaterialIndex@X_SharedDBShootingTarget@@QBEHXZ",
+          "refs": [],
+          "rva": 90384,
+          "prefix": "8b4144c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getNoPenetrationMultiplier",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getNoPenetrationMultiplier@X_SharedDBShootingTarget@@QBEMXZ",
+          "refs": [],
+          "rva": 159296,
+          "prefix": "d94120c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBShootingTarget@@QBE_NXZ",
+          "refs": [],
+          "rva": 39056,
+          "prefix": "8a4150c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBPhysicalMaterialContainer": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBPhysicalMaterialContainer@@QBE_NXZ",
+          "refs": [],
+          "rva": 174080,
+          "prefix": "8a413cc3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBSoundContainer": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBSoundContainer@@QBE_NXZ",
+          "refs": [],
+          "rva": 174080,
+          "prefix": "8a413cc3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBSoundMaterial": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getSound",
+          "ret": "X_SharedDBSoundSound const *",
+          "args": [
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?getSound@X_SharedDBSoundMaterial@@QBEPBVX_SharedDBSoundSound@@H@Z",
+          "refs": [
+            "X_SharedDBSoundSound"
+          ],
+          "rva": 159392,
+          "prefix": "8b41208b",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getSoundCount",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getSoundCount@X_SharedDBSoundMaterial@@QBEHXZ",
+          "refs": [],
+          "rva": 159280,
+          "prefix": "8b411cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBSoundMaterial@@QBE_NXZ",
+          "refs": [],
+          "rva": 159360,
+          "prefix": "8a4135c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBObligatoryIndices": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getIndex",
+          "ret": "int",
+          "args": [
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?getIndex@X_SharedDBObligatoryIndices@@QBEHH@Z",
+          "refs": [],
+          "rva": 89840,
+          "prefix": "8b41048b",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getIndexCount",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getIndexCount@X_SharedDBObligatoryIndices@@QBEHXZ",
+          "refs": [],
+          "rva": 4192,
+          "prefix": "8b01c3cc",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_SharedDBObligatoryIndices@@QBE_NXZ",
+          "refs": [],
+          "rva": 89824,
+          "prefix": "8a4108c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_LevelItem": {
+      "module": "X_GameObjectsMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getObjectID",
+          "ret": "X_ObjectID const &",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getObjectID@X_LevelItem@@QBEABVX_ObjectID@@XZ",
+          "refs": [
+            "X_ObjectID"
+          ],
+          "rva": 942576,
+          "prefix": "8d819400",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_WeaponPriorityList": {
+      "module": "X_GameObjectsMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getHighestPrioritySecondaryWeapon",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getHighestPrioritySecondaryWeapon@X_WeaponPriorityList@@QBEHXZ",
+          "refs": [],
+          "rva": 551024,
+          "prefix": "56578bf1",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getHighestPriorityWeapon",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getHighestPriorityWeapon@X_WeaponPriorityList@@QBEHXZ",
+          "refs": [],
+          "rva": 550848,
+          "prefix": "56578bf1",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getNextWeapon",
+          "ret": "int",
+          "args": [
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?getNextWeapon@X_WeaponPriorityList@@QBEHH@Z",
+          "refs": [],
+          "rva": 551392,
+          "prefix": "53558b6c",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getPreviousWeapon",
+          "ret": "int",
+          "args": [
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?getPreviousWeapon@X_WeaponPriorityList@@QBEHH@Z",
+          "refs": [],
+          "rva": 551616,
+          "prefix": "53558b6c",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_WeaponPriorityList@@QBE_NXZ",
+          "refs": [],
+          "rva": 554448,
+          "prefix": "8a01c3cc",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_RigidBodyLevelItem": {
+      "module": "X_PhysicalSimulationMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getCollisionListener",
+          "ret": "X_CollisionListener *",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getCollisionListener@X_RigidBodyLevelItem@@QAEPAVX_CollisionListener@@XZ",
+          "refs": [
+            "X_CollisionListener"
+          ],
+          "rva": 137808,
+          "prefix": "8b4124c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getRuntimeLevelItemBase",
+          "ret": "X_RuntimeLevelItemBase *",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getRuntimeLevelItemBase@X_RigidBodyLevelItem@@QAEPAVX_RuntimeLevelItemBase@@XZ",
+          "refs": [
+            "X_RuntimeLevelItemBase"
+          ],
+          "rva": 63824,
+          "prefix": "8b4110c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getRuntimeLevelItemBase",
+          "ret": "X_RuntimeLevelItemBase const *",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getRuntimeLevelItemBase@X_RigidBodyLevelItem@@QBEPBVX_RuntimeLevelItemBase@@XZ",
+          "refs": [
+            "X_RuntimeLevelItemBase"
+          ],
+          "rva": 63824,
+          "prefix": "8b4110c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_RigidBodyLevelItem@@QBE_NXZ",
+          "refs": [],
+          "rva": 63808,
+          "prefix": "8a410cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isDynamicDirect",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isDynamic@X_RigidBodyLevelItem@@UBE_NXZ",
+          "refs": [],
+          "rva": 117408,
+          "prefix": "b001c3cc",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isGeometricDirect",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isGeometric@X_RigidBodyLevelItem@@UBE_NXZ",
+          "refs": [],
+          "rva": 117408,
+          "prefix": "b001c3cc",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_RigidBodyRagdollBone": {
+      "module": "X_PhysicalSimulationMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getRagdollInstance",
+          "ret": "X_RagdollInstance *",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getRagdollInstance@X_RigidBodyRagdollBone@@QAEPAVX_RagdollInstance@@XZ",
+          "refs": [
+            "X_RagdollInstance"
+          ],
+          "rva": 149760,
+          "prefix": "8b411cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_RigidBodyRagdollBone@@QBE_NXZ",
+          "refs": [],
+          "rva": 96128,
+          "prefix": "8a4120c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isDynamicDirect",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isDynamic@X_RigidBodyRagdollBone@@UBE_NXZ",
+          "refs": [],
+          "rva": 117408,
+          "prefix": "b001c3cc",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isGeometricDirect",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isGeometric@X_RigidBodyRagdollBone@@UBE_NXZ",
+          "refs": [],
+          "rva": 96160,
+          "prefix": "8b41088b",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_LineSegment": {
+      "module": "X_PhysicalSimulationMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getDirection",
+          "ret": "M_Vector3Template<float> const &",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getDirection@X_LineSegment@@QBEABV?$M_Vector3Template@M@@XZ",
+          "refs": [],
+          "rva": 141328,
+          "prefix": "8d4118c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getEnd",
+          "ret": "M_Vector3Template<float> const &",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getEnd@X_LineSegment@@QBEABV?$M_Vector3Template@M@@XZ",
+          "refs": [],
+          "rva": 452512,
+          "prefix": "8d410cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getLength",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getLength@X_LineSegment@@QBEMXZ",
+          "refs": [],
+          "rva": 572192,
+          "prefix": "d94124c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getStart",
+          "ret": "M_Vector3Template<float> const &",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getStart@X_LineSegment@@QBEABV?$M_Vector3Template@M@@XZ",
+          "refs": [],
+          "rva": 4192,
+          "prefix": "8bc1c3cc",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_LineSegment@@QBE_NXZ",
+          "refs": [],
+          "rva": 141312,
+          "prefix": "8a4128c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_FatLineSegmentTestResult": {
+      "module": "X_PhysicalSimulationMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getCollisionDistance",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getCollisionDistance@X_FatLineSegmentTestResult@@QBEMXZ",
+          "refs": [],
+          "rva": 159472,
+          "prefix": "d94104c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "hasCollided",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?hasCollided@X_FatLineSegmentTestResult@@QBE_NXZ",
+          "refs": [],
+          "rva": 149680,
+          "prefix": "8a01c3cc",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_FatLineSegmentTestResult@@QBE_NXZ",
+          "refs": [],
+          "rva": 159456,
+          "prefix": "8a4108c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_ReceiverSound": {
+      "module": "X_AudioMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getSoundInterface",
+          "ret": "X_SoundInterface *",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getSoundInterface@X_ReceiverSound@@QBEPAVX_SoundInterface@@XZ",
+          "refs": [
+            "X_SoundInterface"
+          ],
+          "rva": 36432,
+          "prefix": "8b4105c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_ReceiverSound@@QBE_NXZ",
+          "refs": [],
+          "rva": 85344,
+          "prefix": "8a4104c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_Sound": {
+      "module": "X_AudioMFC.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getMaterialName",
+          "ret": "char const *",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getMaterialName@X_Sound@@QBEPBDXZ",
+          "refs": [],
+          "rva": 95984,
+          "prefix": "8d817202",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getProperties",
+          "ret": "X_SharedDBSoundSound const *",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getProperties@X_Sound@@QBEPBVX_SharedDBSoundSound@@XZ",
+          "refs": [
+            "X_SharedDBSoundSound"
+          ],
+          "rva": 95968,
+          "prefix": "8b819202",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getSoundIndex",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getSoundIndex@X_Sound@@QBEHXZ",
+          "refs": [],
+          "rva": 96000,
+          "prefix": "8b818e02",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_Sound@@QBE_NXZ",
+          "refs": [],
+          "rva": 95936,
+          "prefix": "8a816d02",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "S_Sound": {
+      "module": "sndmfc.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getAudibility",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getAudibility@S_Sound@@QBE_NXZ",
+          "refs": [],
+          "rva": 35680,
+          "prefix": "8a815e01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getBytesPerSample",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getBytesPerSample@S_Sound@@QAEMXZ",
+          "refs": [],
+          "rva": 33952,
+          "prefix": "518b89f0",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getBytesPerSecond",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getBytesPerSecond@S_Sound@@QAEMXZ",
+          "refs": [],
+          "rva": 34000,
+          "prefix": "83ec0856",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getCurrentVolume",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getCurrentVolume@S_Sound@@QBEMXZ",
+          "refs": [],
+          "rva": 34560,
+          "prefix": "8a81ad01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getFormatString",
+          "ret": "char const *",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getFormatString@S_Sound@@QBEPBDXZ",
+          "refs": [],
+          "rva": 34480,
+          "prefix": "8b89f001",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getFrequency",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getFrequency@S_Sound@@QBEMXZ",
+          "refs": [],
+          "rva": 34416,
+          "prefix": "d9814001",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getID",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getID@S_Sound@@QBEHXZ",
+          "refs": [],
+          "rva": 33488,
+          "prefix": "8b815f01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getInternalPriority",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getInternalPriority@S_Sound@@QBEMXZ",
+          "refs": [],
+          "rva": 34736,
+          "prefix": "d981b301",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getListenerFrequencyAffects",
+          "ret": "bool",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getListenerFrequencyAffects@S_Sound@@QAE_NXZ",
+          "refs": [],
+          "rva": 34448,
+          "prefix": "8a814c01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getLoopEnd",
+          "ret": "unsigned int",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getLoopEnd@S_Sound@@QAEIXZ",
+          "refs": [],
+          "rva": 33872,
+          "prefix": "8b815501",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getLoopStart",
+          "ret": "unsigned int",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getLoopStart@S_Sound@@QAEIXZ",
+          "refs": [],
+          "rva": 33824,
+          "prefix": "8b815101",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getOcclusion",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getOcclusion@S_Sound@@QAEMXZ",
+          "refs": [],
+          "rva": 34464,
+          "prefix": "d9814401",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getPlayStart",
+          "ret": "unsigned int",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getPlayStart@S_Sound@@QAEIXZ",
+          "refs": [],
+          "rva": 33776,
+          "prefix": "8b815901",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getPlayingPosition",
+          "ret": "unsigned int",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getPlayingPosition@S_Sound@@QAEIXZ",
+          "refs": [],
+          "rva": 37424,
+          "prefix": "6aff6849",
+          "mask": "ffffff00"
+        },
+        {
+          "name": "getPriority",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getPriority@S_Sound@@QAEMXZ",
+          "refs": [],
+          "rva": 34672,
+          "prefix": "d981ae01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getPriorityOverride",
+          "ret": "bool",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getPriorityOverride@S_Sound@@QAE_NXZ",
+          "refs": [],
+          "rva": 34720,
+          "prefix": "8a81b201",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getRepeatCount",
+          "ret": "unsigned int",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getRepeatCount@S_Sound@@QAEIXZ",
+          "refs": [],
+          "rva": 34176,
+          "prefix": "8b814d01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getSamplesPerSecond",
+          "ret": "unsigned int",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getSamplesPerSecond@S_Sound@@QAEIXZ",
+          "refs": [],
+          "rva": 34112,
+          "prefix": "8b89f001",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getSoundLength",
+          "ret": "unsigned int",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getSoundLength@S_Sound@@QAEIXZ",
+          "refs": [],
+          "rva": 33936,
+          "prefix": "8b89f001",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getType",
+          "ret": "unsigned int",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getType@S_Sound@@QAEIXZ",
+          "refs": [],
+          "rva": 34224,
+          "prefix": "8b813801",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getVolume",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getVolume@S_Sound@@QBEMXZ",
+          "refs": [],
+          "rva": 34336,
+          "prefix": "d9813c01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getVolumeTrackingInterval",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getVolumeTrackingInterval@S_Sound@@QBEMXZ",
+          "refs": [],
+          "rva": 34544,
+          "prefix": "d9814801",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "is3DSound",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?is3DSound@S_Sound@@QBE_NXZ",
+          "refs": [],
+          "rva": 33920,
+          "prefix": "8a816701",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@S_Sound@@QBE_NXZ",
+          "refs": [],
+          "rva": 4352,
+          "prefix": "8a81ce01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isDialogue",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isDialogue@S_Sound@@QBE_NXZ",
+          "refs": [],
+          "rva": 34624,
+          "prefix": "8a812802",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isMultiChannelAudioEnabled",
+          "ret": "bool",
+          "args": [],
+          "cc": "S",
+          "symbol": "?isMultiChannelAudioEnabled@S_Sound@@SI_NXZ",
+          "refs": [],
+          "rva": 34816,
+          "prefix": "a0e87501",
+          "mask": "ff000000"
+        },
+        {
+          "name": "isPlayingEnabled",
+          "ret": "bool",
+          "args": [],
+          "cc": "S",
+          "symbol": "?isPlayingEnabled@S_Sound@@SI_NXZ",
+          "refs": [],
+          "rva": 34784,
+          "prefix": "a0e77501",
+          "mask": "ff000000"
+        },
+        {
+          "name": "isSoundPaused",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isSoundPaused@S_Sound@@QBE_NXZ",
+          "refs": [],
+          "rva": 33904,
+          "prefix": "8a816801",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isSoundPlaying",
+          "ret": "bool",
+          "args": [],
+          "cc": "M",
+          "symbol": "?isSoundPlaying@S_Sound@@QAE_NXZ",
+          "refs": [],
+          "rva": 33888,
+          "prefix": "8a81ad01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setAudibility",
+          "ret": "void",
+          "args": [
+            "bool"
+          ],
+          "cc": "M",
+          "symbol": "?setAudibility@S_Sound@@QAEX_N@Z",
+          "refs": [],
+          "rva": 38368,
+          "prefix": "568bf180",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setFrequency",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setFrequency@S_Sound@@QAEMM@Z",
+          "refs": [],
+          "rva": 34352,
+          "prefix": "51d94424",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setListenerFrequencyAffects",
+          "ret": "void",
+          "args": [
+            "bool"
+          ],
+          "cc": "M",
+          "symbol": "?setListenerFrequencyAffects@S_Sound@@QAEX_N@Z",
+          "refs": [],
+          "rva": 34432,
+          "prefix": "8a442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setOcclusion",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setOcclusion@S_Sound@@QAEMM@Z",
+          "refs": [],
+          "rva": 37760,
+          "prefix": "51568bf1",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setPriority",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setPriority@S_Sound@@QAEMM@Z",
+          "refs": [],
+          "rva": 34640,
+          "prefix": "518b81ae",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setPriorityOverride",
+          "ret": "bool",
+          "args": [
+            "bool"
+          ],
+          "cc": "M",
+          "symbol": "?setPriorityOverride@S_Sound@@QAE_N_N@Z",
+          "refs": [],
+          "rva": 34688,
+          "prefix": "8a542404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setRepeatCount",
+          "ret": "unsigned int",
+          "args": [
+            "unsigned int"
+          ],
+          "cc": "M",
+          "symbol": "?setRepeatCount@S_Sound@@QAEII@Z",
+          "refs": [],
+          "rva": 34128,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setVolume",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setVolume@S_Sound@@QAEMM@Z",
+          "refs": [],
+          "rva": 34240,
+          "prefix": "51d94424",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setVolumeTrackingInterval",
+          "ret": "void",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setVolumeTrackingInterval@S_Sound@@QAEXM@Z",
+          "refs": [],
+          "rva": 34512,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "S_Listener": {
+      "module": "sndmfc.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "get2DSoundFrequency",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?get2DSoundFrequency@S_Listener@@QAEMXZ",
+          "refs": [],
+          "rva": 5056,
+          "prefix": "d981e901",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "get3DSoundFrequency",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?get3DSoundFrequency@S_Listener@@QAEMXZ",
+          "refs": [],
+          "rva": 5072,
+          "prefix": "d981ed01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getChannelCount",
+          "ret": "int",
+          "args": [],
+          "cc": "S",
+          "symbol": "?getChannelCount@S_Listener@@SIHXZ",
+          "refs": [],
+          "rva": 4784,
+          "prefix": "a1307001",
+          "mask": "ff000000"
+        },
+        {
+          "name": "getDoppler",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getDoppler@S_Listener@@QBE_NXZ",
+          "refs": [],
+          "rva": 4800,
+          "prefix": "8a81fa01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getEffectsVolume",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getEffectsVolume@S_Listener@@QAEMXZ",
+          "refs": [],
+          "rva": 5040,
+          "prefix": "d981e501",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getGlobalEffectsVolume",
+          "ret": "float",
+          "args": [],
+          "cc": "S",
+          "symbol": "?getGlobalEffectsVolume@S_Listener@@SIMXZ",
+          "refs": [],
+          "rva": 5120,
+          "prefix": "d9054870",
+          "mask": "ffff0000"
+        },
+        {
+          "name": "getGlobalMusicVolume",
+          "ret": "float",
+          "args": [],
+          "cc": "S",
+          "symbol": "?getGlobalMusicVolume@S_Listener@@SIMXZ",
+          "refs": [],
+          "rva": 5104,
+          "prefix": "d9054470",
+          "mask": "ffff0000"
+        },
+        {
+          "name": "getMusicFrequency",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getMusicFrequency@S_Listener@@QAEMXZ",
+          "refs": [],
+          "rva": 5088,
+          "prefix": "d981f101",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getMusicVolume",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getMusicVolume@S_Listener@@QAEMXZ",
+          "refs": [],
+          "rva": 5024,
+          "prefix": "d981e101",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getNonDialogueSoundVolume",
+          "ret": "float",
+          "args": [],
+          "cc": "S",
+          "symbol": "?getNonDialogueSoundVolume@S_Listener@@SIMXZ",
+          "refs": [],
+          "rva": 5152,
+          "prefix": "d9054c70",
+          "mask": "ffff0000"
+        },
+        {
+          "name": "getNonDialogueSoundVolumeFader",
+          "ret": "float",
+          "args": [],
+          "cc": "S",
+          "symbol": "?getNonDialogueSoundVolumeFader@S_Listener@@SIMXZ",
+          "refs": [],
+          "rva": 5168,
+          "prefix": "d9055070",
+          "mask": "ffff0000"
+        },
+        {
+          "name": "getPriorityTimeFactor",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getPriorityTimeFactor@S_Listener@@QAEMXZ",
+          "refs": [],
+          "rva": 5264,
+          "prefix": "d981fd01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getPriorityVolumeFactor",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getPriorityVolumeFactor@S_Listener@@QAEMXZ",
+          "refs": [],
+          "rva": 5312,
+          "prefix": "d9810102",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getScaleFactor",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getScaleFactor@S_Listener@@QAEMXZ",
+          "refs": [],
+          "rva": 4960,
+          "prefix": "d981f501",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getSoundOnChannel",
+          "ret": "S_Sound const *",
+          "args": [
+            "int"
+          ],
+          "cc": "S",
+          "symbol": "?getSoundOnChannel@S_Listener@@SIPBVS_Sound@@H@Z",
+          "refs": [
+            "S_Sound"
+          ],
+          "rva": 9312,
+          "prefix": "a1b47801",
+          "mask": "ff000000"
+        },
+        {
+          "name": "getThreadPriority",
+          "ret": "int",
+          "args": [],
+          "cc": "S",
+          "symbol": "?getThreadPriority@S_Listener@@SIHXZ",
+          "refs": [],
+          "rva": 4768,
+          "prefix": "a1bc7801",
+          "mask": "ff000000"
+        },
+        {
+          "name": "getUpdateInterval",
+          "ret": "float",
+          "args": [],
+          "cc": "S",
+          "symbol": "?getUpdateInterval@S_Listener@@SIMXZ",
+          "refs": [],
+          "rva": 4752,
+          "prefix": "d9054070",
+          "mask": "ffff0000"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@S_Listener@@QBE_NXZ",
+          "refs": [],
+          "rva": 4320,
+          "prefix": "8a811c01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "set2DSoundFrequency",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?set2DSoundFrequency@S_Listener@@QAEMM@Z",
+          "refs": [],
+          "rva": 12672,
+          "prefix": "51d94424",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "set3DSoundFrequency",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?set3DSoundFrequency@S_Listener@@QAEMM@Z",
+          "refs": [],
+          "rva": 12736,
+          "prefix": "51d94424",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setDoppler",
+          "ret": "void",
+          "args": [
+            "bool"
+          ],
+          "cc": "M",
+          "symbol": "?setDoppler@S_Listener@@QAEX_N@Z",
+          "refs": [],
+          "rva": 9440,
+          "prefix": "558be98a",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setEffectsVolume",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setEffectsVolume@S_Listener@@QAEMM@Z",
+          "refs": [],
+          "rva": 12576,
+          "prefix": "51d94424",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setGlobalEffectsVolume",
+          "ret": "void",
+          "args": [
+            "float"
+          ],
+          "cc": "S",
+          "symbol": "?setGlobalEffectsVolume@S_Listener@@SIXM@Z",
+          "refs": [],
+          "rva": 13056,
+          "prefix": "a1ac7801",
+          "mask": "ff000000"
+        },
+        {
+          "name": "setGlobalMusicVolume",
+          "ret": "void",
+          "args": [
+            "float"
+          ],
+          "cc": "S",
+          "symbol": "?setGlobalMusicVolume@S_Listener@@SIXM@Z",
+          "refs": [],
+          "rva": 12864,
+          "prefix": "a1ac7801",
+          "mask": "ff000000"
+        },
+        {
+          "name": "setMusicFrequency",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setMusicFrequency@S_Listener@@QAEMM@Z",
+          "refs": [],
+          "rva": 12800,
+          "prefix": "51d94424",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setMusicVolume",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setMusicVolume@S_Listener@@QAEMM@Z",
+          "refs": [],
+          "rva": 12480,
+          "prefix": "51d94424",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setNonDialogueSoundVolume",
+          "ret": "void",
+          "args": [
+            "float"
+          ],
+          "cc": "S",
+          "symbol": "?setNonDialogueSoundVolume@S_Listener@@SIXM@Z",
+          "refs": [],
+          "rva": 5136,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setPriorityTimeFactor",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setPriorityTimeFactor@S_Listener@@QAEMM@Z",
+          "refs": [],
+          "rva": 5232,
+          "prefix": "518b81fd",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setPriorityVolumeFactor",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setPriorityVolumeFactor@S_Listener@@QAEMM@Z",
+          "refs": [],
+          "rva": 5280,
+          "prefix": "518b8101",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setScaleFactor",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setScaleFactor@S_Listener@@QAEMM@Z",
+          "refs": [],
+          "rva": 4816,
+          "prefix": "6aff68a9",
+          "mask": "ffffff00"
+        }
+      ]
+    },
+    "S_SoundOmni": {
+      "module": "sndmfc.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getFalloff",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getFalloff@S_SoundOmni@@QAEMXZ",
+          "refs": [],
+          "rva": 48128,
+          "prefix": "d9816d01",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getHotspot",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getHotspot@S_SoundOmni@@QAEMXZ",
+          "refs": [],
+          "rva": 48048,
+          "prefix": "d9816901",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@S_SoundOmni@@QBE_NXZ",
+          "refs": [],
+          "rva": 47872,
+          "prefix": "8a815d02",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setFalloff",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setFalloff@S_SoundOmni@@QAEMM@Z",
+          "refs": [],
+          "rva": 48064,
+          "prefix": "51d98169",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setHotspot",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setHotspot@S_SoundOmni@@QAEMM@Z",
+          "refs": [],
+          "rva": 47984,
+          "prefix": "51d9816d",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "S_SoundSpot": {
+      "module": "sndmfc.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getAmbient",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getAmbient@S_SoundSpot@@QAEMXZ",
+          "refs": [],
+          "rva": 50000,
+          "prefix": "d981a501",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getSpotCone",
+          "ret": "float",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getSpotCone@S_SoundSpot@@QAEMXZ",
+          "refs": [],
+          "rva": 49936,
+          "prefix": "d981a101",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@S_SoundSpot@@QBE_NXZ",
+          "refs": [],
+          "rva": 49680,
+          "prefix": "8a815e02",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setAmbient",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setAmbient@S_SoundSpot@@QAEMM@Z",
+          "refs": [],
+          "rva": 49952,
+          "prefix": "518b81a5",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setSpotCone",
+          "ret": "float",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setSpotCone@S_SoundSpot@@QAEMM@Z",
+          "refs": [],
+          "rva": 49888,
+          "prefix": "518b81a1",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "R_File": {
+      "module": "rlmfc.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getArchiveHandling",
+          "ret": "int",
+          "args": [],
+          "cc": "M",
+          "symbol": "?getArchiveHandling@R_File@@QAEHXZ",
+          "refs": [],
+          "rva": 26384,
+          "prefix": "a1409504",
+          "mask": "ff000000"
+        },
+        {
+          "name": "getPriorityArchive",
+          "ret": "char const *",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getPriorityArchive@R_File@@QBEPBDXZ",
+          "refs": [],
+          "rva": 27792,
+          "prefix": "a0a86c05",
+          "mask": "ff000000"
+        },
+        {
+          "name": "getSecondaryArchiveSearchPath",
+          "ret": "char const *",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getSecondaryArchiveSearchPath@R_File@@QBEPBDXZ",
+          "refs": [],
+          "rva": 25488,
+          "prefix": "b8b06d05",
+          "mask": "ff000000"
+        },
+        {
+          "name": "getStartupDirectory",
+          "ret": "char const *",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getStartupDirectory@R_File@@QBEPBDXZ",
+          "refs": [],
+          "rva": 26448,
+          "prefix": "b8489504",
+          "mask": "ff000000"
+        },
+        {
+          "name": "isDirectory",
+          "ret": "int",
+          "args": [
+            "char const *"
+          ],
+          "cc": "M",
+          "symbol": "?isDirectory@R_File@@QAEHPBD@Z",
+          "refs": [],
+          "rva": 38256,
+          "prefix": "8b542404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isFilenameLengthLimitationEnabled",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isFilenameLengthLimitationEnabled@R_File@@QBE_NXZ",
+          "refs": [],
+          "rva": 26432,
+          "prefix": "a0b06e05",
+          "mask": "ff000000"
+        },
+        {
+          "name": "isPriorityArchiveEnabled",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isPriorityArchiveEnabled@R_File@@QBE_NXZ",
+          "refs": [],
+          "rva": 26400,
+          "prefix": "a0a86c05",
+          "mask": "ff000000"
+        }
+      ]
+    },
+    "R_FileStream": {
+      "module": "rlmfc.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getNameDirect",
+          "ret": "char const *",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getName@R_FileStream@@UBEPBDXZ",
+          "refs": [],
+          "rva": 27344,
+          "prefix": "8b411485",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getPositionDirect",
+          "ret": "unsigned int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getPosition@R_FileStream@@UBEIXZ",
+          "refs": [],
+          "rva": 27312,
+          "prefix": "8b41082b",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "R_MemoryFile": {
+      "module": "rlmfc.dll",
+      "extension": false,
+      "methods": [
+        {
+          "name": "getFilename",
+          "ret": "char const *",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getFilename@R_MemoryFile@@QBEPBDXZ",
+          "refs": [],
+          "rva": 52928,
+          "prefix": "83793210",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getPosition",
+          "ret": "unsigned int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getPosition@R_MemoryFile@@QBEIXZ",
+          "refs": [],
+          "rva": 50656,
+          "prefix": "8b413bc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getSize",
+          "ret": "unsigned int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getSize@R_MemoryFile@@QBEIXZ",
+          "refs": [],
+          "rva": 50672,
+          "prefix": "8b4106c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_Character": {
+      "module": "X_GameObjectsMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "accessCharacterProperties",
+          "ret": "X_CharacterProperties &",
+          "args": [],
+          "cc": "M",
+          "symbol": "?accessCharacterProperties@X_Character@@QAEAAVX_CharacterProperties@@XZ",
+          "refs": [
+            "X_CharacterProperties"
+          ],
+          "rva": 56800,
+          "prefix": "8d81e201",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "accessCrosshair",
+          "ret": "X_Crosshair *",
+          "args": [],
+          "cc": "M",
+          "symbol": "?accessCrosshair@X_Character@@QAEPAVX_Crosshair@@XZ",
+          "refs": [
+            "X_Crosshair"
+          ],
+          "rva": 16640,
+          "prefix": "8d810804",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "fillHealth",
+          "ret": "bool",
+          "args": [],
+          "cc": "M",
+          "symbol": "?fillHealth@X_Character@@QAE_NXZ",
+          "refs": [],
+          "rva": 283904,
+          "prefix": "5153568b",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "selectedWeaponIsPrimary",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?selectedWeaponIsPrimary@X_Character@@QBE_NXZ",
+          "refs": [],
+          "rva": 57424,
+          "prefix": "568bf18b",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "sendVoiceEvent",
+          "ret": "void",
+          "args": [
+            "char const *",
+            "bool"
+          ],
+          "cc": "M",
+          "symbol": "?sendVoiceEvent@X_Character@@QAEXPBD_N@Z",
+          "refs": [],
+          "rva": 100208,
+          "prefix": "51538b1d",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setDefaultDifficultyLevel",
+          "ret": "void",
+          "args": [],
+          "cc": "M",
+          "symbol": "?setDefaultDifficultyLevel@X_Character@@QAEXXZ",
+          "refs": [],
+          "rva": 55888,
+          "prefix": "518b894c",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setForceUpdate",
+          "ret": "void",
+          "args": [],
+          "cc": "M",
+          "symbol": "?setForceUpdate@X_Character@@QAEXXZ",
+          "refs": [],
+          "rva": 54528,
+          "prefix": "c6815401",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setLookAtCharacter",
+          "ret": "void",
+          "args": [
+            "X_Character *",
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setLookAtCharacter@X_Character@@QAEXPAV1@M@Z",
+          "refs": [],
+          "rva": 55728,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "tryingToChangeWeapon",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?tryingToChangeWeapon@X_Character@@QBE_NXZ",
+          "refs": [],
+          "rva": 57344,
+          "prefix": "81c1e201",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_WeaponArsenal": {
+      "module": "X_GameObjectsMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "accessActiveWeaponInventory",
+          "ret": "X_WeaponInventory &",
+          "args": [],
+          "cc": "M",
+          "symbol": "?accessActiveWeaponInventory@X_WeaponArsenal@@QAEAAVX_WeaponInventory@@XZ",
+          "refs": [
+            "X_WeaponInventory"
+          ],
+          "rva": 498864,
+          "prefix": "568bf18b",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "accessWeaponInventory",
+          "ret": "X_WeaponInventory *",
+          "args": [
+            "int"
+          ],
+          "cc": "M",
+          "symbol": "?accessWeaponInventory@X_WeaponArsenal@@QAEPAVX_WeaponInventory@@H@Z",
+          "refs": [
+            "X_WeaponInventory"
+          ],
+          "rva": 499712,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "accessWeaponSet",
+          "ret": "X_WeaponSet &",
+          "args": [
+            "int"
+          ],
+          "cc": "M",
+          "symbol": "?accessWeaponSet@X_WeaponArsenal@@QAEAAVX_WeaponSet@@H@Z",
+          "refs": [
+            "X_WeaponSet"
+          ],
+          "rva": 498368,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "reload",
+          "ret": "void",
+          "args": [],
+          "cc": "M",
+          "symbol": "?reload@X_WeaponArsenal@@QAEXXZ",
+          "refs": [],
+          "rva": 499392,
+          "prefix": "53555657",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "reloadAsMuchAsPossible",
+          "ret": "void",
+          "args": [],
+          "cc": "M",
+          "symbol": "?reloadAsMuchAsPossible@X_WeaponArsenal@@QAEXXZ",
+          "refs": [],
+          "rva": 500960,
+          "prefix": "568bf1e8",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "shouldPickupAmmo",
+          "ret": "bool",
+          "args": [
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?shouldPickupAmmo@X_WeaponArsenal@@QBE_NH@Z",
+          "refs": [],
+          "rva": 501712,
+          "prefix": "83ec0c53",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "usePrimaryWeapon",
+          "ret": "void",
+          "args": [
+            "bool"
+          ],
+          "cc": "K",
+          "symbol": "?usePrimaryWeapon@X_WeaponArsenal@@QBEX_N@Z",
+          "refs": [],
+          "rva": 498064,
+          "prefix": "8b4908e9",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_CharacterProperties": {
+      "module": "X_GameObjectsMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "canCrossfadeToShootDodge",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?canCrossfadeToShootDodge@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 351040,
+          "prefix": "8a4147c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "canEndShootDodge",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?canEndShootDodge@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 490352,
+          "prefix": "8a4148c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "canShootDodgeWithCurrentWeapon",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?canShootDodgeWithCurrentWeapon@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 351008,
+          "prefix": "8a4146c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "cantPerformShootDodge",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?cantPerformShootDodge@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 351312,
+          "prefix": "8a4174c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getCanLookAt",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getCanLookAt@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 351504,
+          "prefix": "8a4176c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getCanUse",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getCanUse@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 929984,
+          "prefix": "8a4175c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getCrosshairCollidesToMe",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getCrosshairCollidesToMe@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 352256,
+          "prefix": "8a81e400",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getCurrentSecondaryWeapon",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getCurrentSecondaryWeapon@X_CharacterProperties@@QBEHXZ",
+          "refs": [],
+          "rva": 350784,
+          "prefix": "8b819a00",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getDamageFlashHitPoints",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getDamageFlashHitPoints@X_CharacterProperties@@QBEMXZ",
+          "refs": [],
+          "rva": 352192,
+          "prefix": "d981dc00",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getDamageType",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getDamageType@X_CharacterProperties@@QBEHXZ",
+          "refs": [],
+          "rva": 352224,
+          "prefix": "8b81e000",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getDeathAnim",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getDeathAnim@X_CharacterProperties@@QBEHXZ",
+          "refs": [],
+          "rva": 351856,
+          "prefix": "8b81b900",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getHearingGroup",
+          "ret": "bool",
+          "args": [
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?getHearingGroup@X_CharacterProperties@@QBE_NH@Z",
+          "refs": [],
+          "rva": 351712,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getHearingGroupCount",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getHearingGroupCount@X_CharacterProperties@@QBEHXZ",
+          "refs": [],
+          "rva": 351728,
+          "prefix": "b8030000",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getIdleAnimation",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getIdleAnimation@X_CharacterProperties@@QBEHXZ",
+          "refs": [],
+          "rva": 351792,
+          "prefix": "8b81b400",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getInstantAnimationIndex",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getInstantAnimationIndex@X_CharacterProperties@@QBEHXZ",
+          "refs": [],
+          "rva": 351424,
+          "prefix": "8b417fc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getLastKnockDirection",
+          "ret": "M_Vector3Template<float> const &",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getLastKnockDirection@X_CharacterProperties@@QBEABV?$M_Vector3Template@M@@XZ",
+          "refs": [],
+          "rva": 351456,
+          "prefix": "8d818300",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getMeleeWeapon",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getMeleeWeapon@X_CharacterProperties@@QBEHXZ",
+          "refs": [],
+          "rva": 350848,
+          "prefix": "8b81a200",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getPlayLandingAnimation",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getPlayLandingAnimation@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 350480,
+          "prefix": "8a4144c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getSecondaryWeaponInUse",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getSecondaryWeaponInUse@X_CharacterProperties@@QBEHXZ",
+          "refs": [],
+          "rva": 350816,
+          "prefix": "8b819e00",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getSelectedWeaponID",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getSelectedWeaponID@X_CharacterProperties@@QBEHXZ",
+          "refs": [],
+          "rva": 352064,
+          "prefix": "8b81d500",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getShootDodgeAnimationIndex",
+          "ret": "unsigned int",
+          "args": [
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?getShootDodgeAnimationIndex@X_CharacterProperties@@QBEIH@Z",
+          "refs": [],
+          "rva": 351152,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getShootDodgeFacingDirection",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getShootDodgeFacingDirection@X_CharacterProperties@@QBEMXZ",
+          "refs": [],
+          "rva": 351184,
+          "prefix": "d9416ac3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getShootingFrequencyMultiplier",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getShootingFrequencyMultiplier@X_CharacterProperties@@QBEMXZ",
+          "refs": [],
+          "rva": 351568,
+          "prefix": "d981ad00",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getTransform",
+          "ret": "M_Matrix4x3Template<float> const &",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getTransform@X_CharacterProperties@@QBEABV?$M_Matrix4x3Template@M@@XZ",
+          "refs": [],
+          "rva": 350672,
+          "prefix": "8d4112c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getUseAnimationIndex",
+          "ret": "int",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getUseAnimationIndex@X_CharacterProperties@@QBEHXZ",
+          "refs": [],
+          "rva": 351392,
+          "prefix": "8b417bc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "hasAnimationEnded",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?hasAnimationEnded@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 350592,
+          "prefix": "8a410ac3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "hasBulletTimeLeftToShootDodge",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?hasBulletTimeLeftToShootDodge@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 351248,
+          "prefix": "8a4172c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "hasShootDodged",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?hasShootDodged@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 351280,
+          "prefix": "8a4173c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "hasWeaponChanged",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?hasWeaponChanged@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 350688,
+          "prefix": "8a819100",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isAlerted",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isAlerted@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 679968,
+          "prefix": "8a4109c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 554448,
+          "prefix": "8a01c3cc",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isDodging",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isDodging@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 351088,
+          "prefix": "8a4145c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isDying",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isDying@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 350560,
+          "prefix": "8a4107c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isGettingDamage",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isGettingDamage@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 415824,
+          "prefix": "8a4104c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isGettingDamageFromAlly",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isGettingDamageFromAlly@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 401504,
+          "prefix": "8a4105c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isIdleAnimationLooping",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isIdleAnimationLooping@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 351824,
+          "prefix": "8a81b800",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isInCombat",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isInCombat@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 350400,
+          "prefix": "8a410bc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isPrimaryAiming",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isPrimaryAiming@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 681504,
+          "prefix": "8a410cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isSecondaryAiming",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isSecondaryAiming@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 350608,
+          "prefix": "8a410dc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isTakingAim",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isTakingAim@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 351648,
+          "prefix": "8a81b200",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isUpdateRequired",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isUpdateRequired@X_CharacterProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 351760,
+          "prefix": "8a81b300",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setAIActive",
+          "ret": "void",
+          "args": [
+            "bool"
+          ],
+          "cc": "M",
+          "symbol": "?setAIActive@X_CharacterProperties@@QAEX_N@Z",
+          "refs": [],
+          "rva": 351600,
+          "prefix": "8a442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setCanLookAt",
+          "ret": "void",
+          "args": [
+            "bool"
+          ],
+          "cc": "M",
+          "symbol": "?setCanLookAt@X_CharacterProperties@@QAEX_N@Z",
+          "refs": [],
+          "rva": 351520,
+          "prefix": "8a442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setCanUse",
+          "ret": "void",
+          "args": [
+            "bool"
+          ],
+          "cc": "M",
+          "symbol": "?setCanUse@X_CharacterProperties@@QAEX_N@Z",
+          "refs": [],
+          "rva": 351376,
+          "prefix": "8a442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setHearingGroup",
+          "ret": "void",
+          "args": [
+            "int",
+            "bool"
+          ],
+          "cc": "M",
+          "symbol": "?setHearingGroup@X_CharacterProperties@@QAEXH_N@Z",
+          "refs": [],
+          "rva": 351696,
+          "prefix": "8a442408",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setIdleAnimation",
+          "ret": "void",
+          "args": [
+            "int"
+          ],
+          "cc": "M",
+          "symbol": "?setIdleAnimation@X_CharacterProperties@@QAEXH@Z",
+          "refs": [],
+          "rva": 351776,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setIdleAnimationLooping",
+          "ret": "void",
+          "args": [
+            "bool"
+          ],
+          "cc": "M",
+          "symbol": "?setIdleAnimationLooping@X_CharacterProperties@@QAEX_N@Z",
+          "refs": [],
+          "rva": 351808,
+          "prefix": "8a442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setInstantAnimationIndex",
+          "ret": "void",
+          "args": [
+            "int"
+          ],
+          "cc": "M",
+          "symbol": "?setInstantAnimationIndex@X_CharacterProperties@@QAEXH@Z",
+          "refs": [],
+          "rva": 351440,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setShootDodgingRatio",
+          "ret": "void",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setShootDodgingRatio@X_CharacterProperties@@QAEXM@Z",
+          "refs": [],
+          "rva": 351232,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setShootingFrequencyMultiplier",
+          "ret": "void",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setShootingFrequencyMultiplier@X_CharacterProperties@@QAEXM@Z",
+          "refs": [],
+          "rva": 351584,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setUseAnimationIndex",
+          "ret": "void",
+          "args": [
+            "int"
+          ],
+          "cc": "M",
+          "symbol": "?setUseAnimationIndex@X_CharacterProperties@@QAEXH@Z",
+          "refs": [],
+          "rva": 351408,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setUseHighShootDodge",
+          "ret": "void",
+          "args": [
+            "bool"
+          ],
+          "cc": "M",
+          "symbol": "?setUseHighShootDodge@X_CharacterProperties@@QAEX_N@Z",
+          "refs": [],
+          "rva": 352112,
+          "prefix": "8a442404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setUsingBulletTime",
+          "ret": "void",
+          "args": [
+            "bool"
+          ],
+          "cc": "M",
+          "symbol": "?setUsingBulletTime@X_CharacterProperties@@QAEX_N@Z",
+          "refs": [],
+          "rva": 352144,
+          "prefix": "8a442404",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_CharacterPhysicalProperties": {
+      "module": "X_PhysicalSimulationMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "getLandingVelocity",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getLandingVelocity@X_CharacterPhysicalProperties@@QBEMXZ",
+          "refs": [],
+          "rva": 113680,
+          "prefix": "d94141c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getPhysicalTransformation",
+          "ret": "M_Matrix4x3Template<float> const &",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getPhysicalTransformation@X_CharacterPhysicalProperties@@QBEABV?$M_Matrix4x3Template@M@@XZ",
+          "refs": [],
+          "rva": 113536,
+          "prefix": "8d4104c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getUpwardVelocity",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getUpwardVelocity@X_CharacterPhysicalProperties@@QBEMXZ",
+          "refs": [],
+          "rva": 113584,
+          "prefix": "d94138c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getVisibleTransformation",
+          "ret": "void",
+          "args": [
+            "M_Matrix4x3Template<float> &"
+          ],
+          "cc": "K",
+          "symbol": "?getVisibleTransformation@X_CharacterPhysicalProperties@@QBEXAAV?$M_Matrix4x3Template@M@@@Z",
+          "refs": [],
+          "rva": 114096,
+          "prefix": "568bf157",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getYOffsetInsideController",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getYOffsetInsideController@X_CharacterPhysicalProperties@@QBEMXZ",
+          "refs": [],
+          "rva": 161344,
+          "prefix": "d94134c3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isAirborne",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isAirborne@X_CharacterPhysicalProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 113616,
+          "prefix": "8a413cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_CharacterPhysicalProperties@@QBE_NXZ",
+          "refs": [],
+          "rva": 113504,
+          "prefix": "8a4145c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_CharacterInput": {
+      "module": "X_GameObjectsMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "setInputReaderInterface",
+          "ret": "void",
+          "args": [
+            "X_InputReaderInterface *"
+          ],
+          "cc": "M",
+          "symbol": "?setInputReaderInterface@X_CharacterInput@@QAEXPAVX_InputReaderInterface@@@Z",
+          "refs": [
+            "X_InputReaderInterface"
+          ],
+          "rva": 417504,
+          "prefix": "56578b7c",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_SharedDBWeaponContainer": {
+      "module": "X_SharedDBMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "getWeaponIndex",
+          "ret": "bool",
+          "args": [
+            "int &",
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?getWeaponIndex@X_SharedDBWeaponContainer@@QBE_NAAHH@Z",
+          "refs": [],
+          "rva": 199264,
+          "prefix": "51568bf1",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_RigidBodyEntity": {
+      "module": "X_PhysicalSimulationMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "applySpeedLimits",
+          "ret": "void",
+          "args": [],
+          "cc": "M",
+          "symbol": "?applySpeedLimits@X_RigidBodyEntity@@QAEXXZ",
+          "refs": [],
+          "rva": 14064,
+          "prefix": "558bec83",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "forceActivate",
+          "ret": "void",
+          "args": [],
+          "cc": "M",
+          "symbol": "?forceActivate@X_RigidBodyEntity@@QAEXXZ",
+          "refs": [],
+          "rva": 12736,
+          "prefix": "8b4908e9",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "forceDeactivate",
+          "ret": "void",
+          "args": [],
+          "cc": "M",
+          "symbol": "?forceDeactivate@X_RigidBodyEntity@@QAEXXZ",
+          "refs": [],
+          "rva": 12752,
+          "prefix": "8b4908e9",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_RigidBodyDynamicObject": {
+      "module": "X_PhysicalSimulationMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "haltMovement",
+          "ret": "void",
+          "args": [],
+          "cc": "M",
+          "symbol": "?haltMovement@X_RigidBodyDynamicObject@@QAEXXZ",
+          "refs": [],
+          "rva": 119744,
+          "prefix": "558bec83",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "setVelocities",
+          "ret": "void",
+          "args": [
+            "M_Matrix4x3Template<float> const &",
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setVelocities@X_RigidBodyDynamicObject@@QAEXABV?$M_Matrix4x3Template@M@@M@Z",
+          "refs": [],
+          "rva": 119648,
+          "prefix": "558bec83",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_PhysicalDynamicObject": {
+      "module": "X_PhysicalSimulationMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "applySpeedLimits",
+          "ret": "void",
+          "args": [],
+          "cc": "M",
+          "symbol": "?applySpeedLimits@X_PhysicalDynamicObject@@QAEXXZ",
+          "refs": [],
+          "rva": 114800,
+          "prefix": "8b09e979",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "collidesAgainstCharacters",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?collidesAgainstCharacters@X_PhysicalDynamicObject@@QBE_NXZ",
+          "refs": [],
+          "rva": 114448,
+          "prefix": "8a4105c3",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_LevelRuntimeObjectBase": {
+      "module": "X_LevelRuntimeMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "doesntGetLit",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?doesntGetLit@X_LevelRuntimeObjectBase@@QBE_NXZ",
+          "refs": [],
+          "rva": 5248,
+          "prefix": "8a415ec3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "getBoundRadiusDirect",
+          "ret": "float",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getBoundRadius@X_LevelRuntimeObjectBase@@UBEMXZ",
+          "refs": [],
+          "rva": 5200,
+          "prefix": "d905e802",
+          "mask": "ffff0000"
+        },
+        {
+          "name": "getOIDDirect",
+          "ret": "X_ObjectID const *",
+          "args": [],
+          "cc": "K",
+          "symbol": "?getOID@X_LevelRuntimeObjectBase@@UBEPBVX_ObjectID@@XZ",
+          "refs": [
+            "X_ObjectID"
+          ],
+          "rva": 5136,
+          "prefix": "33c0c3cc",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "hasBeenRendered",
+          "ret": "bool",
+          "args": [
+            "int"
+          ],
+          "cc": "K",
+          "symbol": "?hasBeenRendered@X_LevelRuntimeObjectBase@@QBE_NH@Z",
+          "refs": [],
+          "rva": 10176,
+          "prefix": "8b542404",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "isConstructed",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?isConstructed@X_LevelRuntimeObjectBase@@QBE_NXZ",
+          "refs": [],
+          "rva": 34224,
+          "prefix": "8a818000",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "lightsOtherObjects",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?lightsOtherObjects@X_LevelRuntimeObjectBase@@QBE_NXZ",
+          "refs": [],
+          "rva": 5232,
+          "prefix": "8a415dc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "lookAt",
+          "ret": "void",
+          "args": [
+            "M_Vector3Template<float> const &"
+          ],
+          "cc": "M",
+          "symbol": "?lookAt@X_LevelRuntimeObjectBase@@QAEXABV?$M_Vector3Template@M@@@Z",
+          "refs": [],
+          "rva": 12496,
+          "prefix": "a0e4a401",
+          "mask": "ff000000"
+        },
+        {
+          "name": "shouldBeRenderedWithAllSecondaryRooms",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?shouldBeRenderedWithAllSecondaryRooms@X_LevelRuntimeObjectBase@@QBE_NXZ",
+          "refs": [],
+          "rva": 5328,
+          "prefix": "8a415cc3",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "wasRenderedInLastFrame",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?wasRenderedInLastFrame@X_LevelRuntimeObjectBase@@QBE_NXZ",
+          "refs": [],
+          "rva": 5264,
+          "prefix": "a140a401",
+          "mask": "ff000000"
+        }
+      ]
+    },
+    "X_LevelRuntimeDynamicObject": {
+      "module": "X_GameObjectsMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "blocksExplosion",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?blocksExplosion@X_LevelRuntimeDynamicObject@@QBE_NXZ",
+          "refs": [],
+          "rva": 810992,
+          "prefix": "8b899002",
+          "mask": "ffffffff"
+        },
+        {
+          "name": "explosionAffects",
+          "ret": "bool",
+          "args": [],
+          "cc": "K",
+          "symbol": "?explosionAffects@X_LevelRuntimeDynamicObject@@QBE_NXZ",
+          "refs": [],
+          "rva": 810944,
+          "prefix": "568bf18b",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_InputDeviceKeyboard": {
+      "module": "X_Inputmfc.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "clearKeyboardBuffer",
+          "ret": "void",
+          "args": [],
+          "cc": "M",
+          "symbol": "?clearKeyboardBuffer@X_InputDeviceKeyboard@@QAEXXZ",
+          "refs": [],
+          "rva": 23776,
+          "prefix": "33c0a3d8",
+          "mask": "ffffff00"
+        },
+        {
+          "name": "peekKeyboardBuffer",
+          "ret": "bool",
+          "args": [
+            "int &",
+            "char &"
+          ],
+          "cc": "M",
+          "symbol": "?peekKeyboardBuffer@X_InputDeviceKeyboard@@QAE_NAAHAAD@Z",
+          "refs": [],
+          "rva": 23920,
+          "prefix": "a1d41401",
+          "mask": "ff000000"
+        },
+        {
+          "name": "readKeyboardBuffer",
+          "ret": "bool",
+          "args": [
+            "int &",
+            "char &"
+          ],
+          "cc": "M",
+          "symbol": "?readKeyboardBuffer@X_InputDeviceKeyboard@@QAE_NAAHAAD@Z",
+          "refs": [],
+          "rva": 23840,
+          "prefix": "a1d41401",
+          "mask": "ff000000"
+        }
+      ]
+    },
+    "X_InputDeviceMouse": {
+      "module": "X_Inputmfc.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "setWheelAbsolute",
+          "ret": "void",
+          "args": [
+            "float"
+          ],
+          "cc": "M",
+          "symbol": "?setWheelAbsolute@X_InputDeviceMouse@@QAEXM@Z",
+          "refs": [],
+          "rva": 26448,
+          "prefix": "8b442404",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_MessageQueue": {
+      "module": "X_MessageMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "addMessageVerboseFilter",
+          "ret": "void",
+          "args": [
+            "int"
+          ],
+          "cc": "S",
+          "symbol": "?addMessageVerboseFilter@X_MessageQueue@@SIXH@Z",
+          "refs": [],
+          "rva": 41168,
+          "prefix": "6aff68f9",
+          "mask": "ffffff00"
+        },
+        {
+          "name": "removeAllMessageVerboseFilters",
+          "ret": "void",
+          "args": [],
+          "cc": "S",
+          "symbol": "?removeAllMessageVerboseFilters@X_MessageQueue@@SIXXZ",
+          "refs": [],
+          "rva": 41072,
+          "prefix": "64a10000",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_ObjectIDImplementationBase": {
+      "module": "X_MessageMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "getClassID",
+          "ret": "bool",
+          "args": [
+            "int &",
+            "char const *"
+          ],
+          "cc": "S",
+          "symbol": "?getClassID@X_ObjectIDImplementationBase@@SI_NAAHPBD@Z",
+          "refs": [],
+          "rva": 65568,
+          "prefix": "6aff68bc",
+          "mask": "ffffff00"
+        },
+        {
+          "name": "getClassName",
+          "ret": "char const *",
+          "args": [
+            "int"
+          ],
+          "cc": "S",
+          "symbol": "?getClassName@X_ObjectIDImplementationBase@@SIPBDH@Z",
+          "refs": [],
+          "rva": 61248,
+          "prefix": "83ec0856",
+          "mask": "ffffffff"
+        }
+      ]
+    },
+    "X_ObjectIDArray": {
+      "module": "X_MessageMFC.dll",
+      "extension": true,
+      "methods": [
+        {
+          "name": "getObjectName",
+          "ret": "char const *",
+          "args": [
+            "X_ObjectID const &"
+          ],
+          "cc": "M",
+          "symbol": "?getObjectName@X_ObjectIDArray@@QAEPBDABVX_ObjectID@@@Z",
+          "refs": [
+            "X_ObjectID"
+          ],
+          "rva": 49872,
+          "prefix": "568bf18b",
+          "mask": "ffffffff"
+        }
+      ]
+    }
+  }
+}

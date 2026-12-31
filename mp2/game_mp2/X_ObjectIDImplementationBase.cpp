@@ -8,6 +8,8 @@ constexpr plugin::Binding bindings[]={
     {"?getObjectIDTimer@X_ObjectIDImplementationBase@@SIPAVX_ObjectIDTimer@@XZ",0xe270,0x01db54a1,0x000000ff},
     {"?getTotalClassIDCount@X_ObjectIDImplementationBase@@SIHXZ",0xe240,0x01defca1,0x000000ff},
     {"?isValidClassID@X_ObjectIDImplementationBase@@SI_NH@Z",0xef90,0x5608ec83,0xffffffff},
+    {"?getClassID@X_ObjectIDImplementationBase@@SI_NAAHPBD@Z",0x10020,0xbc68ff6a,0x00ffffff},
+    {"?getClassName@X_ObjectIDImplementationBase@@SIPBDH@Z",0xef40,0x5608ec83,0xffffffff},
 };
 }
 bool X_ObjectIDImplementationBase::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -26,5 +28,13 @@ int X_ObjectIDImplementationBase::getTotalClassIDCount() {
 bool X_ObjectIDImplementationBase::isValidClassID(int a0) {
     using Fn=bool (__fastcall*)(int);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[3]))(a0);
+}
+bool X_ObjectIDImplementationBase::getClassID(int & a0, char const * a1) {
+    using Fn=bool (__fastcall*)(int &, char const *);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[4]))(a0, a1);
+}
+char const * X_ObjectIDImplementationBase::getClassName(int a0) {
+    using Fn=char const * (__fastcall*)(int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[5]))(a0);
 }
 }

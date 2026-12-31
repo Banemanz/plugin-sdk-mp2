@@ -1,6 +1,6 @@
 # Current handoff
 
-Read [events handoff](EVENTS_HANDOFF.md), [SDK expansion](../research/SDK_EXPANSION.md) and [next steps](NEXT_STEPS.md) first. Current scope: 140 class pairs, 1,108 callable bindings and optional event adapters. Earlier notes below are historical.
+Read [gameplay handoff](GAMEPLAY_HANDOFF.md), [events handoff](EVENTS_HANDOFF.md), [SDK expansion](../research/SDK_EXPANSION.md) and [next steps](NEXT_STEPS.md) first. Current scope: 176 class pairs, 1,392 callable bindings, checked name/identity and ammunition helpers, and optional event adapters. Earlier notes below are historical.
 
 # Continuation
 

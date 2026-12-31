@@ -6,6 +6,8 @@ constexpr plugin::ModuleInfo module{"X_MessageMFC.dll",0x3f8fdd2a,0x21000};
 constexpr plugin::Binding bindings[]={
     {"?getRegisteredMessagesCount@X_MessageQueue@@SIHXZ",0x8820,0x01de48a1,0x000000ff},
     {"?hasMessageVerboseFilter@X_MessageQueue@@SI_NH@Z",0x8d00,0x01deb4a1,0x000000ff},
+    {"?addMessageVerboseFilter@X_MessageQueue@@SIXH@Z",0xa0d0,0xf968ff6a,0x00ffffff},
+    {"?removeAllMessageVerboseFilters@X_MessageQueue@@SIXXZ",0xa070,0x0000a164,0xffffffff},
 };
 }
 bool X_MessageQueue::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -16,5 +18,13 @@ int X_MessageQueue::getRegisteredMessagesCount() {
 bool X_MessageQueue::hasMessageVerboseFilter(int a0) {
     using Fn=bool (__fastcall*)(int);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[1]))(a0);
+}
+void X_MessageQueue::addMessageVerboseFilter(int a0) {
+    using Fn=void (__fastcall*)(int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[2]))(a0);
+}
+void X_MessageQueue::removeAllMessageVerboseFilters() {
+    using Fn=void (__fastcall*)();
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[3]))();
 }
 }

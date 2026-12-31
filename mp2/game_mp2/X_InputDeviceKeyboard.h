@@ -15,5 +15,8 @@ public:
     bool isPressed(int a0) const;
     bool isReleased(int a0) const;
     bool isSingleClicked(int a0) const;
+    void clearKeyboardBuffer();
+    bool peekKeyboardBuffer(int & a0, char & a1);
+    bool readKeyboardBuffer(int & a0, char & a1);
 };
 }

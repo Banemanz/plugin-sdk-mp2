@@ -30,5 +30,6 @@ public:
     void setPositionSensitivityX(float a0);
     void setPositionSensitivityY(float a0);
     void setSensitivityMultiplier(float a0);
+    void setWheelAbsolute(float a0);
 };
 }

@@ -11,5 +11,7 @@ public:
     static bool IsAvailable(const char* decoratedName=nullptr) noexcept;
     static int getRegisteredMessagesCount();
     static bool hasMessageVerboseFilter(int a0);
+    static void addMessageVerboseFilter(int a0);
+    static void removeAllMessageVerboseFilters();
 };
 }

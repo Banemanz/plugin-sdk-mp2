@@ -24,6 +24,13 @@ constexpr plugin::Binding bindings[]={
     {"?addAmmo@X_WeaponArsenal@@QAEXHH@Z",0x7a530,0x6c8b5553,0xffffffff},
     {"?isVisible@X_WeaponArsenal@@QAE_NXZ",0x798c0,0xf18b5653,0xffffffff},
     {"?setActiveWeapon@X_WeaponArsenal@@QAEXH@Z",0x7a940,0xf18b5651,0xffffffff},
+    {"?accessActiveWeaponInventory@X_WeaponArsenal@@QAEAAVX_WeaponInventory@@XZ",0x79cb0,0x8bf18b56,0xffffffff},
+    {"?accessWeaponInventory@X_WeaponArsenal@@QAEPAVX_WeaponInventory@@H@Z",0x7a000,0x0424448b,0xffffffff},
+    {"?accessWeaponSet@X_WeaponArsenal@@QAEAAVX_WeaponSet@@H@Z",0x79ac0,0x0424448b,0xffffffff},
+    {"?reload@X_WeaponArsenal@@QAEXXZ",0x79ec0,0x57565553,0xffffffff},
+    {"?reloadAsMuchAsPossible@X_WeaponArsenal@@QAEXXZ",0x7a4e0,0xe8f18b56,0xffffffff},
+    {"?shouldPickupAmmo@X_WeaponArsenal@@QBE_NH@Z",0x7a7d0,0x530cec83,0xffffffff},
+    {"?usePrimaryWeapon@X_WeaponArsenal@@QBEX_N@Z",0x79990,0xe908498b,0xffffffff},
 };
 }
 bool X_WeaponArsenal::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -106,5 +113,33 @@ bool X_WeaponArsenal::isVisible() {
 void X_WeaponArsenal::setActiveWeapon(int a0) {
     using Fn=void (__thiscall*)(X_WeaponArsenal*, int);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[19]))(this, a0);
+}
+X_WeaponInventory & X_WeaponArsenal::accessActiveWeaponInventory() {
+    using Fn=X_WeaponInventory & (__thiscall*)(X_WeaponArsenal*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[20]))(this);
+}
+X_WeaponInventory * X_WeaponArsenal::accessWeaponInventory(int a0) {
+    using Fn=X_WeaponInventory * (__thiscall*)(X_WeaponArsenal*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[21]))(this, a0);
+}
+X_WeaponSet & X_WeaponArsenal::accessWeaponSet(int a0) {
+    using Fn=X_WeaponSet & (__thiscall*)(X_WeaponArsenal*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[22]))(this, a0);
+}
+void X_WeaponArsenal::reload() {
+    using Fn=void (__thiscall*)(X_WeaponArsenal*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[23]))(this);
+}
+void X_WeaponArsenal::reloadAsMuchAsPossible() {
+    using Fn=void (__thiscall*)(X_WeaponArsenal*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[24]))(this);
+}
+bool X_WeaponArsenal::shouldPickupAmmo(int a0) const {
+    using Fn=bool (__thiscall*)(X_WeaponArsenal const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[25]))(this, a0);
+}
+void X_WeaponArsenal::usePrimaryWeapon(bool a0) const {
+    using Fn=void (__thiscall*)(X_WeaponArsenal const*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[26]))(this, a0);
 }
 }

@@ -15,5 +15,7 @@ public:
     static X_ObjectIDTimer * getObjectIDTimer();
     static int getTotalClassIDCount();
     static bool isValidClassID(int a0);
+    static bool getClassID(int & a0, char const * a1);
+    static char const * getClassName(int a0);
 };
 }

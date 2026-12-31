@@ -25,6 +25,7 @@ constexpr plugin::Binding bindings[]={
     {"?setPositionSensitivityX@X_InputDeviceMouse@@QAEXM@Z",0x66f0,0x0424448b,0xffffffff},
     {"?setPositionSensitivityY@X_InputDeviceMouse@@QAEXM@Z",0x6700,0x0424448b,0xffffffff},
     {"?setSensitivityMultiplier@X_InputDeviceMouse@@QAEXM@Z",0x6a10,0x0424448b,0xffffffff},
+    {"?setWheelAbsolute@X_InputDeviceMouse@@QAEXM@Z",0x6750,0x0424448b,0xffffffff},
 };
 }
 bool X_InputDeviceMouse::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -111,5 +112,9 @@ void X_InputDeviceMouse::setPositionSensitivityY(float a0) {
 void X_InputDeviceMouse::setSensitivityMultiplier(float a0) {
     using Fn=void (__thiscall*)(X_InputDeviceMouse*, float);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[20]))(this, a0);
+}
+void X_InputDeviceMouse::setWheelAbsolute(float a0) {
+    using Fn=void (__thiscall*)(X_InputDeviceMouse*, float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[21]))(this, a0);
 }
 }

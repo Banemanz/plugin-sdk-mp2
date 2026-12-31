@@ -18,5 +18,8 @@ public:
     bool isKeyframed() const;
     bool isPenetrating(unsigned int a0) const;
     bool isPhantomDirect() const;
+    void applySpeedLimits();
+    void forceActivate();
+    void forceDeactivate();
 };
 }

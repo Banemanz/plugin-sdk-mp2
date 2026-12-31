@@ -8,6 +8,7 @@ constexpr plugin::Binding bindings[]={
     {"?getHighestSlotIndex@X_SharedDBWeaponContainer@@QBEHXZ",0x2fdc0,0xc345418b,0xffffffff},
     {"?getHighestWeaponID@X_SharedDBWeaponContainer@@QBEHXZ",0x2fda0,0xc33d418b,0xffffffff},
     {"?isConstructed@X_SharedDBWeaponContainer@@QBE_NXZ",0x2a800,0xc33c418a,0xffffffff},
+    {"?getWeaponIndex@X_SharedDBWeaponContainer@@QBE_NAAHH@Z",0x30a60,0xf18b5651,0xffffffff},
 };
 }
 bool X_SharedDBWeaponContainer::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -26,5 +27,9 @@ int X_SharedDBWeaponContainer::getHighestWeaponID() const {
 bool X_SharedDBWeaponContainer::isConstructed() const {
     using Fn=bool (__thiscall*)(X_SharedDBWeaponContainer const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[3]))(this);
+}
+bool X_SharedDBWeaponContainer::getWeaponIndex(int & a0, int a1) const {
+    using Fn=bool (__thiscall*)(X_SharedDBWeaponContainer const*, int &, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[4]))(this, a0, a1);
 }
 }

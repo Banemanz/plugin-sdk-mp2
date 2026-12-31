@@ -19,5 +19,7 @@ public:
     bool isDynamicDirect() const;
     bool isElevator() const;
     bool isGeometricDirect() const;
+    void haltMovement();
+    void setVelocities(M_Matrix4x3Template<float> const & a0, float a1);
 };
 }

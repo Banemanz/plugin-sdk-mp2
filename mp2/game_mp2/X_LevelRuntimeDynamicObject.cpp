@@ -10,6 +10,8 @@ constexpr plugin::Binding bindings[]={
     {"?getVirtualObjectToAttachDecalsTo@X_LevelRuntimeDynamicObject@@QAEPAVP_VirtualObject@@XZ",0xc5e30,0x02f0818b,0xffffffff},
     {"?getObjectToRender@X_LevelRuntimeDynamicObject@@UAEPAVP_BaseObject@@_NPAVP_Camera@@@Z",0xc6640,0x8af18b56,0xffffffff},
     {"?getBoundRadius@X_LevelRuntimeDynamicObject@@UBEMXZ",0xc5e00,0xc0898b51,0xffffffff},
+    {"?blocksExplosion@X_LevelRuntimeDynamicObject@@QBE_NXZ",0xc5ff0,0x0290898b,0xffffffff},
+    {"?explosionAffects@X_LevelRuntimeDynamicObject@@QBE_NXZ",0xc5fc0,0x8bf18b56,0xffffffff},
 };
 }
 bool X_LevelRuntimeDynamicObject::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -36,5 +38,13 @@ P_BaseObject * X_LevelRuntimeDynamicObject::getObjectToRenderDirect(bool a0, P_C
 float X_LevelRuntimeDynamicObject::getBoundRadiusDirect() const {
     using Fn=float (__thiscall*)(X_LevelRuntimeDynamicObject const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[5]))(this);
+}
+bool X_LevelRuntimeDynamicObject::blocksExplosion() const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeDynamicObject const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[6]))(this);
+}
+bool X_LevelRuntimeDynamicObject::explosionAffects() const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeDynamicObject const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[7]))(this);
 }
 }

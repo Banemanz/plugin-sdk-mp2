@@ -12,6 +12,15 @@ constexpr plugin::Binding bindings[]={
     {"?isInRoom@X_LevelRuntimeObjectBase@@QBE_NXZ",0x1430,0x3304518b,0xffffffff},
     {"?isRenderedThisFrame@X_LevelRuntimeObjectBase@@QBE_NXZ",0x14b0,0x8b60498b,0xffffffff},
     {"?getTransform@X_LevelRuntimeObjectBase@@QBEABV?$M_Matrix4x3Template@M@@XZ",0x1ab0,0xc308418d,0xffffffff},
+    {"?doesntGetLit@X_LevelRuntimeObjectBase@@QBE_NXZ",0x1480,0xc35e418a,0xffffffff},
+    {"?getBoundRadius@X_LevelRuntimeObjectBase@@UBEMXZ",0x1450,0x02e805d9,0x0000ffff},
+    {"?getOID@X_LevelRuntimeObjectBase@@UBEPBVX_ObjectID@@XZ",0x1410,0xccc3c033,0xffffffff},
+    {"?hasBeenRendered@X_LevelRuntimeObjectBase@@QBE_NH@Z",0x27c0,0x0424548b,0xffffffff},
+    {"?isConstructed@X_LevelRuntimeObjectBase@@QBE_NXZ",0x85b0,0x0080818a,0xffffffff},
+    {"?lightsOtherObjects@X_LevelRuntimeObjectBase@@QBE_NXZ",0x1470,0xc35d418a,0xffffffff},
+    {"?lookAt@X_LevelRuntimeObjectBase@@QAEXABV?$M_Vector3Template@M@@@Z",0x30d0,0x01a4e4a0,0x000000ff},
+    {"?shouldBeRenderedWithAllSecondaryRooms@X_LevelRuntimeObjectBase@@QBE_NXZ",0x14d0,0xc35c418a,0xffffffff},
+    {"?wasRenderedInLastFrame@X_LevelRuntimeObjectBase@@QBE_NXZ",0x1490,0x01a440a1,0x000000ff},
 };
 }
 bool X_LevelRuntimeObjectBase::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -46,5 +55,41 @@ bool X_LevelRuntimeObjectBase::isRenderedThisFrame() const {
 M_Matrix4x3Template<float> const & X_LevelRuntimeObjectBase::getTransform() const {
     using Fn=M_Matrix4x3Template<float> const & (__thiscall*)(X_LevelRuntimeObjectBase const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[7]))(this);
+}
+bool X_LevelRuntimeObjectBase::doesntGetLit() const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeObjectBase const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this);
+}
+float X_LevelRuntimeObjectBase::getBoundRadiusDirect() const {
+    using Fn=float (__thiscall*)(X_LevelRuntimeObjectBase const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this);
+}
+X_ObjectID const * X_LevelRuntimeObjectBase::getOIDDirect() const {
+    using Fn=X_ObjectID const * (__thiscall*)(X_LevelRuntimeObjectBase const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(this);
+}
+bool X_LevelRuntimeObjectBase::hasBeenRendered(int a0) const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeObjectBase const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[11]))(this, a0);
+}
+bool X_LevelRuntimeObjectBase::isConstructed() const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeObjectBase const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[12]))(this);
+}
+bool X_LevelRuntimeObjectBase::lightsOtherObjects() const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeObjectBase const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[13]))(this);
+}
+void X_LevelRuntimeObjectBase::lookAt(M_Vector3Template<float> const & a0) {
+    using Fn=void (__thiscall*)(X_LevelRuntimeObjectBase*, M_Vector3Template<float> const &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[14]))(this, a0);
+}
+bool X_LevelRuntimeObjectBase::shouldBeRenderedWithAllSecondaryRooms() const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeObjectBase const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[15]))(this);
+}
+bool X_LevelRuntimeObjectBase::wasRenderedInLastFrame() const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeObjectBase const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[16]))(this);
 }
 }

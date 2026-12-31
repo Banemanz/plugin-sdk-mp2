@@ -13,5 +13,6 @@ public:
     int getHighestSlotIndex() const;
     int getHighestWeaponID() const;
     bool isConstructed() const;
+    bool getWeaponIndex(int & a0, int a1) const;
 };
 }

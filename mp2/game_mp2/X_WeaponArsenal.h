@@ -2,6 +2,8 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native object view. No native size, inheritance or allocation implied.
+class X_WeaponInventory;
+class X_WeaponSet;
 class X_WeaponArsenal {
 public:
     X_WeaponArsenal()=delete;
@@ -29,5 +31,12 @@ public:
     void addAmmo(int a0, int a1);
     bool isVisible();
     void setActiveWeapon(int a0);
+    X_WeaponInventory & accessActiveWeaponInventory();
+    X_WeaponInventory * accessWeaponInventory(int a0);
+    X_WeaponSet & accessWeaponSet(int a0);
+    void reload();
+    void reloadAsMuchAsPossible();
+    bool shouldPickupAmmo(int a0) const;
+    void usePrimaryWeapon(bool a0) const;
 };
 }

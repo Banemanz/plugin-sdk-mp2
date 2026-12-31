@@ -1,0 +1,7 @@
+Base commit: a31ea6464bedbb5cb70413f5d633b1d01cefc9a2
+Local verification: PASS 284 named bindings, 3 internal helper call bindings, 18 layout/ABI instruction checks, 3 registry data exports, 10 original module SHA-256 hashes.
+Portable Clang ASan/UBSan: PASS identity, 100000 inventory fuzz/plan cases (26668 valid).
+Windows x86 COFF cross-compile with clang++ --target=i686-pc-windows-msvc -std=c++17 -O2 -Wall -Wextra -Werror: 36 new class units, 16 extension units with baseline declaration/index fixtures, 1 Gameplay.cpp. The fixtures test newly generated bodies, not the full prior SDK source. No Windows game runtime.
+Original getObjectID register arguments and getObjectName four-byte aggregate stack argument compared with generated COFF disassembly (ECX/EDX setup and push of four-byte ID before indirect call; no caller cleanup).
+Direct Git clone and archive download blocked in container; remote merge is checked by class/module/binding count and Git blob hashes. Full merged MSVC build, final ASI link, and in-game verification remain outstanding. New wrappers are explicit native call boundaries, not behavioral validation or verified complete native layouts. No original assets distributed.
+ObjectAmmoExample.cpp compile-only sample: PASS (existing API fixture); total 54 COFF objects.

@@ -23,7 +23,9 @@ mp2/
 
 ## Scope
 
-**Current scope: 140 native class pairs, 1,108 public callable bindings, and an optional opt-in event layer.** See [events and object access](research/EVENTS_AND_OBJECTS.md), [SDK expansion](research/SDK_EXPANSION.md), and [QA](research/EVENTS_QA.txt) for the limits. The original scope and verification sections below are historical.
+**Current scope: 176 native class pairs, 1,392 public callable bindings, and an optional opt-in event layer.** See [gameplay and object names](research/GAMEPLAY_AND_OBJECT_NAMES.md), [gameplay QA](research/GAMEPLAY_QA.txt), [events and object access](research/EVENTS_AND_OBJECTS.md), and [SDK expansion](research/SDK_EXPANSION.md). The original scope and verification sections below are historical.
+
+Optional gameplay helpers support bounded object-name identity lookup, copied object names, shared ammunition pool inspection and checked pocket-ammo addition. They require live borrowed objects and the game thread; identity lookup does not imply a player pointer, and no weapon spawning or full damage transition is claimed. Runtime validation remains outstanding.
 
 The event API exposes verified import-call boundaries for mode updates/rendering, character physics and room-container lifecycle. Native object pointers are borrowed for the callback only. Nothing is hooked automatically; no runtime SDK DLL or graphics dependency. Use the optional `MP2_BUILD_TESTS` and `MP2_BUILD_EXAMPLES` CMake options to build the test and example targets.
 

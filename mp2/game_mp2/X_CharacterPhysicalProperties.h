@@ -12,5 +12,12 @@ public:
     float getAckdJumpingVelocity() const;
     float getGravity() const;
     void setAckdJumpingVelocity(float a0);
+    float getLandingVelocity() const;
+    M_Matrix4x3Template<float> const & getPhysicalTransformation() const;
+    float getUpwardVelocity() const;
+    void getVisibleTransformation(M_Matrix4x3Template<float> & a0) const;
+    float getYOffsetInsideController() const;
+    bool isAirborne() const;
+    bool isConstructed() const;
 };
 }

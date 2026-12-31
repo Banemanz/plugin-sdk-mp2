@@ -12,6 +12,8 @@ constexpr plugin::Binding bindings[]={
     {"?isDummy@X_PhysicalDynamicObject@@QBE_NXZ",0x1c030,0x018b098b,0xffffffff},
     {"?isHidden@X_PhysicalDynamicObject@@QBE_NXZ",0x23380,0xc304418a,0xffffffff},
     {"?isKeyframed@X_PhysicalDynamicObject@@QBE_NXZ",0x1bf20,0xc306418a,0xffffffff},
+    {"?applySpeedLimits@X_PhysicalDynamicObject@@QAEXXZ",0x1c070,0x79e9098b,0xffffffff},
+    {"?collidesAgainstCharacters@X_PhysicalDynamicObject@@QBE_NXZ",0x1bf10,0xc305418a,0xffffffff},
 };
 }
 bool X_PhysicalDynamicObject::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -46,5 +48,13 @@ bool X_PhysicalDynamicObject::isHidden() const {
 bool X_PhysicalDynamicObject::isKeyframed() const {
     using Fn=bool (__thiscall*)(X_PhysicalDynamicObject const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[7]))(this);
+}
+void X_PhysicalDynamicObject::applySpeedLimits() {
+    using Fn=void (__thiscall*)(X_PhysicalDynamicObject*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this);
+}
+bool X_PhysicalDynamicObject::collidesAgainstCharacters() const {
+    using Fn=bool (__thiscall*)(X_PhysicalDynamicObject const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this);
 }
 }

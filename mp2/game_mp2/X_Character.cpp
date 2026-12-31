@@ -87,6 +87,15 @@ constexpr plugin::Binding bindings[]={
     {"?setProjectileCollisionsEnabled@X_Character@@QAEX_N@Z",0xea20,0x0424448a,0xffffffff},
     {"?setShowCrosshair@X_Character@@QAEX_N@Z",0xddf0,0x0408c181,0xffffffff},
     {"?setSniperZoomOn@X_Character@@QAEX_N@Z",0xd6b0,0xf18b5653,0xffffffff},
+    {"?accessCharacterProperties@X_Character@@QAEAAVX_CharacterProperties@@XZ",0xdde0,0x01e2818d,0xffffffff},
+    {"?accessCrosshair@X_Character@@QAEPAVX_Crosshair@@XZ",0x4100,0x0408818d,0xffffffff},
+    {"?fillHealth@X_Character@@QAE_NXZ",0x45500,0x8b565351,0xffffffff},
+    {"?selectedWeaponIsPrimary@X_Character@@QBE_NXZ",0xe050,0x8bf18b56,0xffffffff},
+    {"?sendVoiceEvent@X_Character@@QAEXPBD_N@Z",0x18770,0x1d8b5351,0xffffffff},
+    {"?setDefaultDifficultyLevel@X_Character@@QAEXXZ",0xda50,0x4c898b51,0xffffffff},
+    {"?setForceUpdate@X_Character@@QAEXXZ",0xd500,0x015481c6,0xffffffff},
+    {"?setLookAtCharacter@X_Character@@QAEXPAV1@M@Z",0xd9b0,0x0424448b,0xffffffff},
+    {"?tryingToChangeWeapon@X_Character@@QBE_NXZ",0xe000,0x01e2c181,0xffffffff},
 };
 }
 bool X_Character::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -421,5 +430,41 @@ void X_Character::setShowCrosshair(bool a0) {
 void X_Character::setSniperZoomOn(bool a0) {
     using Fn=void (__thiscall*)(X_Character*, bool);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[82]))(this, a0);
+}
+X_CharacterProperties & X_Character::accessCharacterProperties() {
+    using Fn=X_CharacterProperties & (__thiscall*)(X_Character*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[83]))(this);
+}
+X_Crosshair * X_Character::accessCrosshair() {
+    using Fn=X_Crosshair * (__thiscall*)(X_Character*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[84]))(this);
+}
+bool X_Character::fillHealth() {
+    using Fn=bool (__thiscall*)(X_Character*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[85]))(this);
+}
+bool X_Character::selectedWeaponIsPrimary() const {
+    using Fn=bool (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[86]))(this);
+}
+void X_Character::sendVoiceEvent(char const * a0, bool a1) {
+    using Fn=void (__thiscall*)(X_Character*, char const *, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[87]))(this, a0, a1);
+}
+void X_Character::setDefaultDifficultyLevel() {
+    using Fn=void (__thiscall*)(X_Character*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[88]))(this);
+}
+void X_Character::setForceUpdate() {
+    using Fn=void (__thiscall*)(X_Character*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[89]))(this);
+}
+void X_Character::setLookAtCharacter(X_Character * a0, float a1) {
+    using Fn=void (__thiscall*)(X_Character*, X_Character *, float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[90]))(this, a0, a1);
+}
+bool X_Character::tryingToChangeWeapon() const {
+    using Fn=bool (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[91]))(this);
 }
 }
