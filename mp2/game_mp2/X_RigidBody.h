@@ -12,5 +12,7 @@ public:
     X_HavokGeometry * getGeometry(int a0) const;
     int getGeometryCount() const;
     bool isConstructed() const;
+    int getConcaveGeometryCount() const;
+    bool isInside(M_Vector3Template<float> const & a0) const;
 };
 }

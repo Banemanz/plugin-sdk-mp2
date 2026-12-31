@@ -2,6 +2,15 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native object view. No native size, inheritance or allocation implied.
+class X_AimSetup;
+class X_CharacterCollidingTriggers;
+class X_Crosshair;
+class X_DifficultyLevelContainer;
+class X_LevelRuntimeFSM;
+class X_MessageLocalReceivers;
+class X_ObjectID;
+class X_SharedDBSkeleton;
+class X_SharedDBSkin;
 class X_Character {
 public:
     X_Character()=delete;
@@ -28,5 +37,69 @@ public:
     void getHeadPosition(M_Vector3Template<float> & a0) const;
     void getShootingStartPosition(M_Vector3Template<float> & a0) const;
     M_Vector3Template<float> const & getVelocity() const;
+    static float getActivationTimeout();
+    float getActiveWeaponFOVMultiplier() const;
+    int getActiveWeaponHUDOverlayToUse() const;
+    float getActiveWeaponZoomInSpeed() const;
+    X_AimSetup * getAimSetupObject() const;
+    int getAmmoInClips() const;
+    int getAmmoInPocket(int a0) const;
+    M_Vector3Template<float> const & getAnimationVelocity() const;
+    float getAverageHealthInLevel() const;
+    float getCharacterIdling() const;
+    int getClassIDDirect() const;
+    X_CharacterCollidingTriggers * getCollidingTriggers();
+    X_CharacterCollidingTriggers const * getCollidingTriggers() const;
+    X_Crosshair const * getCrosshair() const;
+    float getDifficultyLevel() const;
+    X_DifficultyLevelContainer const * getDifficultyLevelContainer() const;
+    X_LevelRuntimeFSM * getFSM() const;
+    M_Vector3Template<float> const & getGravityVelocity() const;
+    int getHUDHealthSpriteIndex() const;
+    X_MessageLocalReceivers const & getLocalMessageReceivers() const;
+    X_Character * getLookAtCharacter() const;
+    float getLookAtCharacterRadius() const;
+    static float getMaxDragDownAngle();
+    static float getMaxSlopeAngle();
+    static bool getMenuAutoAimToggle();
+    static bool getMenuAutoWeaponSelectToggle();
+    M_Vector3Template<float> const & getMeshToCapsuleDelta() const;
+    int getNextWeaponID() const;
+    float getNormalizedHealthToRegenerate() const;
+    int getNumberOfDeaths() const;
+    X_ObjectID const * getOIDDirect() const;
+    int getSecondaryShotCount(int a0) const;
+    M_Matrix4x3Template<float> const & getSetupTransform() const;
+    X_SharedDBSkeleton const * getSharedDBSkeleton() const;
+    X_SharedDBSkin const * getSharedDBSkin() const;
+    int getSkinIndex() const;
+    M_Vector3Template<float> const & getTargetOffset() const;
+    M_Vector3Template<float> const & getTargetPosition() const;
+    float getTimeSpentToPlayLevel() const;
+    float getTimedModeNetTimeSpent() const;
+    float getTimedModeTimeLeft() const;
+    int getUseAnimationIndex() const;
+    int getWeaponTotalAmmo(int a0) const;
+    bool hasWeaponAmmo(int a0) const;
+    bool hasWeaponInfiniteAmmo(int a0) const;
+    bool isClipFull() const;
+    bool isConstructed() const;
+    bool isDodgeImmortal() const;
+    bool isHidden() const;
+    bool isInCinematicMode() const;
+    bool isInLevel() const;
+    bool isProjectileCollisionsEnabled() const;
+    bool isUsingShortRangeWeapon() const;
+    bool isWeaponAvailable(int a0) const;
+    static void setActivationTimeout(float a0);
+    void setActiveWeapon(int a0);
+    void setDodgeImmortal(bool a0);
+    static void setMaxDragDownAngle(float a0);
+    static void setMaxSlopeAngle(float a0);
+    static void setMenuAutoAimToggle(bool a0);
+    static void setMenuAutoWeaponSelectToggle(bool a0);
+    void setProjectileCollisionsEnabled(bool a0);
+    void setShowCrosshair(bool a0);
+    void setSniperZoomOn(bool a0);
 };
 }

@@ -1,3 +1,7 @@
+# Current handoff
+
+Read [SDK expansion](../research/SDK_EXPANSION.md) and [next steps](NEXT_STEPS.md) first. Earlier notes below are historical.
+
 # Continuation
 
 The user explicitly requested GTA PluginSDK-style organization. Public entry is mp2/plugin_mp2.h, 53 class pairs under mp2/game_mp2, shared/PluginBase resolves checked Steam x86 native exports. The former mp2/include/mp2sdk research-topic headers have been removed from the public tree and archived as text in research/metadata; portable shadow prototypes are under research/prototypes. Mod names belong only in provenance docs, never public class files.

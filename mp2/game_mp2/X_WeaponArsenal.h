@@ -26,5 +26,8 @@ public:
     bool hasWeaponAmmo(int a0) const;
     bool isClipEmpty() const;
     bool isClipFull() const;
+    void addAmmo(int a0, int a1);
+    bool isVisible();
+    void setActiveWeapon(int a0);
 };
 }

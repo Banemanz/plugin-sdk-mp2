@@ -1,0 +1,16 @@
+#pragma once
+#include "NativeTypes.h"
+namespace mp2 {
+// Borrowed native view. Never allocate, delete, inherit, or use sizeof as native size.
+class X_ObjectIDArray {
+public:
+    X_ObjectIDArray()=delete;
+    X_ObjectIDArray(const X_ObjectIDArray&)=delete;
+    X_ObjectIDArray& operator=(const X_ObjectIDArray&)=delete;
+    ~X_ObjectIDArray()=delete;
+    static bool IsAvailable(const char* decoratedName=nullptr) noexcept;
+    float getTimeout() const;
+    int getUsedIDsCount() const;
+    bool isValidID(int a0);
+};
+}

@@ -1,0 +1,10 @@
+PluginSDK-MP2 expansion — 2026-12-31
+Base remote commit: 8ff1ff34c2bcf9e411031e92eb511b19d4ce1b9b
+
+PASS 806 new named export RVAs and executable section bounds; four-byte code prefixes and relocation masks; 11 full original module SHA-256 identities, PE timestamp and image size.
+PASS Re-generation from the same original modules produced identical ExpansionBindings.json.
+PASS 84 new class source files and 8 existing-class extension translation units (92 total), plus umbrella-header smoke and gameplay examples (94 COFF objects), compiled using clang++ -target i686-pc-windows-msvc -std=c++17 -Werror. Existing-class merge and umbrella tests used a synthetic baseline fixture matching the relevant source shapes and binding counts; this is not a full original repository build.
+PASS Synthetic additive merge (199 files), mismatched baseline rejected, duplicate application rejected.
+PASS Live GitHub pinned tree inventory checked: no name collisions across 84 new class pairs; all 8 original class pairs match expected blob SHAs, binding counts and insertion structure. 54 original class groups / 297 method entries verified by reading the current remote binding catalog.
+
+Not tested: full merged checkout, MSVC project build, link against actual original SDK, game runtime calls or hook lifetimes. Native signatures reconstructed from decorated exports, not independently semantically verified; pointer/argument ownership and units remain caller responsibilities. No full original native class sizes or inheritance are claimed. No remote modifications: direct Git access is blocked by container DNS/network restrictions, and no push was requested. Remote connector reads were available.

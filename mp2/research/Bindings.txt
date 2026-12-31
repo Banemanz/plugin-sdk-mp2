@@ -69,6 +69,8 @@ setFalloffRange|void|float|M|13ec0|d9442404||?setFalloffRange@P_SpotLight@@QAEXM
 setDirection|void|float, float, float|M|132d0|81c14801||?setDirection@P_DirectionalLight@@QAEXMMM@Z
 @P_VirtualLight|e2mfc.dll
 getSceneIndex|int|void|K|1b310|8b811c01||?getSceneIndex@P_VirtualLight@@QBEHXZ
+getMaximumLightsPerObject|unsigned int|void|S|12f90|a1d8f705|ff000000|?getMaximumLightsPerObject@P_VirtualLight@@SIIXZ
+setMaximumLightsPerObject|void|unsigned int|S|12f80|890dd8f7|ffff0000|?setMaximumLightsPerObject@P_VirtualLight@@SIXI@Z
 @P_VirtualObject|e2mfc.dll
 getPrimitive|P_Primitive *|int|K|6a10|8b442404||?getPrimitive@P_VirtualObject@@QBEPAVP_Primitive@@H@Z
 getPrimitiveCount|int|void|K|6650|8b812801||?getPrimitiveCount@P_VirtualObject@@QBEHXZ
@@ -102,6 +104,70 @@ getHeadDirection|void|M_Vector3Template<float> &|K|38de0|568bf18a||?getHeadDirec
 getHeadPosition|void|M_Vector3Template<float> &|K|38e80|568bf18a||?getHeadPosition@X_Character@@QBEXAAV?$M_Vector3Template@M@@@Z
 getShootingStartPosition|void|M_Vector3Template<float> &|K|38d40|568bf18a||?getShootingStartPosition@X_Character@@QBEXAAV?$M_Vector3Template@M@@@Z
 getVelocity|M_Vector3Template<float> const &|void|K|dee0|8b899001||?getVelocity@X_Character@@QBEABV?$M_Vector3Template@M@@XZ
+getActivationTimeout|float|void|S|e3c0|d9058871|ffff0000|?getActivationTimeout@X_Character@@SIMXZ
+getActiveWeaponFOVMultiplier|float|void|K|d830|8b89dc02||?getActiveWeaponFOVMultiplier@X_Character@@QBEMXZ
+getActiveWeaponHUDOverlayToUse|int|void|K|d870|8b89dc02||?getActiveWeaponHUDOverlayToUse@X_Character@@QBEHXZ
+getActiveWeaponZoomInSpeed|float|void|K|d850|8b89dc02||?getActiveWeaponZoomInSpeed@X_Character@@QBEMXZ
+getAimSetupObject|X_AimSetup *|void|K|d7b0|8b815403||?getAimSetupObject@X_Character@@QBEPAVX_AimSetup@@XZ
+getAmmoInClips|int|void|K|df40|8b89dc02||?getAmmoInClips@X_Character@@QBEHXZ
+getAmmoInPocket|int|int|K|df20|8b442404||?getAmmoInPocket@X_Character@@QBEHH@Z
+getAnimationVelocity|M_Vector3Template<float> const &|void|K|dee0|8b899001||?getAnimationVelocity@X_Character@@QBEABV?$M_Vector3Template@M@@XZ
+getAverageHealthInLevel|float|void|K|e260|d9814405||?getAverageHealthInLevel@X_Character@@QBEMXZ
+getCharacterIdling|float|void|K|d760|d9815c05||?getCharacterIdling@X_Character@@QBEMXZ
+getClassIDDirect|int|void|K|2bc40|a1fca818|ff000000|?getClassID@X_Character@@UBEHXZ
+getCollidingTriggers|X_CharacterCollidingTriggers *|void|M|e140|8b817805||?getCollidingTriggers@X_Character@@QAEPAVX_CharacterCollidingTriggers@@XZ
+getCollidingTriggers|X_CharacterCollidingTriggers const *|void|K|e140|8b817805||?getCollidingTriggers@X_Character@@QBEPBVX_CharacterCollidingTriggers@@XZ
+getCrosshair|X_Crosshair const *|void|K|4100|8d810804||?getCrosshair@X_Character@@QBEPBVX_Crosshair@@XZ
+getDifficultyLevel|float|void|K|d750|d905a071|ffff0000|?getDifficultyLevel@X_Character@@QBEMXZ
+getDifficultyLevelContainer|X_DifficultyLevelContainer const *|void|K|da40|8b814c03||?getDifficultyLevelContainer@X_Character@@QBEPBVX_DifficultyLevelContainer@@XZ
+getFSM|X_LevelRuntimeFSM *|void|K|e090|8b810005||?getFSM@X_Character@@QBEPAVX_LevelRuntimeFSM@@XZ
+getGravityVelocity|M_Vector3Template<float> const &|void|K|fa80|8a154872|ffff0000|?getGravityVelocity@X_Character@@QBEABV?$M_Vector3Template@M@@XZ
+getHUDHealthSpriteIndex|int|void|K|db20|8b89f404||?getHUDHealthSpriteIndex@X_Character@@QBEHXZ
+getLocalMessageReceivers|X_MessageLocalReceivers const &|void|K|e100|8d811401||?getLocalMessageReceivers@X_Character@@QBEABVX_MessageLocalReceivers@@XZ
+getLookAtCharacter|X_Character *|void|K|d9d0|8b81ec03||?getLookAtCharacter@X_Character@@QBEPAV1@XZ
+getLookAtCharacterRadius|float|void|K|d9e0|d981f003||?getLookAtCharacterRadius@X_Character@@QBEMXZ
+getMaxDragDownAngle|float|void|S|e0d0|d90508a9|ffff0000|?getMaxDragDownAngle@X_Character@@SIMXZ
+getMaxSlopeAngle|float|void|S|e0b0|d90504a9|ffff0000|?getMaxSlopeAngle@X_Character@@SIMXZ
+getMenuAutoAimToggle|bool|void|S|d520|a00da918|ff000000|?getMenuAutoAimToggle@X_Character@@SI_NXZ
+getMenuAutoWeaponSelectToggle|bool|void|S|e0f0|a00ca918|ff000000|?getMenuAutoWeaponSelectToggle@X_Character@@SI_NXZ
+getMeshToCapsuleDelta|M_Vector3Template<float> const &|void|K|d780|8d815e01||?getMeshToCapsuleDelta@X_Character@@QBEABV?$M_Vector3Template@M@@XZ
+getNextWeaponID|int|void|K|df10|81c1e201||?getNextWeaponID@X_Character@@QBEHXZ
+getNormalizedHealthToRegenerate|float|void|K|de80|51568bf1||?getNormalizedHealthToRegenerate@X_Character@@QBEMXZ
+getNumberOfDeaths|int|void|K|e270|8b814005||?getNumberOfDeaths@X_Character@@QBEHXZ
+getOIDDirect|X_ObjectID const *|void|K|d770|8d81d900||?getOID@X_Character@@UBEPBVX_ObjectID@@XZ
+getSecondaryShotCount|int|int|K|dfd0|8b442404||?getSecondaryShotCount@X_Character@@QBEHH@Z
+getSetupTransform|M_Matrix4x3Template<float> const &|void|K|e3d0|8a81b404||?getSetupTransform@X_Character@@QBEABV?$M_Matrix4x3Template@M@@XZ
+getSharedDBSkeleton|X_SharedDBSkeleton const *|void|K|d7f0|8b81f804||?getSharedDBSkeleton@X_Character@@QBEPBVX_SharedDBSkeleton@@XZ
+getSharedDBSkin|X_SharedDBSkin const *|void|K|d7e0|8b81f404||?getSharedDBSkin@X_Character@@QBEPBVX_SharedDBSkin@@XZ
+getSkinIndex|int|void|K|ded0|8b81f004||?getSkinIndex@X_Character@@QBEHXZ
+getTargetOffset|M_Vector3Template<float> const &|void|K|f6e0|83ec1453||?getTargetOffset@X_Character@@QBEABV?$M_Vector3Template@M@@XZ
+getTargetPosition|M_Vector3Template<float> const &|void|K|114e0|568bf157||?getTargetPosition@X_Character@@QBEABV?$M_Vector3Template@M@@XZ
+getTimeSpentToPlayLevel|float|void|K|e280|d9814805||?getTimeSpentToPlayLevel@X_Character@@QBEMXZ
+getTimedModeNetTimeSpent|float|void|K|e2a0|d9815405||?getTimedModeNetTimeSpent@X_Character@@QBEMXZ
+getTimedModeTimeLeft|float|void|K|e290|d9815005||?getTimedModeTimeLeft@X_Character@@QBEMXZ
+getUseAnimationIndex|int|void|K|e150|8b818405||?getUseAnimationIndex@X_Character@@QBEHXZ
+getWeaponTotalAmmo|int|int|K|df90|8b89dc02||?getWeaponTotalAmmo@X_Character@@QBEHH@Z
+hasWeaponAmmo|bool|int|K|dfa0|8b89dc02||?hasWeaponAmmo@X_Character@@QBE_NH@Z
+hasWeaponInfiniteAmmo|bool|int|K|df50|8b442404||?hasWeaponInfiniteAmmo@X_Character@@QBE_NH@Z
+isClipFull|bool|void|K|dff0|8b89dc02||?isClipFull@X_Character@@QBE_NXZ
+isConstructed|bool|void|K|d4c0|8a810801||?isConstructed@X_Character@@QBE_NXZ
+isDodgeImmortal|bool|void|K|e240|8a814703||?isDodgeImmortal@X_Character@@QBE_NXZ
+isHidden|bool|void|K|d7a0|8a815d01||?isHidden@X_Character@@QBE_NXZ
+isInCinematicMode|bool|void|K|e080|8b899801||?isInCinematicMode@X_Character@@QBE_NXZ
+isInLevel|bool|void|K|d790|83c130ff||?isInLevel@X_Character@@QBE_NXZ
+isProjectileCollisionsEnabled|bool|void|K|ea10|8a81e101||?isProjectileCollisionsEnabled@X_Character@@QBE_NXZ
+isUsingShortRangeWeapon|bool|void|K|dfb0|8b89dc02||?isUsingShortRangeWeapon@X_Character@@QBE_NXZ
+isWeaponAvailable|bool|int|K|df70|8b442404||?isWeaponAvailable@X_Character@@QBE_NH@Z
+setActivationTimeout|void|float|S|e3b0|8b442404||?setActivationTimeout@X_Character@@SIXM@Z
+setActiveWeapon|void|int|M|f650|568bf18b||?setActiveWeapon@X_Character@@QAEXH@Z
+setDodgeImmortal|void|bool|M|e250|8a442404||?setDodgeImmortal@X_Character@@QAEX_N@Z
+setMaxDragDownAngle|void|float|S|e0c0|8b442404||?setMaxDragDownAngle@X_Character@@SIXM@Z
+setMaxSlopeAngle|void|float|S|e0a0|8b442404||?setMaxSlopeAngle@X_Character@@SIXM@Z
+setMenuAutoAimToggle|void|bool|S|d510|880d0da9|ffff0000|?setMenuAutoAimToggle@X_Character@@SIX_N@Z
+setMenuAutoWeaponSelectToggle|void|bool|S|e0e0|880d0ca9|ffff0000|?setMenuAutoWeaponSelectToggle@X_Character@@SIX_N@Z
+setProjectileCollisionsEnabled|void|bool|M|ea20|8a442404||?setProjectileCollisionsEnabled@X_Character@@QAEX_N@Z
+setShowCrosshair|void|bool|M|ddf0|81c10804||?setShowCrosshair@X_Character@@QAEX_N@Z
+setSniperZoomOn|void|bool|M|d6b0|53568bf1||?setSniperZoomOn@X_Character@@QAEX_N@Z
 @X_CharacterPhysicalProperties|X_PhysicalSimulationMFC.dll
 getAckdJumpingVelocity|float|void|K|1bbf0|d9413dc3||?getAckdJumpingVelocity@X_CharacterPhysicalProperties@@QBEMXZ
 getGravity|float|void|K|1bb70|d901c3cc||?getGravity@X_CharacterPhysicalProperties@@QBEMXZ
@@ -154,6 +220,28 @@ isSkyBox|bool|void|K|2eb20|8a4132c3||?isSkyBox@X_SharedDBSurfaceMaterial@@QBE_NX
 getInstance|X_SharedDB *|void|S|1000|a1480206|ff000000|?getInstance@X_SharedDB@@SIPAV1@XZ
 getSurfaceMaterialContainer|X_SharedDBSurfaceMaterialContainer const *|void|K|1060|8b01c3cc||?getSurfaceMaterialContainer@X_SharedDB@@QBEPBVX_SharedDBSurfaceMaterialContainer@@XZ
 getLevelContainer|X_SharedDBLevelContainer const *|void|K|160a0|8b4130c3||?getLevelContainer@X_SharedDB@@QBEPBVX_SharedDBLevelContainer@@XZ
+getCameraPathContainer|X_SharedDBCameraPathContainer const *|void|K|26e20|8b4138c3||?getCameraPathContainer@X_SharedDB@@QBEPBVX_SharedDBCameraPathContainer@@XZ
+getDecalContainer|X_SharedDBDecalContainer const *|void|K|22240|8b413cc3||?getDecalContainer@X_SharedDB@@QBEPBVX_SharedDBDecalContainer@@XZ
+getFlareContainer|X_SharedDBFlareContainer const *|void|K|1110|8b4150c3||?getFlareContainer@X_SharedDB@@QBEPBVX_SharedDBFlareContainer@@XZ
+getGraphicNovelPageContainer|X_SharedDBGraphicNovelPageContainer const *|void|K|10d0|8b4134c3||?getGraphicNovelPageContainer@X_SharedDB@@QBEPBVX_SharedDBGraphicNovelPageContainer@@XZ
+getLevelItemContainer|X_SharedDBLevelItemContainer const *|void|K|1090|8b4114c3||?getLevelItemContainer@X_SharedDB@@QBEPBVX_SharedDBLevelItemContainer@@XZ
+getMessageBatchContainer|X_SharedDBMessageBatchContainer const *|void|K|16110|8b4144c3||?getMessageBatchContainer@X_SharedDB@@QBEPBVX_SharedDBMessageBatchContainer@@XZ
+getMusicContainer|X_SharedDBMusicContainer const *|void|K|16170|8b4124c3||?getMusicContainer@X_SharedDB@@QBEPBVX_SharedDBMusicContainer@@XZ
+getParticleContainer|X_SharedDBParticleContainer const *|void|K|1070|8b4108c3||?getParticleContainer@X_SharedDB@@QBEPBVX_SharedDBParticleContainer@@XZ
+getPhysicalMaterialContainer|X_SharedDBPhysicalMaterialContainer const *|void|K|19af0|8b4154c3||?getPhysicalMaterialContainer@X_SharedDB@@QBEPBVX_SharedDBPhysicalMaterialContainer@@XZ
+getProjectileContainer|X_SharedDBProjectileContainer const *|void|K|1080|8b410cc3||?getProjectileContainer@X_SharedDB@@QBEPBVX_SharedDBProjectileContainer@@XZ
+getRagdollContainer|X_SharedDBRagdollContainer const *|void|K|1100|8b414cc3||?getRagdollContainer@X_SharedDB@@QBEPBVX_SharedDBRagdollContainer@@XZ
+getSkeletonContainer|X_SharedDBSkeletonContainer const *|void|K|26e30|8b411cc3||?getSkeletonContainer@X_SharedDB@@QBEPBVX_SharedDBSkeletonContainer@@XZ
+getSkinContainer|X_SharedDBSkinContainer const *|void|K|10b0|8b4120c3||?getSkinContainer@X_SharedDB@@QBEPBVX_SharedDBSkinContainer@@XZ
+getSkinItemContainer|X_SharedDBSkinItemContainer const *|void|K|39e0|8b4110c3||?getSkinItemContainer@X_SharedDB@@QBEPBVX_SharedDBSkinItemContainer@@XZ
+getSoundCategoryContainer|X_SharedDBSoundCategoryContainer const *|void|K|10c0|8b4128c3||?getSoundCategoryContainer@X_SharedDB@@QBEPBVX_SharedDBSoundCategoryContainer@@XZ
+getSoundEnvironmentContainer|X_SharedDBSoundEnvironmentContainer const *|void|K|3a30|8b4104c3||?getSoundEnvironmentContainer@X_SharedDB@@QBEPBVX_SharedDBSoundEnvironmentContainer@@XZ
+getSoundIDLimits|X_SharedDBSoundIDLimits const *|void|K|1120|8b4158c3||?getSoundIDLimits@X_SharedDB@@QBEPBVX_SharedDBSoundIDLimits@@XZ
+getStoryEventContainer|X_SharedDBStoryEventContainer const *|void|K|10f0|8b4148c3||?getStoryEventContainer@X_SharedDB@@QBEPBVX_SharedDBStoryEventContainer@@XZ
+getStringTable|X_SharedDBStringTable const *|void|K|10e0|8b4140c3||?getStringTable@X_SharedDB@@QBEPBVX_SharedDBStringTable@@XZ
+getWeaponContainer|X_SharedDBWeaponContainer const *|void|K|10a0|8b4118c3||?getWeaponContainer@X_SharedDB@@QBEPBVX_SharedDBWeaponContainer@@XZ
+getWorldSphereContainer|X_SharedDBWorldSphereContainer const *|void|K|27040|8b412cc3||?getWorldSphereContainer@X_SharedDB@@QBEPBVX_SharedDBWorldSphereContainer@@XZ
+isConstructed|bool|void|K|71a0|8a415cc3||?isConstructed@X_SharedDB@@QBE_NXZ
 @X_InputControlButton|X_Inputmfc.dll
 get|bool|void|K|3100|568bf18b||?get@X_InputControlButton@@QBE_NXZ
 getReleased|bool|void|K|32a0|568bf18b||?getReleased@X_InputControlButton@@QBE_NXZ
@@ -166,6 +254,13 @@ getAbsoluteTime|float|void|K|1460|d94108c3||?getAbsoluteTime@X_TimeUpdate@@QBEMX
 getRelativeTime|float|void|K|1450|d94104c3||?getRelativeTime@X_TimeUpdate@@QBEMXZ
 @X_ModeBase|X_ModesMFC.dll
 getTimeUpdate|X_TimeUpdate const &|void|K|d640|8d4172c3||?getTimeUpdate@X_ModeBase@@QBEABVX_TimeUpdate@@XZ
+getAudioInterface|X_AudioInterface *|void|K|d630|8b4167c3||?getAudioInterface@X_ModeBase@@QBEPAVX_AudioInterface@@XZ
+getInputDevice|X_Input *|void|K|d610|8b416bc3||?getInputDevice@X_ModeBase@@QBEPAVX_Input@@XZ
+getVideoInterface|X_VideoInterface *|void|K|d620|8b4163c3||?getVideoInterface@X_ModeBase@@QBEPAVX_VideoInterface@@XZ
+isConstructed|bool|void|K|d600|8a4162c3||?isConstructed@X_ModeBase@@QBE_NXZ
+isFadingInDirect|bool|void|K|d7e0|8a416fc3||?isFadingIn@X_ModeBase@@UBE_NXZ
+isFadingOutDirect|bool|void|K|d7f0|8a4170c3||?isFadingOut@X_ModeBase@@UBE_NXZ
+resetTimer|void|void|M|d650|568d7172||?resetTimer@X_ModeBase@@QAEXXZ
 @X_LineSegmentTestResult|X_PhysicalSimulationMFC.dll
 getSurfaceMaterialIndex|int|void|K|24900|8b411cc3||?getSurfaceMaterialIndex@X_LineSegmentTestResult@@QBEHXZ
 hasCollided|bool|void|K|248c0|8a4101c3||?hasCollided@X_LineSegmentTestResult@@QBE_NXZ
@@ -174,6 +269,13 @@ getInstance|X_LineSegmentTest *|void|S|23370|a1904b0c|ff000000|?getInstance@X_Li
 findClosestPointOfCollision|void|X_LineSegmentTestResult *, X_LineSegment const &, unsigned int, unsigned int, X_RigidBody const *, X_RigidBody const *|M|23aa0|558bec83||?findClosestPointOfCollision@X_LineSegmentTest@@QAEXPAVX_LineSegmentTestResult@@ABVX_LineSegment@@IIPBVX_RigidBody@@2@Z
 @X_PhysicalDynamicObject|X_PhysicalSimulationMFC.dll
 getRigidBody|X_RigidBody *|void|K|ccb0|8b01c3cc||?getRigidBody@X_PhysicalDynamicObject@@QBEPAVX_RigidBody@@XZ
+getCurrentVelocity|float|float|K|1bf60|8b09e919||?getCurrentVelocity@X_PhysicalDynamicObject@@QBEMM@Z
+getRigidBodyDynamicObject|X_RigidBodyDynamicObject *|void|K|ccb0|8b01c3cc||?getRigidBodyDynamicObject@X_PhysicalDynamicObject@@QBEPAVX_RigidBodyDynamicObject@@XZ
+isActive|bool|void|K|21460|8b09e949||?isActive@X_PhysicalDynamicObject@@QBE_NXZ
+isConstructed|bool|void|K|10680|8a4110c3||?isConstructed@X_PhysicalDynamicObject@@QBE_NXZ
+isDummy|bool|void|K|1c030|8b098b01||?isDummy@X_PhysicalDynamicObject@@QBE_NXZ
+isHidden|bool|void|K|23380|8a4104c3||?isHidden@X_PhysicalDynamicObject@@QBE_NXZ
+isKeyframed|bool|void|K|1bf20|8a4106c3||?isKeyframed@X_PhysicalDynamicObject@@QBE_NXZ
 @X_DetailLevel|X_GameObjectsMFC.dll
 getPixelShaderSkinning|bool|void|S|fc3c0|a06f6b1a|ff000000|?getPixelShaderSkinning@X_DetailLevel@@SI_NXZ
 setPixelShaderSkinning|void|bool|S|fc3d0|880d6f6b|ffff0000|?setPixelShaderSkinning@X_DetailLevel@@SIX_N@Z
@@ -200,6 +302,8 @@ setNormalsValid|void|void|M|6090|c6411801||?setNormalsValid@P_TriangleMeshBase@@
 getGeometry|X_HavokGeometry *|int|K|1590|8b0156ff||?getGeometry@X_RigidBody@@QBEPAVX_HavokGeometry@@H@Z
 getGeometryCount|int|void|K|1090|8b0156ff||?getGeometryCount@X_RigidBody@@QBEHXZ
 isConstructed|bool|void|K|23380|8a4104c3||?isConstructed@X_RigidBody@@QBE_NXZ
+getConcaveGeometryCount|int|void|K|17d0|53555657||?getConcaveGeometryCount@X_RigidBody@@QBEHXZ
+isInside|bool|M_Vector3Template<float> const &|K|1f50|558bec83||?isInside@X_RigidBody@@QBE_NABV?$M_Vector3Template@M@@@Z
 @X_Projectile|X_GameObjectsMFC.dll
 getExplosionVisualization|bool|void|S|897a0|a0d8811a|ff000000|?getExplosionVisualization@X_Projectile@@SI_NXZ
 setExplosionVisualization|void|bool|S|89790|880dd881|ffff0000|?setExplosionVisualization@X_Projectile@@SIX_N@Z
@@ -239,6 +343,9 @@ hasActiveWeaponBeenSet|bool|void|K|79980|8b510433||?hasActiveWeaponBeenSet@X_Wea
 hasWeaponAmmo|bool|int|K|7a6d0|8b442404||?hasWeaponAmmo@X_WeaponArsenal@@QBE_NH@Z
 isClipEmpty|bool|void|K|799a0|56578bf9||?isClipEmpty@X_WeaponArsenal@@QBE_NXZ
 isClipFull|bool|void|K|79f40|5355568b||?isClipFull@X_WeaponArsenal@@QBE_NXZ
+addAmmo|void|int, int|M|7a530|53558b6c||?addAmmo@X_WeaponArsenal@@QAEXHH@Z
+isVisible|bool|void|M|798c0|53568bf1||?isVisible@X_WeaponArsenal@@QAE_NXZ
+setActiveWeapon|void|int|M|7a940|51568bf1||?setActiveWeapon@X_WeaponArsenal@@QAEXH@Z
 @X_CharacterProperties|X_GameObjectsMFC.dll
 enableShadow|void|bool|M|560b0|8a442404||?enableShadow@X_CharacterProperties@@QAEX_N@Z
 getAimAngle|float|void|K|559b0|d9410ec3||?getAimAngle@X_CharacterProperties@@QBEMXZ
@@ -333,6 +440,26 @@ getPointLight|X_LevelPointLight const *|int|K|1690|8b442404||?getPointLight@X_Le
 getPointLightCount|int|void|K|1680|8b4134c3||?getPointLightCount@X_Level@@QBEHXZ
 getRoom|X_LevelRoom const *|int|K|15d0|8b442404||?getRoom@X_Level@@QBEPBVX_LevelRoom@@H@Z
 getRoomCount|int|void|K|15c0|8b410cc3||?getRoomCount@X_Level@@QBEHXZ
+getEnemy|X_LevelEnemy const *|int|K|1650|8b442404||?getEnemy@X_Level@@QBEPBVX_LevelEnemy@@H@Z
+getEnemyCount|int|void|K|1640|8b411cc3||?getEnemyCount@X_Level@@QBEHXZ
+getExit|X_LevelExit const *|int|K|15f0|8b442404||?getExit@X_Level@@QBEPBVX_LevelExit@@H@Z
+getExitCount|int|void|K|15e0|8b4114c3||?getExitCount@X_Level@@QBEHXZ
+getFSM|X_LevelFSM const *|int|K|16b0|8b442404||?getFSM@X_Level@@QBEPBVX_LevelFSM@@H@Z
+getFSMCount|int|void|K|16a0|8b4144c3||?getFSMCount@X_Level@@QBEHXZ
+getFlare|X_LevelFlare const *|int|K|1710|8b442404||?getFlare@X_Level@@QBEPBVX_LevelFlare@@H@Z
+getFlareCount|int|void|K|1700|8b415cc3||?getFlareCount@X_Level@@QBEHXZ
+getJumppoint|X_LevelJumppoint const *|int|K|1610|8b442404||?getJumppoint@X_Level@@QBEPBVX_LevelJumppoint@@H@Z
+getJumppointCount|int|void|K|1600|8b4124c3||?getJumppointCount@X_Level@@QBEHXZ
+getLevelItem|X_LevelLevelItem const *|int|K|1670|8b442404||?getLevelItem@X_Level@@QBEPBVX_LevelLevelItem@@H@Z
+getLevelItemCount|int|void|K|1660|8b413cc3||?getLevelItemCount@X_Level@@QBEHXZ
+getMirror|X_LevelMirror const *|int|K|1730|8b442404||?getMirror@X_Level@@QBEPBVX_LevelMirror@@H@Z
+getMirrorCount|int|void|K|1720|8b4164c3||?getMirrorCount@X_Level@@QBEHXZ
+getPhysicalWorldSize|float|void|K|1740|d9416cc3||?getPhysicalWorldSize@X_Level@@QBEMXZ
+getTrigger|X_LevelTrigger const *|int|K|16e0|8b442404||?getTrigger@X_Level@@QBEPBVX_LevelTrigger@@H@Z
+getTriggerCount|int|void|K|16d0|8b414cc3||?getTriggerCount@X_Level@@QBEHXZ
+getWaypoint|X_LevelWaypoint const *|int|K|1630|8b442404||?getWaypoint@X_Level@@QBEPBVX_LevelWaypoint@@H@Z
+getWaypointCount|int|void|K|1620|8b412cc3||?getWaypointCount@X_Level@@QBEHXZ
+isConstructed|bool|void|K|15b0|8a818000||?isConstructed@X_Level@@QBE_NXZ
 @X_LevelPointLight|X_LevelMFC.dll
 getLight|P_PointLight *|void|K|c510|8b4104c3||?getLight@X_LevelPointLight@@QBEPAVP_PointLight@@XZ
 getRoomIndex|int|void|K|bc10|8b4108c3||?getRoomIndex@X_LevelPointLight@@QBEHXZ
@@ -349,3 +476,766 @@ getMaximumCount|unsigned int|void|K|30ee0|8b4104c3||?getMaximumCount@P_Buffer@@Q
 getUsedCount|unsigned int|void|K|30ef0|8b4108c3||?getUsedCount@P_Buffer@@QBEIXZ
 isConstructed|bool|void|K|5ef0|8a4125c3||?isConstructed@P_Buffer@@QBE_NXZ
 isLocked|bool|void|K|5f00|8a4124c3||?isLocked@P_Buffer@@QBE_NXZ
+@X_GlobalConfig|X_ModesMFC.dll
+getActivationSettings|X_GlobalActivationSettings *|void|K|10d50|8b4121c3||?getActivationSettings@X_GlobalConfig@@QBEPAVX_GlobalActivationSettings@@XZ
+getCameraAttributes|X_GlobalCameraAttributes *|void|K|10d00|8b4105c3||?getCameraAttributes@X_GlobalConfig@@QBEPAVX_GlobalCameraAttributes@@XZ
+getCharacterAttributes|X_GlobalCharacterAttributes *|void|K|10d10|8b4109c3||?getCharacterAttributes@X_GlobalConfig@@QBEPAVX_GlobalCharacterAttributes@@XZ
+getCinematicSettings|X_GlobalCinematicSettings *|void|K|10d30|8b4111c3||?getCinematicSettings@X_GlobalConfig@@QBEPAVX_GlobalCinematicSettings@@XZ
+getCrosshairAttributes|X_GlobalCrosshairAttributes *|void|K|10dd0|8b4141c3||?getCrosshairAttributes@X_GlobalConfig@@QBEPAVX_GlobalCrosshairAttributes@@XZ
+getDecalAttributes|X_GlobalDecalAttributes *|void|K|10b0|8b4119c3||?getDecalAttributes@X_GlobalConfig@@QBEPAVX_GlobalDecalAttributes@@XZ
+getGameModeSettings|X_GlobalGameModeSettings *|void|K|10db0|8b4139c3||?getGameModeSettings@X_GlobalConfig@@QBEPAVX_GlobalGameModeSettings@@XZ
+getLoadingScreenSettings|X_GlobalLoadingScreenSettings *|void|K|10d90|8b4131c3||?getLoadingScreenSettings@X_GlobalConfig@@QBEPAVX_GlobalLoadingScreenSettings@@XZ
+getModeSettings|X_GlobalModeSettings *|void|K|10dc0|8b413dc3||?getModeSettings@X_GlobalConfig@@QBEPAVX_GlobalModeSettings@@XZ
+getPainkillerSettings|X_GlobalPainkillerSettings *|void|K|10d70|8b4129c3||?getPainkillerSettings@X_GlobalConfig@@QBEPAVX_GlobalPainkillerSettings@@XZ
+getParticleSettings|X_GlobalParticleSettings *|void|K|10d60|8b4125c3||?getParticleSettings@X_GlobalConfig@@QBEPAVX_GlobalParticleSettings@@XZ
+getPathSettings|X_GlobalPathSettings *|void|K|10d20|8b410dc3||?getPathSettings@X_GlobalConfig@@QBEPAVX_GlobalPathSettings@@XZ
+getProjectileAttributes|X_GlobalProjectileAttributes *|void|K|10d40|8b4115c3||?getProjectileAttributes@X_GlobalConfig@@QBEPAVX_GlobalProjectileAttributes@@XZ
+getSaveGameSettings|X_GlobalSaveGameSettings *|void|K|10d0|8b411dc3||?getSaveGameSettings@X_GlobalConfig@@QBEPAVX_GlobalSaveGameSettings@@XZ
+getSlowMotionSettings|X_GlobalSlowMotionSettings *|void|K|10da0|8b4135c3||?getSlowMotionSettings@X_GlobalConfig@@QBEPAVX_GlobalSlowMotionSettings@@XZ
+getStartupSettings|X_GlobalStartupSettings *|void|K|10d80|8b412dc3||?getStartupSettings@X_GlobalConfig@@QBEPAVX_GlobalStartupSettings@@XZ
+isConstructed|bool|void|K|10c60|8a4104c3||?isConstructed@X_GlobalConfig@@QBE_NXZ
+@X_GlobalSlowMotionSettings|X_ModesMFC.dll
+getEfficiencyDecreaseDelayAfterKill|float|void|K|fa90|d94128c3||?getEfficiencyDecreaseDelayAfterKill@X_GlobalSlowMotionSettings@@QBEMXZ
+getEfficiencyDecreaseSpeed|float|void|K|10710|d9412cc3||?getEfficiencyDecreaseSpeed@X_GlobalSlowMotionSettings@@QBEMXZ
+getEfficiencyIncreaseBlendTime|float|void|K|fae0|d94144c3||?getEfficiencyIncreaseBlendTime@X_GlobalSlowMotionSettings@@QBEMXZ
+getEfficiencyIncreasePerKill|float|void|K|fa80|d94124c3||?getEfficiencyIncreasePerKill@X_GlobalSlowMotionSettings@@QBEMXZ
+getHeartbeatSoundInterval|float|void|K|fa70|d94120c3||?getHeartbeatSoundInterval@X_GlobalSlowMotionSettings@@QBEMXZ
+getInBlendTime|float|void|K|fac0|d9413cc3||?getInBlendTime@X_GlobalSlowMotionSettings@@QBEMXZ
+getMaxEfficiencyGameSpeedMultiplier|float|void|K|faa0|d94134c3||?getMaxEfficiencyGameSpeedMultiplier@X_GlobalSlowMotionSettings@@QBEMXZ
+getMaxEfficiencyPlayerTimeMultiplier|float|void|K|fab0|d94138c3||?getMaxEfficiencyPlayerTimeMultiplier@X_GlobalSlowMotionSettings@@QBEMXZ
+getMinEfficiencyGameSpeedMultiplier|float|void|K|10720|d94130c3||?getMinEfficiencyGameSpeedMultiplier@X_GlobalSlowMotionSettings@@QBEMXZ
+getMusicVolume|float|void|K|16ce0|d94118c3||?getMusicVolume@X_GlobalSlowMotionSettings@@QBEMXZ
+getMusicVolumeFadeTime|float|void|K|fa60|d9411cc3||?getMusicVolumeFadeTime@X_GlobalSlowMotionSettings@@QBEMXZ
+getOutBlendTime|float|void|K|fad0|d94140c3||?getOutBlendTime@X_GlobalSlowMotionSettings@@QBEMXZ
+getRegenerationTime|float|void|K|106f0|d9410cc3||?getRegenerationTime@X_GlobalSlowMotionSettings@@QBEMXZ
+getShootDodgePenalty|float|void|K|16cc0|d94110c3||?getShootDodgePenalty@X_GlobalSlowMotionSettings@@QBEMXZ
+getShootDodgeThreshold|float|void|K|16cd0|d94114c3||?getShootDodgeThreshold@X_GlobalSlowMotionSettings@@QBEMXZ
+getSlowMotionTime|float|void|K|106e0|d94108c3||?getSlowMotionTime@X_GlobalSlowMotionSettings@@QBEMXZ
+getThreshold|float|void|K|13270|d901c3cc||?getThreshold@X_GlobalSlowMotionSettings@@QBEMXZ
+getTurnOffPenalty|float|void|K|106d0|d94104c3||?getTurnOffPenalty@X_GlobalSlowMotionSettings@@QBEMXZ
+isConstructed|bool|void|K|16cb0|8a818c00||?isConstructed@X_GlobalSlowMotionSettings@@QBE_NXZ
+@X_GlobalCharacterAttributes|X_ModesMFC.dll
+footShadowCharacterOriented|bool|void|K|fb20|8a416cc3||?footShadowCharacterOriented@X_GlobalCharacterAttributes@@QBE_NXZ
+getAICapsuleRadius|float|void|K|fa70|d94120c3||?getAICapsuleRadius@X_GlobalCharacterAttributes@@QBEMXZ
+getCapsuleBottomLimit|float|void|K|16ce0|d94118c3||?getCapsuleBottomLimit@X_GlobalCharacterAttributes@@QBEMXZ
+getCapsuleRadiusLimit|float|void|K|fa60|d9411cc3||?getCapsuleRadiusLimit@X_GlobalCharacterAttributes@@QBEMXZ
+getCapsuleTopLimit|float|void|K|16cd0|d94114c3||?getCapsuleTopLimit@X_GlobalCharacterAttributes@@QBEMXZ
+getCrouchTargetOffset|float|void|K|132a0|d9819800||?getCrouchTargetOffset@X_GlobalCharacterAttributes@@QBEMXZ
+getDOInvalidPositionEnergyThreshold|float|void|K|fad0|d94140c3||?getDOInvalidPositionEnergyThreshold@X_GlobalCharacterAttributes@@QBEMXZ
+getDOInvalidPositionVelocityThreshold|float|void|K|fae0|d94144c3||?getDOInvalidPositionVelocityThreshold@X_GlobalCharacterAttributes@@QBEMXZ
+getDamageFallingSpeedDeduct|float|void|K|fab0|d94138c3||?getDamageFallingSpeedDeduct@X_GlobalCharacterAttributes@@QBEMXZ
+getDamageFallingThreshold|float|void|K|10720|d94130c3||?getDamageFallingThreshold@X_GlobalCharacterAttributes@@QBEMXZ
+getFallingDamageExponent|float|void|K|fac0|d9413cc3||?getFallingDamageExponent@X_GlobalCharacterAttributes@@QBEMXZ
+getFallingThresholdVelocity|float|void|K|13270|d901c3cc||?getFallingThresholdVelocity@X_GlobalCharacterAttributes@@QBEMXZ
+getFootShadowRadius|float|void|K|fb10|d94168c3||?getFootShadowRadius@X_GlobalCharacterAttributes@@QBEMXZ
+getLandingThresholdVelocity|float|void|K|106d0|d94104c3||?getLandingThresholdVelocity@X_GlobalCharacterAttributes@@QBEMXZ
+getLevelItemPickupExtraXZRadius|float|void|K|faf0|d94148c3||?getLevelItemPickupExtraXZRadius@X_GlobalCharacterAttributes@@QBEMXZ
+getLowHealthLimit|float|void|K|fa90|d94128c3||?getLowHealthLimit@X_GlobalCharacterAttributes@@QBEMXZ
+getLowShadowLODCoverage|float|void|K|fb60|d981a000||?getLowShadowLODCoverage@X_GlobalCharacterAttributes@@QBEMXZ
+getLowSkinLODCoverage|float|void|K|132b0|d9819c00||?getLowSkinLODCoverage@X_GlobalCharacterAttributes@@QBEMXZ
+getMaximumDragDownAngle|float|void|K|16cc0|d94110c3||?getMaximumDragDownAngle@X_GlobalCharacterAttributes@@QBEMXZ
+getMaximumSteepness|float|void|K|106f0|d9410cc3||?getMaximumSteepness@X_GlobalCharacterAttributes@@QBEMXZ
+getPushingForce|float|void|K|10710|d9412cc3||?getPushingForce@X_GlobalCharacterAttributes@@QBEMXZ
+getRelativeFallingDamage|float|void|K|faa0|d94134c3||?getRelativeFallingDamage@X_GlobalCharacterAttributes@@QBEMXZ
+getShootDodgeTargetOffset|float|void|K|fb50|d9819400||?getShootDodgeTargetOffset@X_GlobalCharacterAttributes@@QBEMXZ
+getSingleShadowRadius|float|void|K|fb30|d9818c00||?getSingleShadowRadius@X_GlobalCharacterAttributes@@QBEMXZ
+getTurningThresholdValue|float|void|K|106e0|d94108c3||?getTurningThresholdValue@X_GlobalCharacterAttributes@@QBEMXZ
+getUseTriggerAngle|float|void|K|fa80|d94124c3||?getUseTriggerAngle@X_GlobalCharacterAttributes@@QBEMXZ
+isConstructed|bool|void|K|fa50|8a81a400||?isConstructed@X_GlobalCharacterAttributes@@QBE_NXZ
+singleShadowCharacterOriented|bool|void|K|fb40|8a819000||?singleShadowCharacterOriented@X_GlobalCharacterAttributes@@QBE_NXZ
+@X_GlobalCameraAttributes|X_ModesMFC.dll
+getAlternativeDistanceMultiplier|float|void|K|fad0|d94140c3||?getAlternativeDistanceMultiplier@X_GlobalCameraAttributes@@QBEMXZ
+getBackwardsAcceleration|float|void|K|16ce0|d94118c3||?getBackwardsAcceleration@X_GlobalCameraAttributes@@QBEMXZ
+getCollisionPredictionSphereRadius|float|void|K|106f0|d9410cc3||?getCollisionPredictionSphereRadius@X_GlobalCameraAttributes@@QBEMXZ
+getDefaultFOV|float|void|K|f0d0|d94158c3||?getDefaultFOV@X_GlobalCameraAttributes@@QBEMXZ
+getDownFollowDistance|M_Vector3Template<float> const &|void|K|f090|8d4134c3||?getDownFollowDistance@X_GlobalCameraAttributes@@QBEABV?$M_Vector3Template@M@@XZ
+getFrontPlaneDistance|float|void|K|13270|d901c3cc||?getFrontPlaneDistance@X_GlobalCameraAttributes@@QBEMXZ
+getInitialBackwardsSpeed|float|void|K|16cd0|d94114c3||?getInitialBackwardsSpeed@X_GlobalCameraAttributes@@QBEMXZ
+getLookAtMaxDistance|float|void|K|f0c0|d94154c3||?getLookAtMaxDistance@X_GlobalCameraAttributes@@QBEMXZ
+getLookAtMinDistance|float|void|K|f0b0|d94150c3||?getLookAtMinDistance@X_GlobalCameraAttributes@@QBEMXZ
+getMaximumPredictionIterations|unsigned int|void|K|f070|8b4110c3||?getMaximumPredictionIterations@X_GlobalCameraAttributes@@QBEIXZ
+getMiddleFollowDistance|M_Vector3Template<float> const &|void|K|f080|8d4128c3||?getMiddleFollowDistance@X_GlobalCameraAttributes@@QBEABV?$M_Vector3Template@M@@XZ
+getMinBackPlaneDistance|float|void|K|106d0|d94104c3||?getMinBackPlaneDistance@X_GlobalCameraAttributes@@QBEMXZ
+getSniperOffset|M_Vector3Template<float> const &|void|K|f0a0|8d4144c3||?getSniperOffset@X_GlobalCameraAttributes@@QBEABV?$M_Vector3Template@M@@XZ
+getSphereRadius|float|void|K|106e0|d94108c3||?getSphereRadius@X_GlobalCameraAttributes@@QBEMXZ
+getUpFollowDistance|M_Vector3Template<float> const &|void|K|15f70|8d411cc3||?getUpFollowDistance@X_GlobalCameraAttributes@@QBEABV?$M_Vector3Template@M@@XZ
+isConstructed|bool|void|K|f060|8a819400||?isConstructed@X_GlobalCameraAttributes@@QBE_NXZ
+@X_GlobalGameModeSettings|X_ModesMFC.dll
+getFadeInTimeFromGraphicNovelMode|float|void|K|13270|d901c3cc||?getFadeInTimeFromGraphicNovelMode@X_GlobalGameModeSettings@@QBEMXZ
+getFadeOutTimeToGraphicNovelMode|float|void|K|106d0|d94104c3||?getFadeOutTimeToGraphicNovelMode@X_GlobalGameModeSettings@@QBEMXZ
+getMaximumSubtitleShowTime|float|void|K|132a0|d9819800||?getMaximumSubtitleShowTime@X_GlobalGameModeSettings@@QBEMXZ
+getPhysicalUpdateOnLevelLoad|float|void|K|132b0|d9819c00||?getPhysicalUpdateOnLevelLoad@X_GlobalGameModeSettings@@QBEMXZ
+getShowBulletTimeTipIfUsedLessThan|int|void|K|13280|8b410cc3||?getShowBulletTimeTipIfUsedLessThan@X_GlobalGameModeSettings@@QBEHXZ
+getShowShootDodgeTipIfUsedLessThan|int|void|K|12fc0|8b4108c3||?getShowShootDodgeTipIfUsedLessThan@X_GlobalGameModeSettings@@QBEHXZ
+getTimedModeBeepInterval|float|void|K|16cd0|d94114c3||?getTimedModeBeepInterval@X_GlobalGameModeSettings@@QBEMXZ
+getTimedModeBeepTime|float|void|K|16cc0|d94110c3||?getTimedModeBeepTime@X_GlobalGameModeSettings@@QBEMXZ
+isConstructed|bool|void|K|131f0|8a81a000||?isConstructed@X_GlobalGameModeSettings@@QBE_NXZ
+@X_GlobalSaveGameSettings|X_ModesMFC.dll
+getScreenShotHeight|unsigned int|void|K|15ff0|8b81e400||?getScreenShotHeight@X_GlobalSaveGameSettings@@QBEIXZ
+getScreenShotWidth|unsigned int|void|K|15fe0|8b81e000||?getScreenShotWidth@X_GlobalSaveGameSettings@@QBEIXZ
+isConstructed|bool|void|K|15f60|8a81e800||?isConstructed@X_GlobalSaveGameSettings@@QBE_NXZ
+@X_GlobalPainkillerSettings|X_ModesMFC.dll
+isConstructed|bool|void|K|14e40|8a4128c3||?isConstructed@X_GlobalPainkillerSettings@@QBE_NXZ
+@X_GlobalProjectileAttributes|X_ModesMFC.dll
+getDebrisMaximumSteepness|float|void|K|13270|d901c3cc||?getDebrisMaximumSteepness@X_GlobalProjectileAttributes@@QBEMXZ
+getDetailLevelDebrisLimitMultiplier|float|int|K|15d90|8b442404||?getDetailLevelDebrisLimitMultiplier@X_GlobalProjectileAttributes@@QBEMH@Z
+isConstructed|bool|void|K|15d80|8a4110c3||?isConstructed@X_GlobalProjectileAttributes@@QBE_NXZ
+@X_GlobalCrosshairAttributes|X_ModesMFC.dll
+getCastLength|float|void|K|f0c0|d94154c3||?getCastLength@X_GlobalCrosshairAttributes@@QBEMXZ
+getScreenSizeDistance|float|void|K|f0d0|d94158c3||?getScreenSizeDistance@X_GlobalCrosshairAttributes@@QBEMXZ
+isConstructed|bool|void|K|129a0|8a415cc3||?isConstructed@X_GlobalCrosshairAttributes@@QBE_NXZ
+@X_DifficultyLevelContainer|X_GameObjectsMFC.dll
+getAmmoFoundMultiplier|float|void|K|faea0|e8abfbff||?getAmmoFoundMultiplier@X_DifficultyLevelContainer@@QBEMXZ
+getAutoAimCapsuleHeightMultiplier|float|void|K|faec0|e88bfbff||?getAutoAimCapsuleHeightMultiplier@X_DifficultyLevelContainer@@QBEMXZ
+getAutoAimCapsuleRadiusMultiplier|float|void|K|faeb0|e89bfbff||?getAutoAimCapsuleRadiusMultiplier@X_DifficultyLevelContainer@@QBEMXZ
+getAutoHealHealthIncreasePerSecond|float|void|K|fae60|8b812901||?getAutoHealHealthIncreasePerSecond@X_DifficultyLevelContainer@@QBEMXZ
+getAutoHealLevel|float|void|K|fae20|8b812901||?getAutoHealLevel@X_DifficultyLevelContainer@@QBEMXZ
+getBulletTimeGainedPerKillMultiplier|float|void|K|faf30|e81bfbff||?getBulletTimeGainedPerKillMultiplier@X_DifficultyLevelContainer@@QBEMXZ
+getDeathFrequency|float|void|K|fad20|8b812901||?getDeathFrequency@X_DifficultyLevelContainer@@QBEMXZ
+getDefaultDifficultyLevel|int|void|K|faca0|8b812901||?getDefaultDifficultyLevel@X_DifficultyLevelContainer@@QBEHXZ
+getDifficultyLevel|int|void|K|fac50|8b812501||?getDifficultyLevel@X_DifficultyLevelContainer@@QBEHXZ
+getDifficultyLevelCount|int|void|K|fac60|8b812901||?getDifficultyLevelCount@X_DifficultyLevelContainer@@QBEHXZ
+getDifficultyLevelDecreasePerDeath|float|void|K|fade0|8b812901||?getDifficultyLevelDecreasePerDeath@X_DifficultyLevelContainer@@QBEMXZ
+getDifficultyLevelIncreasePerKill|float|void|K|fada0|8b812901||?getDifficultyLevelIncreasePerKill@X_DifficultyLevelContainer@@QBEMXZ
+getFrequentDeaths|int|void|K|fad60|8b812901||?getFrequentDeaths@X_DifficultyLevelContainer@@QBEHXZ
+getHealthGainedFromPainkiller|float|void|K|faf40|e80bfbff||?getHealthGainedFromPainkiller@X_DifficultyLevelContainer@@QBEMXZ
+getHealthGainedImmediately|float|void|K|faf20|e82bfbff||?getHealthGainedImmediately@X_DifficultyLevelContainer@@QBEMXZ
+getHealthRegenerateMultiplier|float|void|K|faed0|e87bfbff||?getHealthRegenerateMultiplier@X_DifficultyLevelContainer@@QBEMXZ
+getInitialInaccuracyMultiplier|float|void|K|faf50|e8fbfaff||?getInitialInaccuracyMultiplier@X_DifficultyLevelContainer@@QBEMXZ
+getSaveGameLimit|int|void|K|faee0|8b812901||?getSaveGameLimit@X_DifficultyLevelContainer@@QBEHXZ
+getStableInaccuracyMultiplier|float|void|K|faf60|e8ebfaff||?getStableInaccuracyMultiplier@X_DifficultyLevelContainer@@QBEMXZ
+getTimedModeEnemyTimeBonus|float|void|K|fad10|d9813101||?getTimedModeEnemyTimeBonus@X_DifficultyLevelContainer@@QBEMXZ
+getTimedModePlayTime|float|void|K|facf0|d9812d01||?getTimedModePlayTime@X_DifficultyLevelContainer@@QBEMXZ
+isConstructed|bool|void|K|65850|8a4104c3||?isConstructed@X_DifficultyLevelContainer@@QBE_NXZ
+setDifficultyLevel|void|int|M|fac40|8b442404||?setDifficultyLevel@X_DifficultyLevelContainer@@QAEXH@Z
+setTimedModeEnemyTimeBonus|void|float|M|fad00|8b442404||?setTimedModeEnemyTimeBonus@X_DifficultyLevelContainer@@QAEXM@Z
+setTimedModePlayTime|void|float|M|face0|8b442404||?setTimedModePlayTime@X_DifficultyLevelContainer@@QAEXM@Z
+@X_SharedDBWeapon|X_SharedDBMFC.dll
+getAnimationContainer|X_SharedDBAnimationContainer const *|void|K|2fbd0|8b81e400||?getAnimationContainer@X_SharedDBWeapon@@QBEPBVX_SharedDBAnimationContainer@@XZ
+getClipSize|int|void|K|2fc60|8b4165c3||?getClipSize@X_SharedDBWeapon@@QBEHXZ
+getCrouchingShakeLength|float|void|K|2fd20|d981cd00||?getCrouchingShakeLength@X_SharedDBWeapon@@QBEMXZ
+getCrouchingShakeStrengthX|float|void|K|2fd30|d981d100||?getCrouchingShakeStrengthX@X_SharedDBWeapon@@QBEMXZ
+getCrouchingShakeStrengthY|float|void|K|2fd40|d981d500||?getCrouchingShakeStrengthY@X_SharedDBWeapon@@QBEMXZ
+getDefaultShootingFrequency|float|void|K|2fcb0|d981a500||?getDefaultShootingFrequency@X_SharedDBWeapon@@QBEMXZ
+getFOVMultiplier|float|void|K|21ec0|d981b500||?getFOVMultiplier@X_SharedDBWeapon@@QBEMXZ
+getHUDOverlayToUse|int|void|K|21ee0|8b81bd00||?getHUDOverlayToUse@X_SharedDBWeapon@@QBEHXZ
+getInventoryID|int|void|K|2fc40|8b415dc3||?getInventoryID@X_SharedDBWeapon@@QBEHXZ
+getMaximumShootingFrequency|float|void|K|2fca0|d981a100||?getMaximumShootingFrequency@X_SharedDBWeapon@@QBEMXZ
+getPocketSize|int|void|K|2fc70|8b4169c3||?getPocketSize@X_SharedDBWeapon@@QBEHXZ
+getProjectileOffset|M_Vector3Template<float> const &|int|K|2fc90|8b442404||?getProjectileOffset@X_SharedDBWeapon@@QBEABV?$M_Vector3Template@M@@H@Z
+getReloadAmount|int|void|K|2fc80|8b416dc3||?getReloadAmount@X_SharedDBWeapon@@QBEHXZ
+getSecondaryAttackLoopEndTime|float|void|K|2fd90|d981e000||?getSecondaryAttackLoopEndTime@X_SharedDBWeapon@@QBEMXZ
+getSecondaryAttackLoopStartTime|float|void|K|2fd80|d981dc00||?getSecondaryAttackLoopStartTime@X_SharedDBWeapon@@QBEMXZ
+getShakeLength|float|void|K|2fd00|d981c100||?getShakeLength@X_SharedDBWeapon@@QBEMXZ
+getShakeStrengthX|float|void|K|2fd10|d981c500||?getShakeStrengthX@X_SharedDBWeapon@@QBEMXZ
+getShakeStrengthY|float|void|K|21f10|d981c900||?getShakeStrengthY@X_SharedDBWeapon@@QBEMXZ
+getShootingFrequencyMultiplier|float|void|K|2fcc0|d981a900||?getShootingFrequencyMultiplier@X_SharedDBWeapon@@QBEMXZ
+getSidewaysAimingAngle|float|void|K|2fce0|d981b100||?getSidewaysAimingAngle@X_SharedDBWeapon@@QBEMXZ
+getSidewaysAimingMultiplier|float|void|K|2fcd0|d981ad00||?getSidewaysAimingMultiplier@X_SharedDBWeapon@@QBEMXZ
+getSlotIndex|int|void|K|2fc30|8b4159c3||?getSlotIndex@X_SharedDBWeapon@@QBEHXZ
+getWeaponID|int|void|K|2fc50|8b4161c3||?getWeaponID@X_SharedDBWeapon@@QBEHXZ
+getZoomInSpeed|float|void|K|2fcf0|d981b900||?getZoomInSpeed@X_SharedDBWeapon@@QBEMXZ
+isAutoAimingAllowed|bool|void|K|2fc20|8a4158c3||?isAutoAimingAllowed@X_SharedDBWeapon@@QBE_NXZ
+isConstructed|bool|void|K|2fbc0|8a81e800||?isConstructed@X_SharedDBWeapon@@QBE_NXZ
+isShootDodgeAllowed|bool|void|K|2fc10|8a4157c3||?isShootDodgeAllowed@X_SharedDBWeapon@@QBE_NXZ
+@X_SharedDBProjectile|X_SharedDBMFC.dll
+getAccuracy|float|void|K|19ba0|d9818200||?getAccuracy@X_SharedDBProjectile@@QBEMXZ
+getAnimationContainer|X_SharedDBAnimationContainer const *|void|K|19af0|8b4154c3||?getAnimationContainer@X_SharedDBProjectile@@QBEPBVX_SharedDBAnimationContainer@@XZ
+getBodyArmorHitMessageCount|int|void|K|19dc0|8b81ee00||?getBodyArmorHitMessageCount@X_SharedDBProjectile@@QBEHXZ
+getCharacterHitMessageCount|int|void|K|19d90|8b81de00||?getCharacterHitMessageCount@X_SharedDBProjectile@@QBEHXZ
+getDamage|float|void|K|19b10|d9415cc3||?getDamage@X_SharedDBProjectile@@QBEMXZ
+getDamageType|int|void|K|19cd0|8b81aa00||?getDamageType@X_SharedDBProjectile@@QBEHXZ
+getDamageTypeWithArmor|int|void|K|19ce0|8b81ae00||?getDamageTypeWithArmor@X_SharedDBProjectile@@QBEHXZ
+getDamagesCharacter|bool|void|K|19c40|8a819800||?getDamagesCharacter@X_SharedDBProjectile@@QBE_NXZ
+getDeathCause|int|void|K|19c90|8b81a100||?getDeathCause@X_SharedDBProjectile@@QBEHXZ
+getDecalMessageCount|int|void|K|19d30|8b81be00||?getDecalMessageCount@X_SharedDBProjectile@@QBEHXZ
+getDirection|M_Vector3Template<float> const &|void|K|19b80|8d4172c3||?getDirection@X_SharedDBProjectile@@QBEABV?$M_Vector3Template@M@@XZ
+getExplosionDelay|float|void|K|19be0|d9818c00||?getExplosionDelay@X_SharedDBProjectile@@QBEMXZ
+getGravityMultiplier|float|void|K|19c10|d9819200||?getGravityMultiplier@X_SharedDBProjectile@@QBEMXZ
+getHelmetHitMessageCount|int|void|K|19df0|8b81fe00||?getHelmetHitMessageCount@X_SharedDBProjectile@@QBEHXZ
+getItemsToCache|int|void|K|19c70|8b819900||?getItemsToCache@X_SharedDBProjectile@@QBEHXZ
+getMeshesToCache|int|void|K|19c80|8b819d00||?getMeshesToCache@X_SharedDBProjectile@@QBEHXZ
+getOffsetType|int|void|K|19b90|8b417ec3||?getOffsetType@X_SharedDBProjectile@@QBEHXZ
+getPenetrationValue|float|void|K|19c60|d981a600||?getPenetrationValue@X_SharedDBProjectile@@QBEMXZ
+getRicochetMaximumAngle|float|void|K|19b20|d94160c3||?getRicochetMaximumAngle@X_SharedDBProjectile@@QBEMXZ
+getRicochetMinimumSpeed|float|void|K|19b40|d94168c3||?getRicochetMinimumSpeed@X_SharedDBProjectile@@QBEMXZ
+getRicochetSpeedMultiplier|float|void|K|19b30|d94164c3||?getRicochetSpeedMultiplier@X_SharedDBProjectile@@QBEMXZ
+getSniperMessageCount|int|void|K|19d60|8b81ce00||?getSniperMessageCount@X_SharedDBProjectile@@QBEHXZ
+getSpeed|float|void|K|19b00|d94158c3||?getSpeed@X_SharedDBProjectile@@QBEMXZ
+getSpeedRandom|float|void|K|19bb0|d9818600||?getSpeedRandom@X_SharedDBProjectile@@QBEMXZ
+getTextureAnimationCount|int|void|K|19ca0|8b81b200||?getTextureAnimationCount@X_SharedDBProjectile@@QBEHXZ
+getVisibilityMaximumSpeed|float|void|K|19b60|d9416dc3||?getVisibilityMaximumSpeed@X_SharedDBProjectile@@QBEMXZ
+isBloodProjectile|bool|void|K|19c50|8a81a500||?isBloodProjectile@X_SharedDBProjectile@@QBE_NXZ
+isConstructed|bool|void|K|19ad0|8a810a01||?isConstructed@X_SharedDBProjectile@@QBE_NXZ
+isDebris|bool|void|K|19b70|8a4171c3||?isDebris@X_SharedDBProjectile@@QBE_NXZ
+@X_SharedDBLevelItem|X_SharedDBMFC.dll
+getCantPickupMessagesTimeout|float|void|K|12db0|d94163c3||?getCantPickupMessagesTimeout@X_SharedDBLevelItem@@QBEMXZ
+getFriction|float|void|K|12df0|d981a300||?getFriction@X_SharedDBLevelItem@@QBEMXZ
+getMass|float|void|K|12dd0|d9819b00||?getMass@X_SharedDBLevelItem@@QBEMXZ
+getMatchingWeaponID|int|void|K|12d20|8b415cc3||?getMatchingWeaponID@X_SharedDBLevelItem@@QBEHXZ
+getOnCantPickupMessageCount|int|void|K|12d90|8b4177c3||?getOnCantPickupMessageCount@X_SharedDBLevelItem@@QBEHXZ
+getOnFirstPickupMessageCount|int|void|K|12d70|8b416fc3||?getOnFirstPickupMessageCount@X_SharedDBLevelItem@@QBEHXZ
+getOnPickupMessageCount|int|void|K|12d50|8b4167c3||?getOnPickupMessageCount@X_SharedDBLevelItem@@QBEHXZ
+getPhysicalLiftoff|float|void|K|12cf0|d94154c3||?getPhysicalLiftoff@X_SharedDBLevelItem@@QBEMXZ
+getPhysicalRotateZ|bool|void|K|12d00|8a4160c3||?getPhysicalRotateZ@X_SharedDBLevelItem@@QBE_NXZ
+getRestitution|float|void|K|12de0|d9819f00||?getRestitution@X_SharedDBLevelItem@@QBEMXZ
+getVisualLiftoff|float|void|K|19b00|d94158c3||?getVisualLiftoff@X_SharedDBLevelItem@@QBEMXZ
+isConstructed|bool|void|K|12ce0|8a81a700||?isConstructed@X_SharedDBLevelItem@@QBE_NXZ
+isMatchingWeaponIDSet|bool|void|K|12d10|8b515c33||?isMatchingWeaponIDSet@X_SharedDBLevelItem@@QBE_NXZ
+@X_SharedDBSkin|X_SharedDBMFC.dll
+canPlayerSwitchToThisSkin|bool|void|K|21f60|8a81d400||?canPlayerSwitchToThisSkin@X_SharedDBSkin@@QBE_NXZ
+getAimingSpeed|float|void|K|22160|d9819f01||?getAimingSpeed@X_SharedDBSkin@@QBEMXZ
+getAirborneSpeed|float|void|K|21ec0|d981b500||?getAirborneSpeed@X_SharedDBSkin@@QBEMXZ
+getAnimationContainer|X_SharedDBAnimationContainer const *|void|K|21ff0|8b814f01||?getAnimationContainer@X_SharedDBSkin@@QBEPBVX_SharedDBAnimationContainer@@XZ
+getCanAbortShootDodgeFrame|int|void|K|21ee0|8b81bd00||?getCanAbortShootDodgeFrame@X_SharedDBSkin@@QBEHXZ
+getCanShootDodgeFrame|int|void|K|21ed0|8b81b900||?getCanShootDodgeFrame@X_SharedDBSkin@@QBEHXZ
+getCapsuleBottom|float|void|K|21e90|d981ac00||?getCapsuleBottom@X_SharedDBSkin@@QBEMXZ
+getCapsuleRadius|float|void|K|21ea0|d981b000||?getCapsuleRadius@X_SharedDBSkin@@QBEMXZ
+getCapsuleTop|float|void|K|21e80|d981a800||?getCapsuleTop@X_SharedDBSkin@@QBEMXZ
+getColorVariation|M_Vector3Template<float> const &|int|K|220c0|8b442404||?getColorVariation@X_SharedDBSkin@@QBEABV?$M_Vector3Template@M@@H@Z
+getColorVariationCount|int|void|K|220b0|8b817701||?getColorVariationCount@X_SharedDBSkin@@QBEHXZ
+getFieldOfVision|float|void|K|221c0|d981b701||?getFieldOfVision@X_SharedDBSkin@@QBEMXZ
+getHUDHealthSpriteIndex|int|void|K|21fe0|8b814b01||?getHUDHealthSpriteIndex@X_SharedDBSkin@@QBEHXZ
+getHeadTurningSpeed|float|void|K|22170|d981a301||?getHeadTurningSpeed@X_SharedDBSkin@@QBEMXZ
+getHealthBonusForKiller|int|void|K|21f00|8b81c500||?getHealthBonusForKiller@X_SharedDBSkin@@QBEHXZ
+getHearingGroupRadius|float|int|K|22150|8b442404||?getHearingGroupRadius@X_SharedDBSkin@@QBEMH@Z
+getIdleTimeout|float|void|K|22140|d9818f01||?getIdleTimeout@X_SharedDBSkin@@QBEMXZ
+getInitialInaccuracy|float|void|K|22190|d981ab01||?getInitialInaccuracy@X_SharedDBSkin@@QBEMXZ
+getItemsToCache|int|void|K|21f80|8b81d600||?getItemsToCache@X_SharedDBSkin@@QBEHXZ
+getMaximumHealth|int|void|K|21ef0|8b81c100||?getMaximumHealth@X_SharedDBSkin@@QBEHXZ
+getOnDeathMessageCount|int|void|K|22110|8b818701||?getOnDeathMessageCount@X_SharedDBSkin@@QBEHXZ
+getOnInitMessageCount|int|void|K|220e0|8b817f01||?getOnInitMessageCount@X_SharedDBSkin@@QBEHXZ
+getShootingFrequencyMultiplier|float|void|K|21f30|d981ce00||?getShootingFrequencyMultiplier@X_SharedDBSkin@@QBEMXZ
+getShootingTarget|X_SharedDBShootingTarget const *|int|K|22010|8b815701||?getShootingTarget@X_SharedDBSkin@@QBEPBVX_SharedDBShootingTarget@@H@Z
+getShootingTargetCount|int|void|K|22000|8b815301||?getShootingTargetCount@X_SharedDBSkin@@QBEHXZ
+getSlowMotionBonusForKiller|float|void|K|21f10|d981c900||?getSlowMotionBonusForKiller@X_SharedDBSkin@@QBEMXZ
+getStabilizationTime|float|void|K|221b0|d981b301||?getStabilizationTime@X_SharedDBSkin@@QBEMXZ
+getStableInaccuracy|float|void|K|221a0|d981af01||?getStableInaccuracy@X_SharedDBSkin@@QBEMXZ
+getTextureAnimationCount|int|void|K|22070|8b816b01||?getTextureAnimationCount@X_SharedDBSkin@@QBEHXZ
+getTextureAnimationGroupIndex|int|int|K|220a0|8b817301||?getTextureAnimationGroupIndex@X_SharedDBSkin@@QBEHH@Z
+getTextureSetCount|int|void|K|22040|8b816301||?getTextureSetCount@X_SharedDBSkin@@QBEHXZ
+getTriggerHappinessAngle|float|void|K|22180|d981a701||?getTriggerHappinessAngle@X_SharedDBSkin@@QBEMXZ
+getVoiceEvent|X_SharedDBVoiceEvent const *|int|K|22030|8b815f01||?getVoiceEvent@X_SharedDBSkin@@QBEPBVX_SharedDBVoiceEvent@@H@Z
+getVoiceEventCount|int|void|K|22020|8b815b01||?getVoiceEventCount@X_SharedDBSkin@@QBEHXZ
+isAutoAimTarget|bool|void|K|21f20|8a81cd00||?isAutoAimTarget@X_SharedDBSkin@@QBE_NXZ
+isConstructed|bool|void|K|21e60|8a81bb01||?isConstructed@X_SharedDBSkin@@QBE_NXZ
+@X_SharedDBSkeleton|X_SharedDBMFC.dll
+getAnimationContainer|X_SharedDBAnimationContainer const *|void|K|19af0|8b4154c3||?getAnimationContainer@X_SharedDBSkeleton@@QBEPBVX_SharedDBAnimationContainer@@XZ
+getCrouchingAimingPointOffset|M_Vector3Template<float> const &|void|K|1f990|8d81fc00||?getCrouchingAimingPointOffset@X_SharedDBSkeleton@@QBEABV?$M_Vector3Template@M@@XZ
+getCrouchingCameraPointOffset|M_Vector3Template<float> const &|void|K|1f9c0|8d812001||?getCrouchingCameraPointOffset@X_SharedDBSkeleton@@QBEABV?$M_Vector3Template@M@@XZ
+getDeadBodyCapsuleHeightMultiplier|float|void|K|1fa90|d981fc01||?getDeadBodyCapsuleHeightMultiplier@X_SharedDBSkeleton@@QBEMXZ
+getDeadBodyCapsuleRadiusMultiplier|float|void|K|1fa80|d981f801||?getDeadBodyCapsuleRadiusMultiplier@X_SharedDBSkeleton@@QBEMXZ
+getDefaultAimingPointOffset|M_Vector3Template<float> const &|void|K|10a40|8d81f000||?getDefaultAimingPointOffset@X_SharedDBSkeleton@@QBEABV?$M_Vector3Template@M@@XZ
+getDefaultCameraPointOffset|M_Vector3Template<float> const &|void|K|1f9b0|8d811401||?getDefaultCameraPointOffset@X_SharedDBSkeleton@@QBEABV?$M_Vector3Template@M@@XZ
+getLeaningAngleWhileRunning|float|void|K|1f970|d981e800||?getLeaningAngleWhileRunning@X_SharedDBSkeleton@@QBEMXZ
+getLeaningSpeedWhileRunning|float|void|K|1f980|d981ec00||?getLeaningSpeedWhileRunning@X_SharedDBSkeleton@@QBEMXZ
+getLookAtBlendTime|float|void|K|1fa40|d981a001||?getLookAtBlendTime@X_SharedDBSkeleton@@QBEMXZ
+getLookAtHorizontalLimit|float|void|K|1fa20|d9819801||?getLookAtHorizontalLimit@X_SharedDBSkeleton@@QBEMXZ
+getLookAtVerticalLimit|float|void|K|1fa30|d9819c01||?getLookAtVerticalLimit@X_SharedDBSkeleton@@QBEMXZ
+getOneHandedLowerBodyBoneCount|int|void|K|1f910|8b4168c3||?getOneHandedLowerBodyBoneCount@X_SharedDBSkeleton@@QBEHXZ
+getOneHandedUpperBodyBoneCount|int|void|K|1120|8b4158c3||?getOneHandedUpperBodyBoneCount@X_SharedDBSkeleton@@QBEHXZ
+getShootDodgingAimingPointOffset|M_Vector3Template<float> const &|void|K|1f9a0|8d810801||?getShootDodgingAimingPointOffset@X_SharedDBSkeleton@@QBEABV?$M_Vector3Template@M@@XZ
+getShootDodgingCameraPointOffset|M_Vector3Template<float> const &|void|K|1f9d0|8d812c01||?getShootDodgingCameraPointOffset@X_SharedDBSkeleton@@QBEABV?$M_Vector3Template@M@@XZ
+getSoundListenerPointOffset|M_Vector3Template<float> const &|void|K|1f9e0|8d813801||?getSoundListenerPointOffset@X_SharedDBSkeleton@@QBEABV?$M_Vector3Template@M@@XZ
+getTwoHandedLowerBodyBoneCount|int|void|K|1f930|8b4170c3||?getTwoHandedLowerBodyBoneCount@X_SharedDBSkeleton@@QBEHXZ
+getTwoHandedUpperBodyBoneCount|int|void|K|d6c0|8b4160c3||?getTwoHandedUpperBodyBoneCount@X_SharedDBSkeleton@@QBEHXZ
+isDeathAngleAdjustingEnabled|bool|void|K|1faa0|8a810002||?isDeathAngleAdjustingEnabled@X_SharedDBSkeleton@@QBE_NXZ
+@X_WeaponSlotArray|X_GameObjectsMFC.dll
+getCurrentIndexInsideSlot|unsigned int|void|K|87700|8b4111c3||?getCurrentIndexInsideSlot@X_WeaponSlotArray@@QBEIXZ
+getCurrentSlot|unsigned int|void|K|56aa0|8b410dc3||?getCurrentSlot@X_WeaponSlotArray@@QBEIXZ
+getCurrentWeaponID|unsigned int|void|K|878c0|8b410d8b||?getCurrentWeaponID@X_WeaponSlotArray@@QBEIXZ
+getNextSelectedIndexInsideSlot|unsigned int|void|K|87720|8b4119c3||?getNextSelectedIndexInsideSlot@X_WeaponSlotArray@@QBEIXZ
+getNextSelectedSlot|unsigned int|void|K|87710|8b4115c3||?getNextSelectedSlot@X_WeaponSlotArray@@QBEIXZ
+getNextSelectedWeaponID|unsigned int|void|K|878e0|8b41158b||?getNextSelectedWeaponID@X_WeaponSlotArray@@QBEIXZ
+getSlotCount|unsigned int|void|K|56a80|8b4105c3||?getSlotCount@X_WeaponSlotArray@@QBEIXZ
+getSlotWeaponCount|unsigned int|unsigned int|K|87810|8b442404||?getSlotWeaponCount@X_WeaponSlotArray@@QBEII@Z
+getWeaponSlot|unsigned int|int|K|87900|83ec088b||?getWeaponSlot@X_WeaponSlotArray@@QBEIH@Z
+isConstructed|bool|void|K|875d0|8a01c3cc||?isConstructed@X_WeaponSlotArray@@QBE_NXZ
+isWeaponInSlotValid|bool|unsigned int, unsigned int|K|87840|8b442404||?isWeaponInSlotValid@X_WeaponSlotArray@@QBE_NII@Z
+setSlot|bool|unsigned int|M|87750|53568b74||?setSlot@X_WeaponSlotArray@@QAE_NI@Z
+setSlotWithWeaponID|bool|int, bool|M|87a30|8a542408||?setSlotWithWeaponID@X_WeaponSlotArray@@QAE_NH_N@Z
+@X_AnimationProperties|X_GameObjectsMFC.dll
+canLookAt|bool|unsigned int|K|67930|8b442404||?canLookAt@X_AnimationProperties@@QBE_NI@Z
+getAIShootBlendingTime|float|void|S|67a10|d90544b8|ffff0000|?getAIShootBlendingTime@X_AnimationProperties@@SIMXZ
+getAirborneMultiplier|float|unsigned int|K|67860|8b442404||?getAirborneMultiplier@X_AnimationProperties@@QBEMI@Z
+getBlendingTime|float|unsigned int|K|67430|8b442404||?getBlendingTime@X_AnimationProperties@@QBEMI@Z
+getBlendingType|unsigned int|unsigned int|K|67420|8b442404||?getBlendingType@X_AnimationProperties@@QBEII@Z
+getConfusedAnimationIndex|int|void|S|679c0|b8540000||?getConfusedAnimationIndex@X_AnimationProperties@@SIHXZ
+getCrossfadeTime|float|unsigned int|K|67400|8b442404||?getCrossfadeTime@X_AnimationProperties@@QBEMI@Z
+getKnockBackwardLeftAnimationIndex|int|void|S|679f0|b8570000||?getKnockBackwardLeftAnimationIndex@X_AnimationProperties@@SIHXZ
+getKnockBackwardRightAnimationIndex|int|void|S|67a00|b8580000||?getKnockBackwardRightAnimationIndex@X_AnimationProperties@@SIHXZ
+getKnockForwardLeftAnimationIndex|int|void|S|679d0|b8550000||?getKnockForwardLeftAnimationIndex@X_AnimationProperties@@SIHXZ
+getKnockForwardRightAnimationIndex|int|void|S|679e0|b8560000||?getKnockForwardRightAnimationIndex@X_AnimationProperties@@SIHXZ
+isAttackAnimation|bool|unsigned int|K|677c0|8b442404||?isAttackAnimation@X_AnimationProperties@@QBE_NI@Z
+isCustomAnimation|bool|unsigned int|S|67940|81f94402||?isCustomAnimation@X_AnimationProperties@@SI_NI@Z
+isDodgeAnimation|bool|unsigned int|K|67490|8b442404||?isDodgeAnimation@X_AnimationProperties@@QBE_NI@Z
+isFallingAnimation|bool|unsigned int|K|67720|8b442404||?isFallingAnimation@X_AnimationProperties@@QBE_NI@Z
+isLandingAnimation|bool|unsigned int|K|67750|8b442404||?isLandingAnimation@X_AnimationProperties@@QBE_NI@Z
+isReloadingAnimation|bool|unsigned int|K|677e0|8b442404||?isReloadingAnimation@X_AnimationProperties@@QBE_NI@Z
+isRunningAnimation|bool|unsigned int|K|67460|8b442404||?isRunningAnimation@X_AnimationProperties@@QBE_NI@Z
+isShootDodgeAnimation|bool|unsigned int|K|675e0|8b442404||?isShootDodgeAnimation@X_AnimationProperties@@QBE_NI@Z
+isShootingAnimation|bool|unsigned int|K|67780|8b442404||?isShootingAnimation@X_AnimationProperties@@QBE_NI@Z
+isSubanimation|bool|unsigned int|S|67960|81f96603||?isSubanimation@X_AnimationProperties@@SI_NI@Z
+isWeaponDependentAnimation|bool|unsigned int|K|67440|8b442404||?isWeaponDependentAnimation@X_AnimationProperties@@QBE_NI@Z
+isWhirlAnimation|bool|unsigned int|S|67970|83f93a74||?isWhirlAnimation@X_AnimationProperties@@SI_NI@Z
+@X_Crosshair|X_GameObjectsMFC.dll
+getCameraPathRunning|bool|void|S|6a2f0|a0a07a1a|ff000000|?getCameraPathRunning@X_Crosshair@@SI_NXZ
+getCastLength|float|void|K|6a1d0|8b89a400||?getCastLength@X_Crosshair@@QBEMXZ
+getClassIDDirect|int|void|K|6a4b0|a1cc5819|ff000000|?getClassID@X_Crosshair@@UBEHXZ
+getMenuCrosshairIndex|int|void|S|6a320|a1a47a1a|ff000000|?getMenuCrosshairIndex@X_Crosshair@@SIHXZ
+hittingBones|bool|void|K|6a2c0|8a819a00||?hittingBones@X_Crosshair@@QBE_NXZ
+isConstructed|bool|void|K|6a170|8a81a800||?isConstructed@X_Crosshair@@QBE_NXZ
+setMenuCrosshairIndex|void|int|S|6a300|33c083f9||?setMenuCrosshairIndex@X_Crosshair@@SIXH@Z
+setShowCrosshair|void|bool|M|6a1e0|8a442404||?setShowCrosshair@X_Crosshair@@QAEX_N@Z
+setSniperZoomOn|void|bool|M|6a2d0|8a442404||?setSniperZoomOn@X_Crosshair@@QAEX_N@Z
+setWeaponUsesCrosshair|void|bool|M|6a200|8a442404||?setWeaponUsesCrosshair@X_Crosshair@@QAEX_N@Z
+showCrosshair|bool|void|K|6a1f0|8a818c00||?showCrosshair@X_Crosshair@@QBE_NXZ
+@X_TimeInterval|X_HelpersMFC.dll
+getLength|float|void|K|1930|d94105c3||?getLength@X_TimeInterval@@QBEMXZ
+getLoopToTime|float|void|K|1970|d94109c3||?getLoopToTime@X_TimeInterval@@QBEMXZ
+getLooping|bool|void|K|1990|8a4111c3||?getLooping@X_TimeInterval@@QBE_NXZ
+getStateStartTime|float|void|K|1950|d9410dc3||?getStateStartTime@X_TimeInterval@@QBEMXZ
+getTime|float|void|K|19b0|d94101c3||?getTime@X_TimeInterval@@QBEMXZ
+isConstructed|bool|void|K|1810|8a01c3cc||?isConstructed@X_TimeInterval@@QBE_NXZ
+setLength|void|float|M|1940|8b442404||?setLength@X_TimeInterval@@QAEXM@Z
+setLoopToTime|void|float|M|1980|8b442404||?setLoopToTime@X_TimeInterval@@QAEXM@Z
+setLooping|void|bool|M|19a0|8a442404||?setLooping@X_TimeInterval@@QAEX_N@Z
+setStateStartTime|void|float|M|1960|8b442404||?setStateStartTime@X_TimeInterval@@QAEXM@Z
+setTime|void|float|M|19c0|8b442404||?setTime@X_TimeInterval@@QAEXM@Z
+@X_Gravity|X_GameObjectsMFC.dll
+getGravity|M_Vector3Template<float> const &|void|K|a2950|8d4101c3||?getGravity@X_Gravity@@QBEABV?$M_Vector3Template@M@@XZ
+getVelocity|M_Vector3Template<float> const &|void|K|a2980|8d410dc3||?getVelocity@X_Gravity@@QBEABV?$M_Vector3Template@M@@XZ
+isConstructed|bool|void|K|875d0|8a01c3cc||?isConstructed@X_Gravity@@QBE_NXZ
+isFalling|bool|void|K|a2990|8a4119c3||?isFalling@X_Gravity@@QBE_NXZ
+setFalling|void|bool|M|a2b00|8a442404||?setFalling@X_Gravity@@QAEX_N@Z
+setGravity|void|M_Vector3Template<float> const &|M|a2930|8b442404||?setGravity@X_Gravity@@QAEXABV?$M_Vector3Template@M@@@Z
+setVelocity|void|M_Vector3Template<float> const &|M|a2960|8b442404||?setVelocity@X_Gravity@@QAEXABV?$M_Vector3Template@M@@@Z
+@X_RagdollInstance|X_PhysicalSimulationMFC.dll
+getBlendingRatio|float|void|K|110e0|d94154d8||?getBlendingRatio@X_RagdollInstance@@QBEMXZ
+getRigidBody|X_RigidBody *|int|K|12210|8b41088b||?getRigidBody@X_RagdollInstance@@QBEPAVX_RigidBody@@H@Z
+getRigidBodyCount|int|void|M|11be0|8b510885||?getRigidBodyCount@X_RagdollInstance@@QAEHXZ
+getRigidBodyRagdollBone|X_RigidBodyRagdollBone *|int|K|12210|8b41088b||?getRigidBodyRagdollBone@X_RagdollInstance@@QBEPAVX_RigidBodyRagdollBone@@H@Z
+getSharedDBRagdoll|X_SharedDBRagdoll const *|void|K|ccb0|8b01c3cc||?getSharedDBRagdoll@X_RagdollInstance@@QBEPBVX_SharedDBRagdoll@@XZ
+isActive|bool|void|K|12200|8b49088b||?isActive@X_RagdollInstance@@QBE_NXZ
+isBlending|bool|void|K|121d0|568bf18b||?isBlending@X_RagdollInstance@@QBE_NXZ
+isConstructed|bool|void|K|110d0|8a818400||?isConstructed@X_RagdollInstance@@QBE_NXZ
+@X_PhysicalSimulation|X_PhysicalSimulationMFC.dll
+getGravity|float|void|K|6e60|8b01d980||?getGravity@X_PhysicalSimulation@@QBEMXZ
+getInstance|X_PhysicalSimulation *|void|S|6e40|a154470c|ff000000|?getInstance@X_PhysicalSimulation@@SIPAV1@XZ
+getMaxStep|float|void|K|6ef0|d905c814|ffff0000|?getMaxStep@X_PhysicalSimulation@@QBEMXZ
+getMinStep|float|void|K|6ee0|d9051414|ffff0000|?getMinStep@X_PhysicalSimulation@@QBEMXZ
+getTolerance|float|void|K|6e50|8b018b88||?getTolerance@X_PhysicalSimulation@@QBEMXZ
+isConstructed|bool|void|K|10680|8a4110c3||?isConstructed@X_PhysicalSimulation@@QBE_NXZ
+@X_PhysicalSimulationStatistics|X_PhysicalSimulationMFC.dll
+getDynamicGeometricRigidBodyCount|int|void|K|29d40|8b410cc3||?getDynamicGeometricRigidBodyCount@X_PhysicalSimulationStatistics@@QBEHXZ
+getDynamicRigidBodyConcaveGeometryCount|int|void|K|24900|8b411cc3||?getDynamicRigidBodyConcaveGeometryCount@X_PhysicalSimulationStatistics@@QBEHXZ
+getDynamicRigidBodyCount|int|void|K|248d0|8b4104c3||?getDynamicRigidBodyCount@X_PhysicalSimulationStatistics@@QBEHXZ
+getDynamicRigidBodyGeometryCount|int|void|K|7e90|8b4114c3||?getDynamicRigidBodyGeometryCount@X_PhysicalSimulationStatistics@@QBEHXZ
+getInstance|X_PhysicalSimulationStatistics *|void|S|7e80|a168470c|ff000000|?getInstance@X_PhysicalSimulationStatistics@@SIPAV1@XZ
+getStaticGeometricRigidBodyCount|int|void|K|248e0|8b4108c3||?getStaticGeometricRigidBodyCount@X_PhysicalSimulationStatistics@@QBEHXZ
+getStaticRigidBodyConcaveGeometryCount|int|void|K|4d10|8b4118c3||?getStaticRigidBodyConcaveGeometryCount@X_PhysicalSimulationStatistics@@QBEHXZ
+getStaticRigidBodyCount|int|void|K|ccb0|8b01c3cc||?getStaticRigidBodyCount@X_PhysicalSimulationStatistics@@QBEHXZ
+getStaticRigidBodyGeometryCount|int|void|K|f950|8b4110c3||?getStaticRigidBodyGeometryCount@X_PhysicalSimulationStatistics@@QBEHXZ
+isConstructed|bool|void|K|17780|8a4120c3||?isConstructed@X_PhysicalSimulationStatistics@@QBE_NXZ
+@X_RigidBodyEntity|X_PhysicalSimulationMFC.dll
+getClosestDistance|float|unsigned int|K|3b80|558bec83||?getClosestDistance@X_RigidBodyEntity@@QBEMI@Z
+getCollisionMaskDirect|unsigned int|void|K|2ea0|8b41088b||?getCollisionMask@X_RigidBodyEntity@@UBEIXZ
+getMass|float|void|K|3050|518b4108||?getMass@X_RigidBodyEntity@@QBEMXZ
+getRestitution|float|void|K|3040|518b4108||?getRestitution@X_RigidBodyEntity@@QBEMXZ
+isActive|bool|void|K|31b0|8b4908e9||?isActive@X_RigidBodyEntity@@QBE_NXZ
+isAddedToWorldDirect|bool|void|K|2f40|8b41088b||?isAddedToWorld@X_RigidBodyEntity@@UBE_NXZ
+isKeyframed|bool|void|K|36d0|8b41088b||?isKeyframed@X_RigidBodyEntity@@QBE_NXZ
+isPenetrating|bool|unsigned int|K|39d0|558bec83||?isPenetrating@X_RigidBodyEntity@@QBE_NI@Z
+isPhantomDirect|bool|void|K|22560|32c0c3cc||?isPhantom@X_RigidBodyEntity@@UBE_NXZ
+@X_RigidBodyDynamicObject|X_PhysicalSimulationMFC.dll
+getCollisionListener|X_CollisionListener *|void|M|1cb20|8b4134c3||?getCollisionListener@X_RigidBodyDynamicObject@@QAEPAVX_CollisionListener@@XZ
+getCurrentVelocity|float|float|K|1d980|558bec83||?getCurrentVelocity@X_RigidBodyDynamicObject@@QBEMM@Z
+getRuntimeDynamicObjectBase|X_RuntimeDynamicObjectBase *|void|M|f950|8b4110c3||?getRuntimeDynamicObjectBase@X_RigidBodyDynamicObject@@QAEPAVX_RuntimeDynamicObjectBase@@XZ
+getRuntimeDynamicObjectBase|X_RuntimeDynamicObjectBase const *|void|K|f950|8b4110c3||?getRuntimeDynamicObjectBase@X_RigidBodyDynamicObject@@QBEPBVX_RuntimeDynamicObjectBase@@XZ
+isConstructed|bool|void|K|f940|8a410cc3||?isConstructed@X_RigidBodyDynamicObject@@QBE_NXZ
+isDynamicDirect|bool|void|K|1caa0|b001c3cc||?isDynamic@X_RigidBodyDynamicObject@@UBE_NXZ
+isElevator|bool|void|K|1cb40|8b49108b||?isElevator@X_RigidBodyDynamicObject@@QBE_NXZ
+isGeometricDirect|bool|void|K|4cc0|8a410dc3||?isGeometric@X_RigidBodyDynamicObject@@UBE_NXZ
+@X_RigidBodyCharacter|X_PhysicalSimulationMFC.dll
+getRuntimeCharacterBase|X_RuntimeCharacterBase *|void|M|f950|8b4110c3||?getRuntimeCharacterBase@X_RigidBodyCharacter@@QAEPAVX_RuntimeCharacterBase@@XZ
+isConstructed|bool|void|K|f940|8a410cc3||?isConstructed@X_RigidBodyCharacter@@QBE_NXZ
+isGeometricDirect|bool|void|K|22560|32c0c3cc||?isGeometric@X_RigidBodyCharacter@@UBE_NXZ
+@X_CharacterMovementProperties|X_PhysicalSimulationMFC.dll
+getAngularVelocity|float|void|K|248f0|d9410cc3||?getAngularVelocity@X_CharacterMovementProperties@@QBEMXZ
+getJumpingVelocity|float|void|K|1b8d0|d94110c3||?getJumpingVelocity@X_CharacterMovementProperties@@QBEMXZ
+getVelocity|M_Vector3Template<float> const &|void|K|1060|8bc1c3cc||?getVelocity@X_CharacterMovementProperties@@QBEABV?$M_Vector3Template@M@@XZ
+isConstructed|bool|void|K|1b8b0|8a4114c3||?isConstructed@X_CharacterMovementProperties@@QBE_NXZ
+@X_PhysicalLevelItem|X_PhysicalSimulationMFC.dll
+getRigidBody|X_RigidBody *|void|M|ccb0|8b01c3cc||?getRigidBody@X_PhysicalLevelItem@@QAEPAVX_RigidBody@@XZ
+getRigidBodyLevelItem|X_RigidBodyLevelItem *|void|M|ccb0|8b01c3cc||?getRigidBodyLevelItem@X_PhysicalLevelItem@@QAEPAVX_RigidBodyLevelItem@@XZ
+getRigidBodyLevelItem|X_RigidBodyLevelItem const *|void|K|ccb0|8b01c3cc||?getRigidBodyLevelItem@X_PhysicalLevelItem@@QBEPBVX_RigidBodyLevelItem@@XZ
+isActive|bool|void|K|21460|8b09e949||?isActive@X_PhysicalLevelItem@@QBE_NXZ
+isAddedToSimulation|bool|void|K|cce0|8b098b01||?isAddedToSimulation@X_PhysicalLevelItem@@QBE_NXZ
+isConstructed|bool|void|K|23380|8a4104c3||?isConstructed@X_PhysicalLevelItem@@QBE_NXZ
+isPenetrating|bool|void|K|21430|8b096881||?isPenetrating@X_PhysicalLevelItem@@QBE_NXZ
+@X_HavokGeometry|X_PhysicalSimulationMFC.dll
+getCollisionMask|unsigned int|void|K|f950|8b4110c3||?getCollisionMask@X_HavokGeometry@@QBEIXZ
+getTriangleCount|int|void|K|4d40|0fbf4116||?getTriangleCount@X_HavokGeometry@@QBEHXZ
+getVertex|M_Vector3Template<float> const &|int|K|4d30|8b442404||?getVertex@X_HavokGeometry@@QBEABV?$M_Vector3Template@M@@H@Z
+getVertexCount|int|void|K|4d20|0fbf4114||?getVertexCount@X_HavokGeometry@@QBEHXZ
+getVertexIndex|int|int, int|K|4d50|8b442404||?getVertexIndex@X_HavokGeometry@@QBEHHH@Z
+isConstructed|bool|void|K|f940|8a410cc3||?isConstructed@X_HavokGeometry@@QBE_NXZ
+isConvex|bool|void|K|4cc0|8a410dc3||?isConvex@X_HavokGeometry@@QBE_NXZ
+@X_RagdollGeometry|X_PhysicalSimulationMFC.dll
+getShapeCount|int|void|K|10690|8b510485||?getShapeCount@X_RagdollGeometry@@QBEHXZ
+isConstructed|bool|void|K|10680|8a4110c3||?isConstructed@X_RagdollGeometry@@QBE_NXZ
+@X_InputDeviceMouse|X_Inputmfc.dll
+getInvertWheel|bool|void|K|6790|8a4152c3||?getInvertWheel@X_InputDeviceMouse@@QBE_NXZ
+getInvertY|bool|void|K|6770|8a4151c3||?getInvertY@X_InputDeviceMouse@@QBE_NXZ
+getPositionSensitivityX|float|void|K|6710|d94153c3||?getPositionSensitivityX@X_InputDeviceMouse@@QBEMXZ
+getPositionSensitivityY|float|void|K|6720|d94157c3||?getPositionSensitivityY@X_InputDeviceMouse@@QBEMXZ
+getSensitivityMultiplier|float|void|K|6730|d9818700||?getSensitivityMultiplier@X_InputDeviceMouse@@QBEMXZ
+getTotalButtons|int|void|K|65d0|8b412dc3||?getTotalButtons@X_InputDeviceMouse@@QBEHXZ
+getWheelAbsolute|float|void|K|6760|d9417bc3||?getWheelAbsolute@X_InputDeviceMouse@@QBEMXZ
+getWheelDown|bool|void|K|6ac0|e87bffff||?getWheelDown@X_InputDeviceMouse@@QBE_NXZ
+getWheelRelative|float|void|K|6a40|51837929||?getWheelRelative@X_InputDeviceMouse@@QBEMXZ
+getWheelUp|bool|void|K|6aa0|e89bffff||?getWheelUp@X_InputDeviceMouse@@QBE_NXZ
+hasMouseWheel|bool|void|K|6740|83792903||?hasMouseWheel@X_InputDeviceMouse@@QBE_NXZ
+isConstructed|bool|void|K|65b0|8a818b00||?isConstructed@X_InputDeviceMouse@@QBE_NXZ
+isDoubleClicked|bool|int|K|6600|8bc18b4c||?isDoubleClicked@X_InputDeviceMouse@@QBE_NH@Z
+isPressed|bool|int|K|65e0|8b442404||?isPressed@X_InputDeviceMouse@@QBE_NH@Z
+isReleased|bool|int|K|6660|8bc18b4c||?isReleased@X_InputDeviceMouse@@QBE_NH@Z
+isSingleClicked|bool|int|K|6630|8bc18b4c||?isSingleClicked@X_InputDeviceMouse@@QBE_NH@Z
+setInvertWheel|void|bool|M|67a0|8a442404||?setInvertWheel@X_InputDeviceMouse@@QAEX_N@Z
+setInvertY|void|bool|M|6780|8a442404||?setInvertY@X_InputDeviceMouse@@QAEX_N@Z
+setPositionSensitivityX|void|float|M|66f0|8b442404||?setPositionSensitivityX@X_InputDeviceMouse@@QAEXM@Z
+setPositionSensitivityY|void|float|M|6700|8b442404||?setPositionSensitivityY@X_InputDeviceMouse@@QAEXM@Z
+setSensitivityMultiplier|void|float|M|6a10|8b442404||?setSensitivityMultiplier@X_InputDeviceMouse@@QAEXM@Z
+@X_InputDeviceKeyboard|X_Inputmfc.dll
+isConstructed|bool|void|K|5cb0|8a810d01||?isConstructed@X_InputDeviceKeyboard@@QBE_NXZ
+isDoubleClicked|bool|int|K|5dc0|8bc18b4c||?isDoubleClicked@X_InputDeviceKeyboard@@QBE_NH@Z
+isKeyboardBufferEmpty|bool|void|K|5d00|8b0dd414|ffff0000|?isKeyboardBufferEmpty@X_InputDeviceKeyboard@@QBE_NXZ
+isPressed|bool|int|K|5db0|8b442404||?isPressed@X_InputDeviceKeyboard@@QBE_NH@Z
+isReleased|bool|int|K|5e00|8bc18b4c||?isReleased@X_InputDeviceKeyboard@@QBE_NH@Z
+isSingleClicked|bool|int|K|5de0|8bc18b4c||?isSingleClicked@X_InputDeviceKeyboard@@QBE_NH@Z
+@X_InputDeviceJoystick|X_Inputmfc.dll
+getInvertY|bool|void|K|4180|8a815101||?getInvertY@X_InputDeviceJoystick@@QBE_NXZ
+getPositionSensitivity|float|void|K|4110|d9815201||?getPositionSensitivity@X_InputDeviceJoystick@@QBEMXZ
+getRotationSensitivity|float|void|K|4160|d9816e01||?getRotationSensitivity@X_InputDeviceJoystick@@QBEMXZ
+getTotalButtons|int|void|K|4020|8b812d01||?getTotalButtons@X_InputDeviceJoystick@@QBEHXZ
+isConstructed|bool|void|K|3ff0|8a818a01||?isConstructed@X_InputDeviceJoystick@@QBE_NXZ
+isDoubleClicked|bool|int|K|4050|8bc18b4c||?isDoubleClicked@X_InputDeviceJoystick@@QBE_NH@Z
+isPressed|bool|int|K|4030|8b442404||?isPressed@X_InputDeviceJoystick@@QBE_NH@Z
+isReleased|bool|int|K|40b0|8bc18b4c||?isReleased@X_InputDeviceJoystick@@QBE_NH@Z
+isSingleClicked|bool|int|K|4080|8bc18b4c||?isSingleClicked@X_InputDeviceJoystick@@QBE_NH@Z
+@X_InputDevice|X_Inputmfc.dll
+getDoubleClickSpeed|float|void|S|3990|e98bf5ff||?getDoubleClickSpeed@X_InputDevice@@SIMXZ
+isConstructed|bool|void|K|3960|8a4104c3||?isConstructed@X_InputDevice@@QBE_NXZ
+@X_AudioImplementation|X_AudioMFC.dll
+getEffectsVolumeDirect|float|void|K|3940|8b01ff50||?getEffectsVolume@X_AudioImplementation@@UBEMXZ
+getGlobalEffectsVolumeDirect|float|void|K|39b0|d905d8f2|ffff0000|?getGlobalEffectsVolume@X_AudioImplementation@@UBEMXZ
+getGlobalMusicVolumeDirect|float|void|K|39e0|d905d4f2|ffff0000|?getGlobalMusicVolume@X_AudioImplementation@@UBEMXZ
+getListenerDirect|S_Listener *|void|K|3bc0|8b410dc3||?getListener@X_AudioImplementation@@UBEPAVS_Listener@@XZ
+getMusicVolumeDirect|float|void|K|3970|8b41fc83||?getMusicVolume@X_AudioImplementation@@UBEMXZ
+getSharedAudioImplementationDirect|X_AudioImplementationShared *|void|K|3bd0|a10c0d03|ff000000|?getSharedAudioImplementation@X_AudioImplementation@@UBEPAVX_AudioImplementationShared@@XZ
+getSharedDBMusicContainerDirect|X_SharedDBMusicContainer const *|void|K|3be0|8b0d0c0d|ffff0000|?getSharedDBMusicContainer@X_AudioImplementation@@UBEPBVX_SharedDBMusicContainer@@XZ
+getSharedDBSoundCategoryContainerDirect|X_SharedDBSoundCategoryContainer const *|void|K|3bf0|8b0d0c0d|ffff0000|?getSharedDBSoundCategoryContainer@X_AudioImplementation@@UBEPBVX_SharedDBSoundCategoryContainer@@XZ
+getVisualization|bool|void|S|3c10|a0100d03|ff000000|?getVisualization@X_AudioImplementation@@SI_NXZ
+isConstructed|bool|void|K|3840|8a4108c3||?isConstructed@X_AudioImplementation@@QBE_NXZ
+setEffectsVolumeDirect|void|float|M|3920|8b442404||?setEffectsVolume@X_AudioImplementation@@UAEXM@Z
+setGlobalEffectsVolumeDirect|void|float|M|3990|8b442404||?setGlobalEffectsVolume@X_AudioImplementation@@UAEXM@Z
+setGlobalMusicVolumeDirect|void|float|M|39c0|8b442404||?setGlobalMusicVolume@X_AudioImplementation@@UAEXM@Z
+setMusicVolumeDirect|void|float|M|3950|8b442404||?setMusicVolume@X_AudioImplementation@@UAEXM@Z
+@X_Receiver3DSound|X_AudioMFC.dll
+getCinematicBlock|bool|void|S|14e20|a0e41603|ff000000|?getCinematicBlock@X_Receiver3DSound@@SI_NXZ
+getFrequencyMultiplier|float|void|K|14d90|d94120c3||?getFrequencyMultiplier@X_Receiver3DSound@@QBEMXZ
+getLipSyncVolume|float|void|K|14db0|d94124c3||?getLipSyncVolume@X_Receiver3DSound@@QBEMXZ
+getSoundInterface|X_SoundInterface *|void|K|14de0|8b4108c3||?getSoundInterface@X_Receiver3DSound@@QBEPAVX_SoundInterface@@XZ
+getVisualization|bool|void|S|14e00|a0e51603|ff000000|?getVisualization@X_Receiver3DSound@@SI_NXZ
+getVolumeOverride|float|void|K|14da0|d9412cc3||?getVolumeOverride@X_Receiver3DSound@@QBEMXZ
+isConstructed|bool|void|K|14d60|8a4104c3||?isConstructed@X_Receiver3DSound@@QBE_NXZ
+@X_SoundOmni|X_AudioMFC.dll
+getBoneOffset|M_Matrix4x3Template<float> const &|void|K|17de0|8d811c03||?getBoneOffset@X_SoundOmni@@QBEABV?$M_Matrix4x3Template@M@@XZ
+getClassIDDirect|int|void|K|17fd0|a1e80b03|ff000000|?getClassID@X_SoundOmni@@UBEHXZ
+getCreator|X_Receiver3DSound const *|void|K|17e30|8b817003||?getCreator@X_SoundOmni@@QBEPBVX_Receiver3DSound@@XZ
+getListenerRoom|X_LevelRuntimeRoom *|void|S|17e50|a1141803|ff000000|?getListenerRoom@X_SoundOmni@@SIPAVX_LevelRuntimeRoom@@XZ
+getProperties|X_SharedDBSoundSound const *|void|K|17d90|8b816c03||?getProperties@X_SoundOmni@@QBEPBVX_SharedDBSoundSound@@XZ
+getSoundIndex|int|void|K|17e10|8b816803||?getSoundIndex@X_SoundOmni@@QBEHXZ
+isConstructed|bool|void|K|17d00|8a81f402||?isConstructed@X_SoundOmni@@QBE_NXZ
+isSoundAudible|bool|void|K|18850|a0d41803|ff000000|?isSoundAudible@X_SoundOmni@@QBE_NXZ
+isSoundPlaying|bool|void|M|17d30|8a817c03||?isSoundPlaying@X_SoundOmni@@QAE_NXZ
+@X_SharedDBSound|X_SharedDBMFC.dll
+getID|int|void|K|26e30|8b411cc3||?getID@X_SharedDBSound@@QBEHXZ
+getProbability|float|void|K|26e40|d94120c3||?getProbability@X_SharedDBSound@@QBEMXZ
+getSoundMaterial|X_SharedDBSoundMaterial const *|int|K|276b0|538b5c24||?getSoundMaterial@X_SharedDBSound@@QBEPBVX_SharedDBSoundMaterial@@H@Z
+getSoundMaterialCount|int|void|K|27040|8b412cc3||?getSoundMaterialCount@X_SharedDBSound@@QBEHXZ
+getSoundVariations|int|void|S|26e50|a1acf205|ff000000|?getSoundVariations@X_SharedDBSound@@SIHXZ
+isConstructed|bool|void|K|2a800|8a413cc3||?isConstructed@X_SharedDBSound@@QBE_NXZ
+@X_SharedDBSoundSound|X_SharedDBMFC.dll
+getFalloff|float|void|K|26e40|d94120c3||?getFalloff@X_SharedDBSoundSound@@QBEMXZ
+getFrequencyScaling|bool|void|K|160b0|8a4136c3||?getFrequencyScaling@X_SharedDBSoundSound@@QBE_NXZ
+getHotspot|float|void|K|26ed0|d94124c3||?getHotspot@X_SharedDBSoundSound@@QBEMXZ
+getItemsToCache|int|void|K|26f20|8b4132c3||?getItemsToCache@X_SharedDBSoundSound@@QBEHXZ
+getPriority|float|void|K|26f10|d9412ec3||?getPriority@X_SharedDBSoundSound@@QBEMXZ
+getRandom|float|void|K|26ee0|d94128c3||?getRandom@X_SharedDBSoundSound@@QBEMXZ
+getVolume|float|void|K|188e0|d9411cc3||?getVolume@X_SharedDBSoundSound@@QBEMXZ
+is3DSound|bool|void|K|26ef0|8a412dc3||?is3DSound@X_SharedDBSoundSound@@QBE_NXZ
+isConstructed|bool|void|K|26ec0|8a413ac3||?isConstructed@X_SharedDBSoundSound@@QBE_NXZ
+isDialogue|bool|void|K|26f40|8a4139c3||?isDialogue@X_SharedDBSoundSound@@QBE_NXZ
+isStreamed|bool|void|K|26f00|8a412cc3||?isStreamed@X_SharedDBSoundSound@@QBE_NXZ
+@X_LevelMaterials|X_LevelMFC.dll
+getMaterial|P_Material *|int|K|8160|8b41348b||?getMaterial@X_LevelMaterials@@QBEPAVP_Material@@H@Z
+getTextureAnimationDefaultFrame|int|int|K|81b0|8b442404||?getTextureAnimationDefaultFrame@X_LevelMaterials@@QBEHH@Z
+getTextureAnimationFPS|int|int|K|8190|8b442404||?getTextureAnimationFPS@X_LevelMaterials@@QBEHH@Z
+getTextureAnimationFrameCount|int|int|K|8170|8b442404||?getTextureAnimationFrameCount@X_LevelMaterials@@QBEHH@Z
+isConstructed|bool|void|K|afb0|8a4140c3||?isConstructed@X_LevelMaterials@@QBE_NXZ
+@X_LevelMesh|X_LevelMFC.dll
+getMidpoint|M_Vector3Template<float> const &|void|K|9d00|8d4110c3||?getMidpoint@X_LevelMesh@@QBEABV?$M_Vector3Template@M@@XZ
+getObject|P_VirtualObject *|void|K|c510|8b4104c3||?getObject@X_LevelMesh@@QBEPAVP_VirtualObject@@XZ
+getRigidBody|X_RigidBody *|int|K|9d10|8b410c8b||?getRigidBody@X_LevelMesh@@QBEPAVX_RigidBody@@H@Z
+getRigidBodyCount|int|void|K|bc10|8b4108c3||?getRigidBodyCount@X_LevelMesh@@QBEHXZ
+getTextureAnimationDefaultFrame|int|void|K|a1c0|8b41208b||?getTextureAnimationDefaultFrame@X_LevelMesh@@QBEHXZ
+getTextureAnimationFPS|int|void|K|a1b0|8b41208b||?getTextureAnimationFPS@X_LevelMesh@@QBEHXZ
+getTextureAnimationFrameCount|int|void|K|a1a0|8b41208b||?getTextureAnimationFrameCount@X_LevelMesh@@QBEHXZ
+hasTextureAnimation|bool|void|K|9d20|8a412cc3||?hasTextureAnimation@X_LevelMesh@@QBE_NXZ
+isConstructed|bool|void|K|c500|8a4134c3||?isConstructed@X_LevelMesh@@QBE_NXZ
+@X_LevelTrigger|X_LevelMFC.dll
+getFSM|X_LevelFSM const *|void|K|c510|8b4104c3||?getFSM@X_LevelTrigger@@QBEPBVX_LevelFSM@@XZ
+getRadius|float|void|K|c520|d94108c3||?getRadius@X_LevelTrigger@@QBEMXZ
+getRigidBody|X_RigidBody *|void|K|c5a0|8b4130c3||?getRigidBody@X_LevelTrigger@@QBEPAVX_RigidBody@@XZ
+isBulletTrigger|bool|void|K|c560|8a410fc3||?isBulletTrigger@X_LevelTrigger@@QBE_NXZ
+isConstructed|bool|void|K|c500|8a4134c3||?isConstructed@X_LevelTrigger@@QBE_NXZ
+isEnemyTrigger|bool|void|K|c550|8a410ec3||?isEnemyTrigger@X_LevelTrigger@@QBE_NXZ
+isLookAtTrigger|bool|void|K|c570|8a4110c3||?isLookAtTrigger@X_LevelTrigger@@QBE_NXZ
+isPlayerTrigger|bool|void|K|c530|8a410cc3||?isPlayerTrigger@X_LevelTrigger@@QBE_NXZ
+isUseTrigger|bool|void|K|c540|8a410dc3||?isUseTrigger@X_LevelTrigger@@QBE_NXZ
+isVisibilityTrigger|bool|void|K|c580|8a4111c3||?isVisibilityTrigger@X_LevelTrigger@@QBE_NXZ
+@X_LevelFSM|X_LevelMFC.dll
+getMatrix|M_Matrix4x3Template<float> const &|void|K|6a30|8d4108c3||?getMatrix@X_LevelFSM@@QBEABV?$M_Matrix4x3Template@M@@XZ
+getObjectToParent|M_Matrix4x3Template<float> const &|void|K|6a50|8d4138c3||?getObjectToParent@X_LevelFSM@@QBEABV?$M_Matrix4x3Template@M@@XZ
+getOnInitMessagesID|int|void|K|6a90|8b818400||?getOnInitMessagesID@X_LevelFSM@@QBEHXZ
+getOtherMessagesID|int|void|K|6ac0|8b819000||?getOtherMessagesID@X_LevelFSM@@QBEHXZ
+getRoomIndex|int|void|K|6a40|8b416cc3||?getRoomIndex@X_LevelFSM@@QBEHXZ
+getSendMessagesID|int|void|K|6aa0|8b818800||?getSendMessagesID@X_LevelFSM@@QBEHXZ
+getSwitchMessagesID|int|void|K|6ab0|8b818c00||?getSwitchMessagesID@X_LevelFSM@@QBEHXZ
+getTimerCount|int|void|K|6ad0|8b819400||?getTimerCount@X_LevelFSM@@QBEHXZ
+isConstructed|bool|void|K|6a10|8a819c00||?isConstructed@X_LevelFSM@@QBE_NXZ
+@X_LevelFlare|X_LevelMFC.dll
+getMatrix|M_Matrix4x3Template<float> const &|void|K|6a30|8d4108c3||?getMatrix@X_LevelFlare@@QBEABV?$M_Matrix4x3Template@M@@XZ
+getRoomIndex|int|void|K|67e0|8b4138c3||?getRoomIndex@X_LevelFlare@@QBEHXZ
+isConstructed|bool|void|K|67d0|8a413cc3||?isConstructed@X_LevelFlare@@QBE_NXZ
+@X_LevelEnemy|X_LevelMFC.dll
+getCharacterGroupIndex|int|void|K|5c40|8b4140c3||?getCharacterGroupIndex@X_LevelEnemy@@QBEHXZ
+getMatrix|M_Matrix4x3Template<float> const &|void|K|5c30|8d410cc3||?getMatrix@X_LevelEnemy@@QBEABV?$M_Matrix4x3Template@M@@XZ
+getRoomIndex|int|void|K|1660|8b413cc3||?getRoomIndex@X_LevelEnemy@@QBEHXZ
+isConstructed|bool|void|K|5c20|8a4160c3||?isConstructed@X_LevelEnemy@@QBE_NXZ
+@X_LevelExit|X_LevelMFC.dll
+getConvexHullVertex|M_Vector3Template<float> const &|int|K|63c0|8b442404||?getConvexHullVertex@X_LevelExit@@QBEABV?$M_Vector3Template@M@@H@Z
+getConvexHullVertices|int|void|K|63b0|0fb74130||?getConvexHullVertices@X_LevelExit@@QBEHXZ
+getDestinationExitIndex|int|void|K|63d0|0fb7412c||?getDestinationExitIndex@X_LevelExit@@QBEHXZ
+getDestinationRoomIndex|int|void|K|63e0|0fb7412e||?getDestinationRoomIndex@X_LevelExit@@QBEHXZ
+getNormal|M_Vector3Template<float> const &|void|K|bee0|8d4120c3||?getNormal@X_LevelExit@@QBEABV?$M_Vector3Template@M@@XZ
+isConstructed|bool|void|K|63a0|8a4138c3||?isConstructed@X_LevelExit@@QBE_NXZ
+@X_LevelJumppoint|X_LevelMFC.dll
+getMatrix|M_Matrix4x3Template<float> const &|void|K|bee0|8d4120c3||?getMatrix@X_LevelJumppoint@@QBEABV?$M_Matrix4x3Template@M@@XZ
+getRoomIndex|int|void|K|ebc0|8b4150c3||?getRoomIndex@X_LevelJumppoint@@QBEHXZ
+isConstructed|bool|void|K|7840|8a4154c3||?isConstructed@X_LevelJumppoint@@QBE_NXZ
+@X_LevelLevelItem|X_LevelMFC.dll
+getMatrix|M_Matrix4x3Template<float> const &|void|K|5c30|8d410cc3||?getMatrix@X_LevelLevelItem@@QBEABV?$M_Matrix4x3Template@M@@XZ
+getRoomIndex|int|void|K|1660|8b413cc3||?getRoomIndex@X_LevelLevelItem@@QBEHXZ
+isConstructed|bool|void|K|afb0|8a4140c3||?isConstructed@X_LevelLevelItem@@QBE_NXZ
+@X_LevelMirror|X_LevelMFC.dll
+getBoundBoxMax|M_Vector3Template<float> const &|void|K|afa0|8d4134c3||?getBoundBoxMax@X_LevelMirror@@QBEABV?$M_Vector3Template@M@@XZ
+getBoundBoxMin|M_Vector3Template<float> const &|void|K|af90|8d4128c3||?getBoundBoxMin@X_LevelMirror@@QBEABV?$M_Vector3Template@M@@XZ
+getBoundSphereRadius|float|void|K|af80|d94124c3||?getBoundSphereRadius@X_LevelMirror@@QBEMXZ
+getFresnel|bool|void|K|afb0|8a4140c3||?getFresnel@X_LevelMirror@@QBE_NXZ
+getMap|P_Map *|int|K|afe0|8b442404||?getMap@X_LevelMirror@@QBEPAVP_Map@@H@Z
+getRoomIndex|int|void|K|afd0|8b4154c3||?getRoomIndex@X_LevelMirror@@QBEHXZ
+isConstructed|bool|void|K|af70|8a4158c3||?isConstructed@X_LevelMirror@@QBE_NXZ
+@X_LevelWaypoint|X_LevelMFC.dll
+getAILinkID|int|void|K|afd0|8b4154c3||?getAILinkID@X_LevelWaypoint@@QBEHXZ
+getMatrix|M_Matrix4x3Template<float> const &|void|K|bee0|8d4120c3||?getMatrix@X_LevelWaypoint@@QBEABV?$M_Matrix4x3Template@M@@XZ
+getRoomIndex|int|void|K|ebc0|8b4150c3||?getRoomIndex@X_LevelWaypoint@@QBEHXZ
+isConstructed|bool|void|K|af70|8a4158c3||?isConstructed@X_LevelWaypoint@@QBE_NXZ
+@X_SharedDBFlare|X_SharedDBMFC.dll
+getColor|M_Vector3Template<float> const &|void|K|d6b0|8d4148c3||?getColor@X_SharedDBFlare@@QBEABV?$M_Vector3Template@M@@XZ
+getDirExp|float|void|K|18910|d94140c3||?getDirExp@X_SharedDBFlare@@QBEMXZ
+getIntensity|float|void|K|12cf0|d94154c3||?getIntensity@X_SharedDBFlare@@QBEMXZ
+getRotation|float|void|K|19b00|d94158c3||?getRotation@X_SharedDBFlare@@QBEMXZ
+getRotationSpeed|float|void|K|19b10|d9415cc3||?getRotationSpeed@X_SharedDBFlare@@QBEMXZ
+getSize|float|void|K|d6a0|d94144c3||?getSize@X_SharedDBFlare@@QBEMXZ
+getUpdateInterval|int|void|K|d6c0|8b4160c3||?getUpdateInterval@X_SharedDBFlare@@QBEHXZ
+isConstructed|bool|void|K|d680|8a4164c3||?isConstructed@X_SharedDBFlare@@QBE_NXZ
+isDirectional|bool|void|K|d690|8b513c33||?isDirectional@X_SharedDBFlare@@QBE_NXZ
+@P_MaterialInfo|e2mfc.dll
+getDataNotConvertedCount|int|void|S|be10|a1981506|ff000000|?getDataNotConvertedCount@P_MaterialInfo@@SIHXZ
+getDeviceDependentNotBuiltCount|int|void|S|be20|a1a01506|ff000000|?getDeviceDependentNotBuiltCount@P_MaterialInfo@@SIHXZ
+getInitializedCount|int|void|S|bdf0|a1901506|ff000000|?getInitializedCount@P_MaterialInfo@@SIHXZ
+getMaterialInfoCount|int|void|S|bdd0|a1a41506|ff000000|?getMaterialInfoCount@P_MaterialInfo@@SIHXZ
+getNotInitializedCount|int|void|S|bde0|a18c1506|ff000000|?getNotInitializedCount@P_MaterialInfo@@SIHXZ
+getTexturesNotSetCount|int|void|S|be00|a1941506|ff000000|?getTexturesNotSetCount@P_MaterialInfo@@SIHXZ
+getUniqueID|unsigned int|void|K|bdc0|8b4140c3||?getUniqueID@P_MaterialInfo@@QBEIXZ
+getUsableCount|int|void|S|be30|a19c1506|ff000000|?getUsableCount@P_MaterialInfo@@SIHXZ
+hasNewMaterialInfosBeenCreated|bool|void|S|be40|a0a81506|ff000000|?hasNewMaterialInfosBeenCreated@P_MaterialInfo@@SI_NXZ
+@P_DisplayMode|e2mfc.dll
+canRenderToTextures|bool|void|K|2a2e0|8b81a100||?canRenderToTextures@P_DisplayMode@@QBE_NXZ
+@P_Text|e2mfc.dll
+getColor|G_FColor const &|void|K|8650|8d81a001||?getColor@P_Text@@QBEABVG_FColor@@XZ
+getFont|P_Font *|void|K|9d30|8b818c01||?getFont@P_Text@@QBEPAVP_Font@@XZ
+getZAngle|float|void|K|9d00|d9815801||?getZAngle@P_Text@@QBEMXZ
+setPosition|void|float, float|M|9db0|8b442404||?setPosition@P_Text@@QAEXMM@Z
+setScale|void|float|M|9d60|8b442404||?setScale@P_Text@@QAEXM@Z
+setScale|void|float, float|M|9d40|8b442404||?setScale@P_Text@@QAEXMM@Z
+setZAngle|void|float|M|9cf0|8b442404||?setZAngle@P_Text@@QAEXM@Z
+@X_CameraImplementation|X_GameObjectsMFC.dll
+getCameraStartPositionDirect|M_Vector3Template<float> const &|void|K|e1100|83796103||?getCameraStartPosition@X_CameraImplementation@@UBEABV?$M_Vector3Template@M@@XZ
+getCurrentFadeRatioDirect|float|void|K|e1140|83796103||?getCurrentFadeRatio@X_CameraImplementation@@UBEMXZ
+getCurrentMatrixDirect|M_Matrix4x3Template<float> const &|void|K|e10d0|8d4124c3||?getCurrentMatrix@X_CameraImplementation@@UBEABV?$M_Matrix4x3Template@M@@XZ
+getCurrentRoomDirect|X_LevelRuntimeRoom *|void|K|650b0|8b4120c3||?getCurrentRoom@X_CameraImplementation@@UBEPAVX_LevelRuntimeRoom@@XZ
+getParentPositionDirect|M_Vector3Template<float> const &|void|K|e1230|83796103||?getParentPosition@X_CameraImplementation@@UBEABV?$M_Vector3Template@M@@XZ
+getParentRoomDirect|X_LevelRuntimeRoom *|void|K|e10e0|83796103||?getParentRoom@X_CameraImplementation@@UBEPAVX_LevelRuntimeRoom@@XZ
+getPositionDeltaDirect|M_Vector3Template<float> const &|void|K|e1120|8b4910e8||?getPositionDelta@X_CameraImplementation@@UBEABV?$M_Vector3Template@M@@XZ
+isAbsolutePathActiveDirect|bool|void|K|e1030|8b516133||?isAbsolutePathActive@X_CameraImplementation@@UBE_NXZ
+isAttachedToDODirect|bool|void|K|e1050|8b416183||?isAttachedToDO@X_CameraImplementation@@UBE_NXZ
+isCameraPathActiveDirect|bool|void|K|e1010|8b416185||?isCameraPathActive@X_CameraImplementation@@UBE_NXZ
+isConstructed|bool|void|K|e0eb0|8a4166c3||?isConstructed@X_CameraImplementation@@QBE_NXZ
+isInPlaceAnimationActiveDirect|bool|void|K|e10c0|8b516133||?isInPlaceAnimationActive@X_CameraImplementation@@UBE_NXZ
+isParentedPathActiveDirect|bool|void|K|e10a0|8b416183||?isParentedPathActive@X_CameraImplementation@@UBE_NXZ
+isSkippableDirect|bool|void|K|e1070|568bf18b||?isSkippable@X_CameraImplementation@@UBE_NXZ
+parentedToPlayerDirect|bool|void|K|e1040|8b516133||?parentedToPlayer@X_CameraImplementation@@UBE_NXZ
+@X_ModeSwitch|X_ModesMFC.dll
+getObjectID|X_ObjectID const *|void|K|1150|8d416ec3||?getObjectID@X_ModeSwitch@@QBEPBVX_ObjectID@@XZ
+isConstructed|bool|void|K|10c60|8a4104c3||?isConstructed@X_ModeSwitch@@QBE_NXZ
+@X_GameModeBase|X_ModesMFC.dll
+isConstructed|bool|void|K|fb40|8a819000||?isConstructed@X_GameModeBase@@QBE_NXZ
+@X_BasicModeBase|X_ModesMFC.dll
+isConstructed|bool|void|K|dc80|8a818f00||?isConstructed@X_BasicModeBase@@QBE_NXZ
+@X_MenuModeBase|X_BasicModesMFC.dll
+getFadeInTimeDirect|float|void|K|aa90|d90580f9|ffff0000|?getFadeInTime@X_MenuModeBase@@UBEMXZ
+getFadeOutTimeDirect|float|void|K|aa90|d90580f9|ffff0000|?getFadeOutTime@X_MenuModeBase@@UBEMXZ
+isConstructed|bool|void|K|54c0|8a819000||?isConstructed@X_MenuModeBase@@QBE_NXZ
+@X_ConsoleMode|X_BasicModesMFC.dll
+getFadeInTimeDirect|float|void|K|aa90|d90580f9|ffff0000|?getFadeInTime@X_ConsoleMode@@UBEMXZ
+getFadeOutTimeDirect|float|void|K|aa90|d90580f9|ffff0000|?getFadeOutTime@X_ConsoleMode@@UBEMXZ
+getTextWindow|X_ScrollingTextWindow *|void|K|acf0|8b81ae00||?getTextWindow@X_ConsoleMode@@QBEPAVX_ScrollingTextWindow@@XZ
+isConstructed|bool|void|K|aa80|8a81a400||?isConstructed@X_ConsoleMode@@QBE_NXZ
+@X_StatisticsMode|X_BasicModesMFC.dll
+getFadeInTimeDirect|float|void|K|aa90|d90580f9|ffff0000|?getFadeInTime@X_StatisticsMode@@UBEMXZ
+getFadeOutTimeDirect|float|void|K|aa90|d90580f9|ffff0000|?getFadeOutTime@X_StatisticsMode@@UBEMXZ
+isConstructed|bool|void|K|20f10|8a81a800||?isConstructed@X_StatisticsMode@@QBE_NXZ
+@X_HUDMode|X_BasicModesMFC.dll
+getFadeInTimeDirect|float|void|K|aa90|d90580f9|ffff0000|?getFadeInTime@X_HUDMode@@UBEMXZ
+getFadeOutTimeDirect|float|void|K|aa90|d90580f9|ffff0000|?getFadeOutTime@X_HUDMode@@UBEMXZ
+isConstructed|bool|void|K|2aae0|8a81a000||?isConstructed@X_HUDMode@@QBE_NXZ
+@X_MessageQueue|X_MessageMFC.dll
+getRegisteredMessagesCount|int|void|S|8820|a148de01|ff000000|?getRegisteredMessagesCount@X_MessageQueue@@SIHXZ
+hasMessageVerboseFilter|bool|int|S|8d00|a1b4de01|ff000000|?hasMessageVerboseFilter@X_MessageQueue@@SI_NH@Z
+@X_Message|X_MessageMFC.dll
+isBroadcastDirect|bool|void|K|1d30|32c0c3cc||?isBroadcast@X_Message@@UBE_NXZ
+isConstructed|bool|void|K|1d00|8a4110c3||?isConstructed@X_Message@@QBE_NXZ
+isDirectlySentDirect|bool|void|K|1d40|b001c3cc||?isDirectlySent@X_Message@@UBE_NXZ
+@X_ObjectIDImplementationBase|X_MessageMFC.dll
+getObjectIDArray|X_ObjectIDArray *|int|S|10000|518d0424||?getObjectIDArray@X_ObjectIDImplementationBase@@SIPAVX_ObjectIDArray@@H@Z
+getObjectIDTimer|X_ObjectIDTimer *|void|S|e270|a154db01|ff000000|?getObjectIDTimer@X_ObjectIDImplementationBase@@SIPAVX_ObjectIDTimer@@XZ
+getTotalClassIDCount|int|void|S|e240|a1fcde01|ff000000|?getTotalClassIDCount@X_ObjectIDImplementationBase@@SIHXZ
+isValidClassID|bool|int|S|ef90|83ec0856||?isValidClassID@X_ObjectIDImplementationBase@@SI_NH@Z
+@X_ObjectIDArray|X_MessageMFC.dll
+getTimeout|float|void|K|c300|d94114c3||?getTimeout@X_ObjectIDArray@@QBEMXZ
+getUsedIDsCount|int|void|K|c2f0|8b41042b||?getUsedIDsCount@X_ObjectIDArray@@QBEHXZ
+isValidID|bool|int|M|c2b0|8b442404||?isValidID@X_ObjectIDArray@@QAE_NH@Z
+@X_LevelRuntimeFSM|X_GameObjectsMFC.dll
+getClassIDDirect|int|void|K|ae6b0|a150b018|ff000000|?getClassID@X_LevelRuntimeFSM@@UBEHXZ
+getGroundPosition|M_Vector3Template<float> const &|void|K|a6be0|83c130ff||?getGroundPosition@X_LevelRuntimeFSM@@QBEABV?$M_Vector3Template@M@@XZ
+getOIDDirect|X_ObjectID const *|void|K|a6bf0|8d817001||?getOID@X_LevelRuntimeFSM@@UBEPBVX_ObjectID@@XZ
+getTargetOffset|M_Vector3Template<float> const &|void|K|a6e60|e92bd5f5||?getTargetOffset@X_LevelRuntimeFSM@@QBEABV?$M_Vector3Template@M@@XZ
+getTargetPosition|M_Vector3Template<float> const &|void|K|a6be0|83c130ff||?getTargetPosition@X_LevelRuntimeFSM@@QBEABV?$M_Vector3Template@M@@XZ
+hasParent|bool|void|K|a6970|8b918c01||?hasParent@X_LevelRuntimeFSM@@QBE_NXZ
+isCharacterFSM|bool|void|K|a6bd0|8a81e401||?isCharacterFSM@X_LevelRuntimeFSM@@QBE_NXZ
+isConstructed|bool|void|K|a6920|8a81a401||?isConstructed@X_LevelRuntimeFSM@@QBE_NXZ
+@X_LevelRuntimeTrigger|X_GameObjectsMFC.dll
+getClassIDDirect|int|void|K|bc630|a178b018|ff000000|?getClassID@X_LevelRuntimeTrigger@@UBEHXZ
+getPhysicalTrigger|X_PhysicalTrigger const *|void|K|b9300|8b815e02||?getPhysicalTrigger@X_LevelRuntimeTrigger@@QBEPBVX_PhysicalTrigger@@XZ
+getUseAnimationIndex|int|void|K|b9360|8b81a202||?getUseAnimationIndex@X_LevelRuntimeTrigger@@QBEHXZ
+isConstructed|bool|void|K|b9140|8a816202||?isConstructed@X_LevelRuntimeTrigger@@QBE_NXZ
+isTriggerJustEnabled|bool|void|K|b92f0|8a815d02||?isTriggerJustEnabled@X_LevelRuntimeTrigger@@QBE_NXZ
+setTriggerJustEnabled|void|bool|M|b92e0|8a442404||?setTriggerJustEnabled@X_LevelRuntimeTrigger@@QAEX_N@Z
+@X_FSMComposite|X_GameObjectsMFC.dll
+getLevelRuntimeFSMRoot|X_LevelRuntimeFSM *|void|M|6fbe0|8b01c3cc||?getLevelRuntimeFSMRoot@X_FSMComposite@@QAEPAVX_LevelRuntimeFSM@@XZ
+getLongestPossibleUpdate|float|float|K|a60f0|568bf18b||?getLongestPossibleUpdate@X_FSMComposite@@QBEMM@Z
+isConstructed|bool|void|K|a6020|8a4109c3||?isConstructed@X_FSMComposite@@QBE_NXZ
+@X_CharacterFactory|X_GameObjectsMFC.dll
+getCharacterMeshTextureSetIndex|unsigned int|int|M|50050|538b5c24||?getCharacterMeshTextureSetIndex@X_CharacterFactory@@QAEIH@Z
+getForceSequentialTextureSets|bool|void|K|a6640|8a4101c3||?getForceSequentialTextureSets@X_CharacterFactory@@QBE_NXZ
+getTextureSetCount|unsigned int|int|K|4f8f0|8b41068b||?getTextureSetCount@X_CharacterFactory@@QBEIH@Z
+hasSkeletonBeenLoaded|bool|int|K|51da0|6aff64a1||?hasSkeletonBeenLoaded@X_CharacterFactory@@QBE_NH@Z
+hasSkinBeenLoaded|bool|int|K|502e0|8b442404||?hasSkinBeenLoaded@X_CharacterFactory@@QBE_NH@Z
+isConstructed|bool|void|K|875d0|8a01c3cc||?isConstructed@X_CharacterFactory@@QBE_NXZ
+setForceSequentialTextureSets|void|bool|M|4f720|8a442404||?setForceSequentialTextureSets@X_CharacterFactory@@QAEX_N@Z
+@X_WeaponFactory|X_GameObjectsMFC.dll
+getSharedDBWeaponContainer|X_SharedDBWeaponContainer const *|void|K|6fbe0|8b01c3cc||?getSharedDBWeaponContainer@X_WeaponFactory@@QBEPBVX_SharedDBWeaponContainer@@XZ
+getSoundInterface|X_SoundInterface *|void|K|6fbf0|8b4104c3||?getSoundInterface@X_WeaponFactory@@QBEPAVX_SoundInterface@@XZ
+@X_LevelItemImplementation|X_GameObjectsMFC.dll
+isConstructed|bool|void|K|656f0|8a411cc3||?isConstructed@X_LevelItemImplementation@@QBE_NXZ
+@X_ProjectileImplementation|X_GameObjectsMFC.dll
+getGravity|M_Vector3Template<float> const &|void|K|98620|8d4110c3||?getGravity@X_ProjectileImplementation@@QBEABV?$M_Vector3Template@M@@XZ
+isConstructed|bool|void|K|985f0|8a4171c3||?isConstructed@X_ProjectileImplementation@@QBE_NXZ
+setGravity|void|M_Vector3Template<float> const &|M|98600|8b442404||?setGravity@X_ProjectileImplementation@@QAEXABV?$M_Vector3Template@M@@@Z
+@X_DangerImplementation|X_GameObjectsMFC.dll
+isConstructed|bool|void|K|fc410|8a4154c3||?isConstructed@X_DangerImplementation@@QBE_NXZ
+@X_CharacterCollidingTriggers|X_GameObjectsMFC.dll
+isCollidingWithAnyTrigger|bool|void|K|77ba0|8b512033||?isCollidingWithAnyTrigger@X_CharacterCollidingTriggers@@QBE_NXZ
+isCollidingWithLookAtTrigger|bool|void|K|77bb0|5156578b||?isCollidingWithLookAtTrigger@X_CharacterCollidingTriggers@@QBE_NXZ
+isConstructed|bool|void|K|77b70|8a4148c3||?isConstructed@X_CharacterCollidingTriggers@@QBE_NXZ
+@X_SharedDBWeaponContainer|X_SharedDBMFC.dll
+getHighestInventoryID|int|void|K|2fdb0|8b4141c3||?getHighestInventoryID@X_SharedDBWeaponContainer@@QBEHXZ
+getHighestSlotIndex|int|void|K|2fdc0|8b4145c3||?getHighestSlotIndex@X_SharedDBWeaponContainer@@QBEHXZ
+getHighestWeaponID|int|void|K|2fda0|8b413dc3||?getHighestWeaponID@X_SharedDBWeaponContainer@@QBEHXZ
+isConstructed|bool|void|K|2a800|8a413cc3||?isConstructed@X_SharedDBWeaponContainer@@QBE_NXZ
+@X_SharedDBCameraPath|X_SharedDBMFC.dll
+getAnimationContainer|X_SharedDBAnimationContainer const *|void|K|1110|8b4150c3||?getAnimationContainer@X_SharedDBCameraPath@@QBEPBVX_SharedDBAnimationContainer@@XZ
+getExitMessageCount|int|void|K|19af0|8b4154c3||?getExitMessageCount@X_SharedDBCameraPath@@QBEHXZ
+getFadeInTime|float|void|K|18900|d9413cc3||?getFadeInTime@X_SharedDBCameraPath@@QBEMXZ
+getFadeOutTime|float|void|K|18910|d94140c3||?getFadeOutTime@X_SharedDBCameraPath@@QBEMXZ
+getFalloff|float|void|K|71d0|d9414bc3||?getFalloff@X_SharedDBCameraPath@@QBEMXZ
+getHotspot|float|void|K|71c0|d94147c3||?getHotspot@X_SharedDBCameraPath@@QBEMXZ
+isAbortable|bool|void|K|18920|8a4144c3||?isAbortable@X_SharedDBCameraPath@@QBE_NXZ
+isConstructed|bool|void|K|71a0|8a415cc3||?isConstructed@X_SharedDBCameraPath@@QBE_NXZ
+isSkippable|bool|void|K|3a00|8a4145c3||?isSkippable@X_SharedDBCameraPath@@QBE_NXZ
+@X_SharedDBRagdoll|X_SharedDBMFC.dll
+getBoneRemapCount|int|void|K|1b7e0|8b417c85||?getBoneRemapCount@X_SharedDBRagdoll@@QBEHXZ
+getBulletImpulseMultiplier|float|void|K|1b6a0|d981a400||?getBulletImpulseMultiplier@X_SharedDBRagdoll@@QBEMXZ
+getJointCount|int|void|K|1b7b0|8b416c85||?getJointCount@X_SharedDBRagdoll@@QBEHXZ
+getParticipatingBoneCount|int|void|K|1b790|8b415c85||?getParticipatingBoneCount@X_SharedDBRagdoll@@QBEHXZ
+isConstructed|bool|void|K|1b670|8a81a800||?isConstructed@X_SharedDBRagdoll@@QBE_NXZ
+@X_SharedDBPhysicalMaterial|X_SharedDBMFC.dll
+getDensity|float|void|K|188e0|d9411cc3||?getDensity@X_SharedDBPhysicalMaterial@@QBEMXZ
+getFriction|float|void|K|18910|d94140c3||?getFriction@X_SharedDBPhysicalMaterial@@QBEMXZ
+getRestitution|float|void|K|18900|d9413cc3||?getRestitution@X_SharedDBPhysicalMaterial@@QBEMXZ
+getRetainBulletEnergy|float|void|K|18940|d94149c3||?getRetainBulletEnergy@X_SharedDBPhysicalMaterial@@QBEMXZ
+getThicknessOfSurface|float|void|K|18930|d94145c3||?getThicknessOfSurface@X_SharedDBPhysicalMaterial@@QBEMXZ
+isConstructed|bool|void|K|188d0|8a414dc3||?isConstructed@X_SharedDBPhysicalMaterial@@QBE_NXZ
+isHollow|bool|void|K|18920|8a4144c3||?isHollow@X_SharedDBPhysicalMaterial@@QBE_NXZ
+@X_SharedDBDecal|X_SharedDBMFC.dll
+getMaterial|X_SharedDBDecalMaterial const *|int|K|a3d0|8b412c8b||?getMaterial@X_SharedDBDecal@@QBEPBVX_SharedDBDecalMaterial@@H@Z
+getMaterialCount|int|void|K|99c0|8b512c85||?getMaterialCount@X_SharedDBDecal@@QBEHXZ
+getMessageCount|int|void|K|10b0|8b4120c3||?getMessageCount@X_SharedDBDecal@@QBEHXZ
+isConstructed|bool|void|K|9890|8a4150c3||?isConstructed@X_SharedDBDecal@@QBE_NXZ
+@X_SharedDBMusic|X_SharedDBMFC.dll
+getFadeInTime|float|void|K|18900|d9413cc3||?getFadeInTime@X_SharedDBMusic@@QBEMXZ
+getLooping|bool|void|K|3a70|8a4140c3||?getLooping@X_SharedDBMusic@@QBE_NXZ
+getVolume|float|void|K|150b0|d94141c3||?getVolume@X_SharedDBMusic@@QBEMXZ
+isConstructed|bool|void|K|3a00|8a4145c3||?isConstructed@X_SharedDBMusic@@QBE_NXZ
+@X_SharedDBParticle|X_SharedDBMFC.dll
+getAvailableInDetailLevels|int|void|K|16110|8b4144c3||?getAvailableInDetailLevels@X_SharedDBParticle@@QBEHXZ
+getForceUpdateTime|float|void|K|18900|d9413cc3||?getForceUpdateTime@X_SharedDBParticle@@QBEMXZ
+getInvisibleTimeout|float|void|K|18910|d94140c3||?getInvisibleTimeout@X_SharedDBParticle@@QBEMXZ
+getParticleMaterial|X_SharedDBParticleMaterial const *|int|K|16630|538b5c24||?getParticleMaterial@X_SharedDBParticle@@QBEPBVX_SharedDBParticleMaterial@@H@Z
+getParticleMaterialCount|int|void|K|16170|8b4124c3||?getParticleMaterialCount@X_SharedDBParticle@@QBEHXZ
+getStartingUpdateLength|float|void|K|160d0|d94138c3||?getStartingUpdateLength@X_SharedDBParticle@@QBEMXZ
+isAvailableInCurrentDetailLevel|bool|void|K|160f0|8b1578d8|ffff0000|?isAvailableInCurrentDetailLevel@X_SharedDBParticle@@QBE_NXZ
+isConstructed|bool|void|K|16090|8a4134c3||?isConstructed@X_SharedDBParticle@@QBE_NXZ
+isInterpolationEnabled|bool|void|K|160c0|8a4137c3||?isInterpolationEnabled@X_SharedDBParticle@@QBE_NXZ
+isLoopingEnabled|bool|void|K|160b0|8a4136c3||?isLoopingEnabled@X_SharedDBParticle@@QBE_NXZ
+isSortingEnabled|bool|void|K|26e80|8a4135c3||?isSortingEnabled@X_SharedDBParticle@@QBE_NXZ
+@X_SharedDBSoundCategory|X_SharedDBMFC.dll
+getSoundContainer|X_SharedDBSoundContainer const *|void|K|26e30|8b411cc3||?getSoundContainer@X_SharedDBSoundCategory@@QBEPBVX_SharedDBSoundContainer@@XZ
+isConstructed|bool|void|K|26e10|8a4120c3||?isConstructed@X_SharedDBSoundCategory@@QBE_NXZ
+@X_SharedDBSoundEnvironment|X_SharedDBMFC.dll
+getValue|float|int|K|2a7e0|8b442404||?getValue@X_SharedDBSoundEnvironment@@QBEMH@Z
+getValueCount|int|void|K|2a7f0|b80c0000||?getValueCount@X_SharedDBSoundEnvironment@@QBEHXZ
+isConstructed|bool|void|K|2a7d0|8a414cc3||?isConstructed@X_SharedDBSoundEnvironment@@QBE_NXZ

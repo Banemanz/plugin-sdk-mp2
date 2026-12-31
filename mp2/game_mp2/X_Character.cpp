@@ -23,6 +23,70 @@ constexpr plugin::Binding bindings[]={
     {"?getHeadPosition@X_Character@@QBEXAAV?$M_Vector3Template@M@@@Z",0x38e80,0x8af18b56,0xffffffff},
     {"?getShootingStartPosition@X_Character@@QBEXAAV?$M_Vector3Template@M@@@Z",0x38d40,0x8af18b56,0xffffffff},
     {"?getVelocity@X_Character@@QBEABV?$M_Vector3Template@M@@XZ",0xdee0,0x0190898b,0xffffffff},
+    {"?getActivationTimeout@X_Character@@SIMXZ",0xe3c0,0x718805d9,0x0000ffff},
+    {"?getActiveWeaponFOVMultiplier@X_Character@@QBEMXZ",0xd830,0x02dc898b,0xffffffff},
+    {"?getActiveWeaponHUDOverlayToUse@X_Character@@QBEHXZ",0xd870,0x02dc898b,0xffffffff},
+    {"?getActiveWeaponZoomInSpeed@X_Character@@QBEMXZ",0xd850,0x02dc898b,0xffffffff},
+    {"?getAimSetupObject@X_Character@@QBEPAVX_AimSetup@@XZ",0xd7b0,0x0354818b,0xffffffff},
+    {"?getAmmoInClips@X_Character@@QBEHXZ",0xdf40,0x02dc898b,0xffffffff},
+    {"?getAmmoInPocket@X_Character@@QBEHH@Z",0xdf20,0x0424448b,0xffffffff},
+    {"?getAnimationVelocity@X_Character@@QBEABV?$M_Vector3Template@M@@XZ",0xdee0,0x0190898b,0xffffffff},
+    {"?getAverageHealthInLevel@X_Character@@QBEMXZ",0xe260,0x054481d9,0xffffffff},
+    {"?getCharacterIdling@X_Character@@QBEMXZ",0xd760,0x055c81d9,0xffffffff},
+    {"?getClassID@X_Character@@UBEHXZ",0x2bc40,0x18a8fca1,0x000000ff},
+    {"?getCollidingTriggers@X_Character@@QAEPAVX_CharacterCollidingTriggers@@XZ",0xe140,0x0578818b,0xffffffff},
+    {"?getCollidingTriggers@X_Character@@QBEPBVX_CharacterCollidingTriggers@@XZ",0xe140,0x0578818b,0xffffffff},
+    {"?getCrosshair@X_Character@@QBEPBVX_Crosshair@@XZ",0x4100,0x0408818d,0xffffffff},
+    {"?getDifficultyLevel@X_Character@@QBEMXZ",0xd750,0x71a005d9,0x0000ffff},
+    {"?getDifficultyLevelContainer@X_Character@@QBEPBVX_DifficultyLevelContainer@@XZ",0xda40,0x034c818b,0xffffffff},
+    {"?getFSM@X_Character@@QBEPAVX_LevelRuntimeFSM@@XZ",0xe090,0x0500818b,0xffffffff},
+    {"?getGravityVelocity@X_Character@@QBEABV?$M_Vector3Template@M@@XZ",0xfa80,0x7248158a,0x0000ffff},
+    {"?getHUDHealthSpriteIndex@X_Character@@QBEHXZ",0xdb20,0x04f4898b,0xffffffff},
+    {"?getLocalMessageReceivers@X_Character@@QBEABVX_MessageLocalReceivers@@XZ",0xe100,0x0114818d,0xffffffff},
+    {"?getLookAtCharacter@X_Character@@QBEPAV1@XZ",0xd9d0,0x03ec818b,0xffffffff},
+    {"?getLookAtCharacterRadius@X_Character@@QBEMXZ",0xd9e0,0x03f081d9,0xffffffff},
+    {"?getMaxDragDownAngle@X_Character@@SIMXZ",0xe0d0,0xa90805d9,0x0000ffff},
+    {"?getMaxSlopeAngle@X_Character@@SIMXZ",0xe0b0,0xa90405d9,0x0000ffff},
+    {"?getMenuAutoAimToggle@X_Character@@SI_NXZ",0xd520,0x18a90da0,0x000000ff},
+    {"?getMenuAutoWeaponSelectToggle@X_Character@@SI_NXZ",0xe0f0,0x18a90ca0,0x000000ff},
+    {"?getMeshToCapsuleDelta@X_Character@@QBEABV?$M_Vector3Template@M@@XZ",0xd780,0x015e818d,0xffffffff},
+    {"?getNextWeaponID@X_Character@@QBEHXZ",0xdf10,0x01e2c181,0xffffffff},
+    {"?getNormalizedHealthToRegenerate@X_Character@@QBEMXZ",0xde80,0xf18b5651,0xffffffff},
+    {"?getNumberOfDeaths@X_Character@@QBEHXZ",0xe270,0x0540818b,0xffffffff},
+    {"?getOID@X_Character@@UBEPBVX_ObjectID@@XZ",0xd770,0x00d9818d,0xffffffff},
+    {"?getSecondaryShotCount@X_Character@@QBEHH@Z",0xdfd0,0x0424448b,0xffffffff},
+    {"?getSetupTransform@X_Character@@QBEABV?$M_Matrix4x3Template@M@@XZ",0xe3d0,0x04b4818a,0xffffffff},
+    {"?getSharedDBSkeleton@X_Character@@QBEPBVX_SharedDBSkeleton@@XZ",0xd7f0,0x04f8818b,0xffffffff},
+    {"?getSharedDBSkin@X_Character@@QBEPBVX_SharedDBSkin@@XZ",0xd7e0,0x04f4818b,0xffffffff},
+    {"?getSkinIndex@X_Character@@QBEHXZ",0xded0,0x04f0818b,0xffffffff},
+    {"?getTargetOffset@X_Character@@QBEABV?$M_Vector3Template@M@@XZ",0xf6e0,0x5314ec83,0xffffffff},
+    {"?getTargetPosition@X_Character@@QBEABV?$M_Vector3Template@M@@XZ",0x114e0,0x57f18b56,0xffffffff},
+    {"?getTimeSpentToPlayLevel@X_Character@@QBEMXZ",0xe280,0x054881d9,0xffffffff},
+    {"?getTimedModeNetTimeSpent@X_Character@@QBEMXZ",0xe2a0,0x055481d9,0xffffffff},
+    {"?getTimedModeTimeLeft@X_Character@@QBEMXZ",0xe290,0x055081d9,0xffffffff},
+    {"?getUseAnimationIndex@X_Character@@QBEHXZ",0xe150,0x0584818b,0xffffffff},
+    {"?getWeaponTotalAmmo@X_Character@@QBEHH@Z",0xdf90,0x02dc898b,0xffffffff},
+    {"?hasWeaponAmmo@X_Character@@QBE_NH@Z",0xdfa0,0x02dc898b,0xffffffff},
+    {"?hasWeaponInfiniteAmmo@X_Character@@QBE_NH@Z",0xdf50,0x0424448b,0xffffffff},
+    {"?isClipFull@X_Character@@QBE_NXZ",0xdff0,0x02dc898b,0xffffffff},
+    {"?isConstructed@X_Character@@QBE_NXZ",0xd4c0,0x0108818a,0xffffffff},
+    {"?isDodgeImmortal@X_Character@@QBE_NXZ",0xe240,0x0347818a,0xffffffff},
+    {"?isHidden@X_Character@@QBE_NXZ",0xd7a0,0x015d818a,0xffffffff},
+    {"?isInCinematicMode@X_Character@@QBE_NXZ",0xe080,0x0198898b,0xffffffff},
+    {"?isInLevel@X_Character@@QBE_NXZ",0xd790,0xff30c183,0xffffffff},
+    {"?isProjectileCollisionsEnabled@X_Character@@QBE_NXZ",0xea10,0x01e1818a,0xffffffff},
+    {"?isUsingShortRangeWeapon@X_Character@@QBE_NXZ",0xdfb0,0x02dc898b,0xffffffff},
+    {"?isWeaponAvailable@X_Character@@QBE_NH@Z",0xdf70,0x0424448b,0xffffffff},
+    {"?setActivationTimeout@X_Character@@SIXM@Z",0xe3b0,0x0424448b,0xffffffff},
+    {"?setActiveWeapon@X_Character@@QAEXH@Z",0xf650,0x8bf18b56,0xffffffff},
+    {"?setDodgeImmortal@X_Character@@QAEX_N@Z",0xe250,0x0424448a,0xffffffff},
+    {"?setMaxDragDownAngle@X_Character@@SIXM@Z",0xe0c0,0x0424448b,0xffffffff},
+    {"?setMaxSlopeAngle@X_Character@@SIXM@Z",0xe0a0,0x0424448b,0xffffffff},
+    {"?setMenuAutoAimToggle@X_Character@@SIX_N@Z",0xd510,0xa90d0d88,0x0000ffff},
+    {"?setMenuAutoWeaponSelectToggle@X_Character@@SIX_N@Z",0xe0e0,0xa90c0d88,0x0000ffff},
+    {"?setProjectileCollisionsEnabled@X_Character@@QAEX_N@Z",0xea20,0x0424448a,0xffffffff},
+    {"?setShowCrosshair@X_Character@@QAEX_N@Z",0xddf0,0x0408c181,0xffffffff},
+    {"?setSniperZoomOn@X_Character@@QAEX_N@Z",0xd6b0,0xf18b5653,0xffffffff},
 };
 }
 bool X_Character::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -101,5 +165,261 @@ void X_Character::getShootingStartPosition(M_Vector3Template<float> & a0) const 
 M_Vector3Template<float> const & X_Character::getVelocity() const {
     using Fn=M_Vector3Template<float> const & (__thiscall*)(X_Character const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[18]))(this);
+}
+float X_Character::getActivationTimeout() {
+    using Fn=float (__fastcall*)();
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[19]))();
+}
+float X_Character::getActiveWeaponFOVMultiplier() const {
+    using Fn=float (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[20]))(this);
+}
+int X_Character::getActiveWeaponHUDOverlayToUse() const {
+    using Fn=int (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[21]))(this);
+}
+float X_Character::getActiveWeaponZoomInSpeed() const {
+    using Fn=float (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[22]))(this);
+}
+X_AimSetup * X_Character::getAimSetupObject() const {
+    using Fn=X_AimSetup * (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[23]))(this);
+}
+int X_Character::getAmmoInClips() const {
+    using Fn=int (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[24]))(this);
+}
+int X_Character::getAmmoInPocket(int a0) const {
+    using Fn=int (__thiscall*)(X_Character const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[25]))(this, a0);
+}
+M_Vector3Template<float> const & X_Character::getAnimationVelocity() const {
+    using Fn=M_Vector3Template<float> const & (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[26]))(this);
+}
+float X_Character::getAverageHealthInLevel() const {
+    using Fn=float (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[27]))(this);
+}
+float X_Character::getCharacterIdling() const {
+    using Fn=float (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[28]))(this);
+}
+int X_Character::getClassIDDirect() const {
+    using Fn=int (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[29]))(this);
+}
+X_CharacterCollidingTriggers * X_Character::getCollidingTriggers() {
+    using Fn=X_CharacterCollidingTriggers * (__thiscall*)(X_Character*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[30]))(this);
+}
+X_CharacterCollidingTriggers const * X_Character::getCollidingTriggers() const {
+    using Fn=X_CharacterCollidingTriggers const * (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[31]))(this);
+}
+X_Crosshair const * X_Character::getCrosshair() const {
+    using Fn=X_Crosshair const * (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[32]))(this);
+}
+float X_Character::getDifficultyLevel() const {
+    using Fn=float (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[33]))(this);
+}
+X_DifficultyLevelContainer const * X_Character::getDifficultyLevelContainer() const {
+    using Fn=X_DifficultyLevelContainer const * (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[34]))(this);
+}
+X_LevelRuntimeFSM * X_Character::getFSM() const {
+    using Fn=X_LevelRuntimeFSM * (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[35]))(this);
+}
+M_Vector3Template<float> const & X_Character::getGravityVelocity() const {
+    using Fn=M_Vector3Template<float> const & (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[36]))(this);
+}
+int X_Character::getHUDHealthSpriteIndex() const {
+    using Fn=int (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[37]))(this);
+}
+X_MessageLocalReceivers const & X_Character::getLocalMessageReceivers() const {
+    using Fn=X_MessageLocalReceivers const & (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[38]))(this);
+}
+X_Character * X_Character::getLookAtCharacter() const {
+    using Fn=X_Character * (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[39]))(this);
+}
+float X_Character::getLookAtCharacterRadius() const {
+    using Fn=float (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[40]))(this);
+}
+float X_Character::getMaxDragDownAngle() {
+    using Fn=float (__fastcall*)();
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[41]))();
+}
+float X_Character::getMaxSlopeAngle() {
+    using Fn=float (__fastcall*)();
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[42]))();
+}
+bool X_Character::getMenuAutoAimToggle() {
+    using Fn=bool (__fastcall*)();
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[43]))();
+}
+bool X_Character::getMenuAutoWeaponSelectToggle() {
+    using Fn=bool (__fastcall*)();
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[44]))();
+}
+M_Vector3Template<float> const & X_Character::getMeshToCapsuleDelta() const {
+    using Fn=M_Vector3Template<float> const & (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[45]))(this);
+}
+int X_Character::getNextWeaponID() const {
+    using Fn=int (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[46]))(this);
+}
+float X_Character::getNormalizedHealthToRegenerate() const {
+    using Fn=float (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[47]))(this);
+}
+int X_Character::getNumberOfDeaths() const {
+    using Fn=int (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[48]))(this);
+}
+X_ObjectID const * X_Character::getOIDDirect() const {
+    using Fn=X_ObjectID const * (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[49]))(this);
+}
+int X_Character::getSecondaryShotCount(int a0) const {
+    using Fn=int (__thiscall*)(X_Character const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[50]))(this, a0);
+}
+M_Matrix4x3Template<float> const & X_Character::getSetupTransform() const {
+    using Fn=M_Matrix4x3Template<float> const & (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[51]))(this);
+}
+X_SharedDBSkeleton const * X_Character::getSharedDBSkeleton() const {
+    using Fn=X_SharedDBSkeleton const * (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[52]))(this);
+}
+X_SharedDBSkin const * X_Character::getSharedDBSkin() const {
+    using Fn=X_SharedDBSkin const * (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[53]))(this);
+}
+int X_Character::getSkinIndex() const {
+    using Fn=int (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[54]))(this);
+}
+M_Vector3Template<float> const & X_Character::getTargetOffset() const {
+    using Fn=M_Vector3Template<float> const & (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[55]))(this);
+}
+M_Vector3Template<float> const & X_Character::getTargetPosition() const {
+    using Fn=M_Vector3Template<float> const & (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[56]))(this);
+}
+float X_Character::getTimeSpentToPlayLevel() const {
+    using Fn=float (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[57]))(this);
+}
+float X_Character::getTimedModeNetTimeSpent() const {
+    using Fn=float (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[58]))(this);
+}
+float X_Character::getTimedModeTimeLeft() const {
+    using Fn=float (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[59]))(this);
+}
+int X_Character::getUseAnimationIndex() const {
+    using Fn=int (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[60]))(this);
+}
+int X_Character::getWeaponTotalAmmo(int a0) const {
+    using Fn=int (__thiscall*)(X_Character const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[61]))(this, a0);
+}
+bool X_Character::hasWeaponAmmo(int a0) const {
+    using Fn=bool (__thiscall*)(X_Character const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[62]))(this, a0);
+}
+bool X_Character::hasWeaponInfiniteAmmo(int a0) const {
+    using Fn=bool (__thiscall*)(X_Character const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[63]))(this, a0);
+}
+bool X_Character::isClipFull() const {
+    using Fn=bool (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[64]))(this);
+}
+bool X_Character::isConstructed() const {
+    using Fn=bool (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[65]))(this);
+}
+bool X_Character::isDodgeImmortal() const {
+    using Fn=bool (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[66]))(this);
+}
+bool X_Character::isHidden() const {
+    using Fn=bool (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[67]))(this);
+}
+bool X_Character::isInCinematicMode() const {
+    using Fn=bool (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[68]))(this);
+}
+bool X_Character::isInLevel() const {
+    using Fn=bool (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[69]))(this);
+}
+bool X_Character::isProjectileCollisionsEnabled() const {
+    using Fn=bool (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[70]))(this);
+}
+bool X_Character::isUsingShortRangeWeapon() const {
+    using Fn=bool (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[71]))(this);
+}
+bool X_Character::isWeaponAvailable(int a0) const {
+    using Fn=bool (__thiscall*)(X_Character const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[72]))(this, a0);
+}
+void X_Character::setActivationTimeout(float a0) {
+    using Fn=void (__fastcall*)(float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[73]))(a0);
+}
+void X_Character::setActiveWeapon(int a0) {
+    using Fn=void (__thiscall*)(X_Character*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[74]))(this, a0);
+}
+void X_Character::setDodgeImmortal(bool a0) {
+    using Fn=void (__thiscall*)(X_Character*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[75]))(this, a0);
+}
+void X_Character::setMaxDragDownAngle(float a0) {
+    using Fn=void (__fastcall*)(float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[76]))(a0);
+}
+void X_Character::setMaxSlopeAngle(float a0) {
+    using Fn=void (__fastcall*)(float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[77]))(a0);
+}
+void X_Character::setMenuAutoAimToggle(bool a0) {
+    using Fn=void (__fastcall*)(bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[78]))(a0);
+}
+void X_Character::setMenuAutoWeaponSelectToggle(bool a0) {
+    using Fn=void (__fastcall*)(bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[79]))(a0);
+}
+void X_Character::setProjectileCollisionsEnabled(bool a0) {
+    using Fn=void (__thiscall*)(X_Character*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[80]))(this, a0);
+}
+void X_Character::setShowCrosshair(bool a0) {
+    using Fn=void (__thiscall*)(X_Character*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[81]))(this, a0);
+}
+void X_Character::setSniperZoomOn(bool a0) {
+    using Fn=void (__thiscall*)(X_Character*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[82]))(this, a0);
 }
 }

@@ -11,5 +11,7 @@ public:
     static bool IsAvailable(const char* decoratedName=nullptr) noexcept;
     static constexpr unsigned kSceneIndex=0x11c,kNext=0x120,kDiffuse=0x124,kAmbient=0x134;
     int getSceneIndex() const;
+    static unsigned int getMaximumLightsPerObject();
+    static void setMaximumLightsPerObject(unsigned int a0);
 };
 }

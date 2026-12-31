@@ -21,6 +21,9 @@ constexpr plugin::Binding bindings[]={
     {"?hasWeaponAmmo@X_WeaponArsenal@@QBE_NH@Z",0x7a6d0,0x0424448b,0xffffffff},
     {"?isClipEmpty@X_WeaponArsenal@@QBE_NXZ",0x799a0,0xf98b5756,0xffffffff},
     {"?isClipFull@X_WeaponArsenal@@QBE_NXZ",0x79f40,0x8b565553,0xffffffff},
+    {"?addAmmo@X_WeaponArsenal@@QAEXHH@Z",0x7a530,0x6c8b5553,0xffffffff},
+    {"?isVisible@X_WeaponArsenal@@QAE_NXZ",0x798c0,0xf18b5653,0xffffffff},
+    {"?setActiveWeapon@X_WeaponArsenal@@QAEXH@Z",0x7a940,0xf18b5651,0xffffffff},
 };
 }
 bool X_WeaponArsenal::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -91,5 +94,17 @@ bool X_WeaponArsenal::isClipEmpty() const {
 bool X_WeaponArsenal::isClipFull() const {
     using Fn=bool (__thiscall*)(X_WeaponArsenal const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[16]))(this);
+}
+void X_WeaponArsenal::addAmmo(int a0, int a1) {
+    using Fn=void (__thiscall*)(X_WeaponArsenal*, int, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[17]))(this, a0, a1);
+}
+bool X_WeaponArsenal::isVisible() {
+    using Fn=bool (__thiscall*)(X_WeaponArsenal*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[18]))(this);
+}
+void X_WeaponArsenal::setActiveWeapon(int a0) {
+    using Fn=void (__thiscall*)(X_WeaponArsenal*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[19]))(this, a0);
 }
 }

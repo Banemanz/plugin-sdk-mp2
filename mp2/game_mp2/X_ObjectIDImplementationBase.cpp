@@ -1,0 +1,30 @@
+#include "X_ObjectIDImplementationBase.h"
+#include "../shared/PluginBase.h"
+namespace mp2 {
+namespace {
+constexpr plugin::ModuleInfo module{"X_MessageMFC.dll",0x3f8fdd2a,0x21000};
+constexpr plugin::Binding bindings[]={
+    {"?getObjectIDArray@X_ObjectIDImplementationBase@@SIPAVX_ObjectIDArray@@H@Z",0x10000,0x24048d51,0xffffffff},
+    {"?getObjectIDTimer@X_ObjectIDImplementationBase@@SIPAVX_ObjectIDTimer@@XZ",0xe270,0x01db54a1,0x000000ff},
+    {"?getTotalClassIDCount@X_ObjectIDImplementationBase@@SIHXZ",0xe240,0x01defca1,0x000000ff},
+    {"?isValidClassID@X_ObjectIDImplementationBase@@SI_NH@Z",0xef90,0x5608ec83,0xffffffff},
+};
+}
+bool X_ObjectIDImplementationBase::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
+X_ObjectIDArray * X_ObjectIDImplementationBase::getObjectIDArray(int a0) {
+    using Fn=X_ObjectIDArray * (__fastcall*)(int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[0]))(a0);
+}
+X_ObjectIDTimer * X_ObjectIDImplementationBase::getObjectIDTimer() {
+    using Fn=X_ObjectIDTimer * (__fastcall*)();
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[1]))();
+}
+int X_ObjectIDImplementationBase::getTotalClassIDCount() {
+    using Fn=int (__fastcall*)();
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[2]))();
+}
+bool X_ObjectIDImplementationBase::isValidClassID(int a0) {
+    using Fn=bool (__fastcall*)(int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[3]))(a0);
+}
+}

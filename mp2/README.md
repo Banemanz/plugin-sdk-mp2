@@ -23,6 +23,8 @@ mp2/
 
 ## Scope
 
+See [SDK expansion](research/SDK_EXPANSION.md) for the current totals and limitations. The following original scope and verification sections are historical.
+
 53 native class pairs, 287 callable exported functions and a checked initialized-driver data accessor. Signatures are recovered from the original Microsoft-decorated exports, checked against the original PE export RVAs and executable section bytes. ABI includes x86 thiscall, static fastcall, references and pointer returns. Direct-suffixed wrappers deliberately invoke a named native virtual implementation instead of redispatching through a guessed vtable.
 
 These are **borrowed opaque native object views**, not complete reconstructed class layouts. Their constructors, copies and destructors are deleted. Do not allocate, delete, inherit, use sizeof as the engine's object size, or reinterpret a base/derived pointer without a proven adjustment. Offsets are constants for verified fields only. Caller is responsible for live ownership, correct native subtype, indexes, render/game thread and game state.

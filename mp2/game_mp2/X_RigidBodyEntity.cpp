@@ -1,0 +1,55 @@
+#include "X_RigidBodyEntity.h"
+#include "../shared/PluginBase.h"
+namespace mp2 {
+namespace {
+constexpr plugin::ModuleInfo module{"X_PhysicalSimulationMFC.dll",0x3f8fdd17,0xd4000};
+constexpr plugin::Binding bindings[]={
+    {"?getClosestDistance@X_RigidBodyEntity@@QBEMI@Z",0x3b80,0x83ec8b55,0xffffffff},
+    {"?getCollisionMask@X_RigidBodyEntity@@UBEIXZ",0x2ea0,0x8b08418b,0xffffffff},
+    {"?getMass@X_RigidBodyEntity@@QBEMXZ",0x3050,0x08418b51,0xffffffff},
+    {"?getRestitution@X_RigidBodyEntity@@QBEMXZ",0x3040,0x08418b51,0xffffffff},
+    {"?isActive@X_RigidBodyEntity@@QBE_NXZ",0x31b0,0xe908498b,0xffffffff},
+    {"?isAddedToWorld@X_RigidBodyEntity@@UBE_NXZ",0x2f40,0x8b08418b,0xffffffff},
+    {"?isKeyframed@X_RigidBodyEntity@@QBE_NXZ",0x36d0,0x8b08418b,0xffffffff},
+    {"?isPenetrating@X_RigidBodyEntity@@QBE_NI@Z",0x39d0,0x83ec8b55,0xffffffff},
+    {"?isPhantom@X_RigidBodyEntity@@UBE_NXZ",0x22560,0xccc3c032,0xffffffff},
+};
+}
+bool X_RigidBodyEntity::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
+float X_RigidBodyEntity::getClosestDistance(unsigned int a0) const {
+    using Fn=float (__thiscall*)(X_RigidBodyEntity const*, unsigned int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[0]))(this, a0);
+}
+unsigned int X_RigidBodyEntity::getCollisionMaskDirect() const {
+    using Fn=unsigned int (__thiscall*)(X_RigidBodyEntity const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[1]))(this);
+}
+float X_RigidBodyEntity::getMass() const {
+    using Fn=float (__thiscall*)(X_RigidBodyEntity const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[2]))(this);
+}
+float X_RigidBodyEntity::getRestitution() const {
+    using Fn=float (__thiscall*)(X_RigidBodyEntity const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[3]))(this);
+}
+bool X_RigidBodyEntity::isActive() const {
+    using Fn=bool (__thiscall*)(X_RigidBodyEntity const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[4]))(this);
+}
+bool X_RigidBodyEntity::isAddedToWorldDirect() const {
+    using Fn=bool (__thiscall*)(X_RigidBodyEntity const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[5]))(this);
+}
+bool X_RigidBodyEntity::isKeyframed() const {
+    using Fn=bool (__thiscall*)(X_RigidBodyEntity const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[6]))(this);
+}
+bool X_RigidBodyEntity::isPenetrating(unsigned int a0) const {
+    using Fn=bool (__thiscall*)(X_RigidBodyEntity const*, unsigned int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[7]))(this, a0);
+}
+bool X_RigidBodyEntity::isPhantomDirect() const {
+    using Fn=bool (__thiscall*)(X_RigidBodyEntity const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this);
+}
+}

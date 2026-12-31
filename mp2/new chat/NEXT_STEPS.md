@@ -1,0 +1,11 @@
+# General-purpose SDK continuation
+
+User priority (2026-12-31): broad GTA PluginSDK-like native modding support, not primarily graphics. Preserve original engine names, one class pair per owner, checked module-relative bindings, source-only linkage. Base 8ff1ff3; expansion overlay is additive. Read SDK_EXPANSION.md, MAXFX_LIGHTING_AND_SHADERS.md, AGENTS.md, original research and Bindings.txt. Do not treat 1,103 recovered method entries as complete native layouts or gameplay-tested interfaces.
+
+1. Discover and verify game-thread event boundaries: startup, level load/unload, per-frame gameplay update, render, pause, input, shutdown. Recover active player, game mode and current level roots by following original instructions/imports, not by process-wide pointer scans. Add an optional event dispatcher only after hook ABI and lifetime evidence.
+2. Reconstruct high-value gameplay object layouts and ownership: X_Character, X_WeaponArsenal, X_WeaponInventory, X_CharacterInput, X_DifficultyLevelContainer, projectile and ragdoll. Confirm units, argument semantics, valid index ranges and state transitions. Add safe native calls for weapon granting, health, painkillers, player movement, animation, camera and time modifiers where evidence supports them.
+3. Build safe read-only samples and small working ASIs for independent systems; verify on the real Steam game and record runtime success separately from cross-compilation. Use a local original PE manifest and a reproducible symbol/ABI index for AI-assisted work. Never invent player global addresses or guess inheritance from names.
+4. Expand AI/FSM and messaging, sound playback, level entity spawning, physics interactions, save/load and mission scripting. Native ownership and allocator compatibility are essential before constructing game objects.
+5. Keep NoirFX separate. Prior lighting and shader research is summarized for reuse. Do not regress the v0.29/0.31 visual fallback or equate successful draw calls with pixels.
+
+Current local work is an overlay, not a GitHub commit. Direct cloning unavailable in the build container. Apply to the pinned checkout with the provided script; review and commit only after verification. No original game files distributed. No license selected for the repository owner.
