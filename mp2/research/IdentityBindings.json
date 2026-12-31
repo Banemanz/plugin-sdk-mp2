@@ -1,0 +1,52 @@
+[
+  {
+    "module": "X_MessageMFC.dll",
+    "stamp": 1066392874,
+    "size": 135168,
+    "sha256": "0cb2b59eec07c6fec01e5390f2a06977c8bfd733005eca87218477baec2649de",
+    "symbol": "?getID@X_ObjectID@@QBEFXZ",
+    "rva": 49488,
+    "prefix": "668b01c3",
+    "mask": "ffffffff"
+  },
+  {
+    "module": "X_MessageMFC.dll",
+    "stamp": 1066392874,
+    "size": 135168,
+    "sha256": "0cb2b59eec07c6fec01e5390f2a06977c8bfd733005eca87218477baec2649de",
+    "symbol": "?getClassID@X_ObjectID@@QBEFXZ",
+    "rva": 49504,
+    "prefix": "668b4102",
+    "mask": "ffffffff"
+  },
+  {
+    "module": "X_MessageMFC.dll",
+    "stamp": 1066392874,
+    "size": 135168,
+    "sha256": "0cb2b59eec07c6fec01e5390f2a06977c8bfd733005eca87218477baec2649de",
+    "symbol": "?isInitialized@X_ObjectID@@QBE_NXZ",
+    "rva": 49536,
+    "prefix": "668339ff",
+    "mask": "ffffffff"
+  },
+  {
+    "module": "X_LevelRuntimeMFC.dll",
+    "stamp": 1066392881,
+    "size": 118784,
+    "sha256": "42565f3579eaf1f2d592cd4b60db9257d1bb1cc5d9f6de17d4a57545c14252b3",
+    "symbol": "?getInstance@X_RuntimeRoomTracker@@SIPAV1@XZ",
+    "rva": 53328,
+    "prefix": "a1dca501",
+    "mask": "ff000000"
+  },
+  {
+    "module": "X_LevelRuntimeMFC.dll",
+    "stamp": 1066392881,
+    "size": 118784,
+    "sha256": "42565f3579eaf1f2d592cd4b60db9257d1bb1cc5d9f6de17d4a57545c14252b3",
+    "symbol": "?isConstructed@X_RuntimeRoomTracker@@QBE_NXZ",
+    "rva": 53344,
+    "prefix": "8a4130c3",
+    "mask": "ffffffff"
+  }
+]

@@ -23,7 +23,9 @@ mp2/
 
 ## Scope
 
-See [SDK expansion](research/SDK_EXPANSION.md) for the current totals and limitations. The following original scope and verification sections are historical.
+**Current scope: 140 native class pairs, 1,108 public callable bindings, and an optional opt-in event layer.** See [events and object access](research/EVENTS_AND_OBJECTS.md), [SDK expansion](research/SDK_EXPANSION.md), and [QA](research/EVENTS_QA.txt) for the limits. The original scope and verification sections below are historical.
+
+The event API exposes verified import-call boundaries for mode updates/rendering, character physics and room-container lifecycle. Native object pointers are borrowed for the callback only. Nothing is hooked automatically; no runtime SDK DLL or graphics dependency. Use the optional `MP2_BUILD_TESTS` and `MP2_BUILD_EXAMPLES` CMake options to build the test and example targets.
 
 53 native class pairs, 287 callable exported functions and a checked initialized-driver data accessor. Signatures are recovered from the original Microsoft-decorated exports, checked against the original PE export RVAs and executable section bytes. ABI includes x86 thiscall, static fastcall, references and pointer returns. Direct-suffixed wrappers deliberately invoke a named native virtual implementation instead of redispatching through a guessed vtable.
 

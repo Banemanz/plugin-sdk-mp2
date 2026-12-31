@@ -139,3 +139,7 @@
 #include "game_mp2/X_SharedDBParticle.h"
 #include "game_mp2/X_SharedDBSoundCategory.h"
 #include "game_mp2/X_SharedDBSoundEnvironment.h"
+
+#include "game_mp2/X_ObjectID.h"
+#include "game_mp2/X_RuntimeRoomTracker.h"
+#include "shared/Events.h"

@@ -8,4 +8,4 @@ User priority (2026-12-31): broad GTA PluginSDK-like native modding support, not
 4. Expand AI/FSM and messaging, sound playback, level entity spawning, physics interactions, save/load and mission scripting. Native ownership and allocator compatibility are essential before constructing game objects.
 5. Keep NoirFX separate. Prior lighting and shader research is summarized for reuse. Do not regress the v0.29/0.31 visual fallback or equate successful draw calls with pixels.
 
-Current local work is an overlay, not a GitHub commit. Direct cloning unavailable in the build container. Apply to the pinned checkout with the provided script; review and commit only after verification. No original game files distributed. No license selected for the repository owner.
+The 1,103-binding expansion is on GitHub. The event/identity continuation adds five public bindings and seven optional checked IAT adapters; see [current event handoff](EVENTS_HANDOFF.md). Runtime tests and full merged Windows build remain outstanding. Direct Git network access was unavailable in the build container. No original game files distributed. No license selected for the repository owner.

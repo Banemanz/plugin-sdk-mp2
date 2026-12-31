@@ -1,0 +1,159 @@
+{
+  "exe": {
+    "name": "maxpayne2.exe",
+    "stamp": 1064576944,
+    "size": 1851392,
+    "sha256": "75b46ceaaaecd44173358654f67abd20057fd4298fc6a0d74437c0c884328fc3"
+  },
+  "hooks": [
+    {
+      "slot": 938672,
+      "module": "X_ModesMFC.dll",
+      "stamp": 1066392927,
+      "size": 204800,
+      "sha256": "5491f25aa2d6986511c3af32754108dde2a0220c0aeb69c8db16f0f541c26556",
+      "symbol": "?update@X_ModeSwitch@@QAEXABVX_TimeUpdate@@M@Z",
+      "rva": 6368,
+      "prefix": "51535556",
+      "mask": "ffffffff"
+    },
+    {
+      "slot": 938668,
+      "module": "X_ModesMFC.dll",
+      "stamp": 1066392927,
+      "size": 204800,
+      "sha256": "5491f25aa2d6986511c3af32754108dde2a0220c0aeb69c8db16f0f541c26556",
+      "symbol": "?render@X_ModeSwitch@@QAEXXZ",
+      "rva": 35296,
+      "prefix": "6aff68f9",
+      "mask": "ffffff00"
+    },
+    {
+      "slot": 938712,
+      "module": "X_ModesMFC.dll",
+      "stamp": 1066392927,
+      "size": 204800,
+      "sha256": "5491f25aa2d6986511c3af32754108dde2a0220c0aeb69c8db16f0f541c26556",
+      "symbol": "?destruct@X_ModeSwitch@@QAEXXZ",
+      "rva": 40928,
+      "prefix": "568bf18a",
+      "mask": "ffffffff"
+    },
+    {
+      "slot": 936480,
+      "module": "X_GameObjectsMFC.dll",
+      "stamp": 1066393072,
+      "size": 1925120,
+      "sha256": "98823044e9ba0e9dfd61c0008c1831a2372cfccd7a287314cc93e50b30ae2628",
+      "symbol": "?updatePrePhysics@X_Character@@QAEXABVX_TimeUpdate@@@Z",
+      "rva": 276336,
+      "prefix": "6aff64a1",
+      "mask": "ffffffff"
+    },
+    {
+      "slot": 936496,
+      "module": "X_GameObjectsMFC.dll",
+      "stamp": 1066393072,
+      "size": 1925120,
+      "sha256": "98823044e9ba0e9dfd61c0008c1831a2372cfccd7a287314cc93e50b30ae2628",
+      "symbol": "?updatePostPhysics@X_Character@@QAEXABVX_TimeUpdate@@@Z",
+      "rva": 280624,
+      "prefix": "64a10000",
+      "mask": "ffffffff"
+    },
+    {
+      "slot": 938272,
+      "module": "X_LevelRuntimeMFC.dll",
+      "stamp": 1066392881,
+      "size": 118784,
+      "sha256": "42565f3579eaf1f2d592cd4b60db9257d1bb1cc5d9f6de17d4a57545c14252b3",
+      "symbol": "?construct@X_LevelRuntimeRoomContainer@@QAEXPBVX_Level@@ABV?$vector@PAVX_LevelRuntimeExit@@V?$R_Allocator@PAVX_LevelRuntimeExit@@@@@std@@PBVX_SharedDBSurfaceMaterialContainer@@@Z",
+      "rva": 38176,
+      "prefix": "558bec6a",
+      "mask": "ffffffff"
+    },
+    {
+      "slot": 938108,
+      "module": "X_LevelRuntimeMFC.dll",
+      "stamp": 1066392881,
+      "size": 118784,
+      "sha256": "42565f3579eaf1f2d592cd4b60db9257d1bb1cc5d9f6de17d4a57545c14252b3",
+      "symbol": "?destruct@X_LevelRuntimeRoomContainer@@QAEXXZ",
+      "rva": 37808,
+      "prefix": "568bf18a",
+      "mask": "ffffffff"
+    }
+  ],
+  "extra": [
+    {
+      "module": "X_ModesMFC.dll",
+      "stamp": 1066392927,
+      "size": 204800,
+      "sha256": "5491f25aa2d6986511c3af32754108dde2a0220c0aeb69c8db16f0f541c26556",
+      "symbol": "?getActiveBasicMode@X_ModeSwitch@@IBEPAVX_BasicModeBase@@XZ",
+      "rva": 4272,
+      "prefix": "8b4119c3",
+      "mask": "ffffffff"
+    },
+    {
+      "module": "X_ModesMFC.dll",
+      "stamp": 1066392927,
+      "size": 204800,
+      "sha256": "5491f25aa2d6986511c3af32754108dde2a0220c0aeb69c8db16f0f541c26556",
+      "symbol": "?getModeWithInputFocus@X_ModeSwitch@@IBEPAVX_ModeBase@@XZ",
+      "rva": 9760,
+      "prefix": "568bf1e8",
+      "mask": "ffffffff"
+    },
+    {
+      "module": "X_GameObjectsMFC.dll",
+      "stamp": 1066393072,
+      "size": 1925120,
+      "sha256": "98823044e9ba0e9dfd61c0008c1831a2372cfccd7a287314cc93e50b30ae2628",
+      "symbol": "?accessCharacterProperties@X_Character@@QAEAAVX_CharacterProperties@@XZ",
+      "rva": 56800,
+      "prefix": "8d81e201",
+      "mask": "ffffffff"
+    },
+    {
+      "module": "X_LevelRuntimeMFC.dll",
+      "stamp": 1066392881,
+      "size": 118784,
+      "sha256": "42565f3579eaf1f2d592cd4b60db9257d1bb1cc5d9f6de17d4a57545c14252b3",
+      "symbol": "?isConstructed@X_LevelRuntimeRoomContainer@@QBE_NXZ",
+      "rva": 34224,
+      "prefix": "8a818000",
+      "mask": "ffffffff"
+    },
+    {
+      "module": "X_ModesMFC.dll",
+      "stamp": 1066392927,
+      "size": 204800,
+      "sha256": "5491f25aa2d6986511c3af32754108dde2a0220c0aeb69c8db16f0f541c26556",
+      "symbol": "?isConstructed@X_ModeSwitch@@QBE_NXZ",
+      "rva": 68704,
+      "prefix": "8a4104c3",
+      "mask": "ffffffff"
+    },
+    {
+      "module": "X_GameObjectsMFC.dll",
+      "stamp": 1066393072,
+      "size": 1925120,
+      "sha256": "98823044e9ba0e9dfd61c0008c1831a2372cfccd7a287314cc93e50b30ae2628",
+      "symbol": "?isConstructed@X_Character@@QBE_NXZ",
+      "rva": 54464,
+      "prefix": "8a810801",
+      "mask": "ffffffff"
+    },
+    {
+      "module": "X_GameObjectsMFC.dll",
+      "stamp": 1066393072,
+      "size": 1925120,
+      "sha256": "98823044e9ba0e9dfd61c0008c1831a2372cfccd7a287314cc93e50b30ae2628",
+      "symbol": "?getOID@X_Character@@UBEPBVX_ObjectID@@XZ",
+      "rva": 55152,
+      "prefix": "8d81d900",
+      "mask": "ffffffff"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Current handoff
 
-Read [SDK expansion](../research/SDK_EXPANSION.md) and [next steps](NEXT_STEPS.md) first. Earlier notes below are historical.
+Read [events handoff](EVENTS_HANDOFF.md), [SDK expansion](../research/SDK_EXPANSION.md) and [next steps](NEXT_STEPS.md) first. Current scope: 140 class pairs, 1,108 callable bindings and optional event adapters. Earlier notes below are historical.
 
 # Continuation
 

@@ -1239,3 +1239,10 @@ isConstructed|bool|void|K|26e10|8a4120c3||?isConstructed@X_SharedDBSoundCategory
 getValue|float|int|K|2a7e0|8b442404||?getValue@X_SharedDBSoundEnvironment@@QBEMH@Z
 getValueCount|int|void|K|2a7f0|b80c0000||?getValueCount@X_SharedDBSoundEnvironment@@QBEHXZ
 isConstructed|bool|void|K|2a7d0|8a414cc3||?isConstructed@X_SharedDBSoundEnvironment@@QBE_NXZ
+@X_ObjectID|X_MessageMFC.dll
+getID|short|void|K|c150|668b01c3||?getID@X_ObjectID@@QBEFXZ
+getClassID|short|void|K|c160|668b4102||?getClassID@X_ObjectID@@QBEFXZ
+isInitialized|bool|void|K|c180|668339ff||?isInitialized@X_ObjectID@@QBE_NXZ
+@X_RuntimeRoomTracker|X_LevelRuntimeMFC.dll
+getInstance|X_RuntimeRoomTracker *|void|S|d050|a1dca501|ff000000|?getInstance@X_RuntimeRoomTracker@@SIPAV1@XZ
+isConstructed|bool|void|K|d060|8a4130c3||?isConstructed@X_RuntimeRoomTracker@@QBE_NXZ
