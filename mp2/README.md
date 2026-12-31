@@ -23,9 +23,13 @@ mp2/
 
 ## Scope
 
+**Current scope: 302 native class pairs, 1,928 typed bindings, and a complete named-export index of the 20 supplied original engine DLLs (7,814 exports).** See [named symbols](research/NAMED_SYMBOLS.md), [QA](research/NAMED_SYMBOL_QA.txt), and [per-module symbol tables](research/symbols). All 1,856 original main-executable import entries are indexed separately. The checked `mp2::Symbols` resolver returns native addresses, not proof of safe invocation. Typed wrappers, raw export metadata and runtime-confirmed behavior are distinct. No mandatory runtime SDK DLL.
+
+Run `python mp2/tools/symbol_coverage.py --json` to calculate typed vs. remaining named-signature coverage; `verify_named_symbols.py` reproduces this expansion from owned binaries. Full merged build and actual game tests remain outstanding.
+
 **Registry continuation:** [read-only character discovery](research/OBJECT_REGISTRY.md) adds native character enumeration and checked lookup by identity or authored name. The whole 1,392-binding catalog was independently checked against 16 original Steam DLLs; see [QA](research/REGISTRY_QA.txt). The optional `python mp2/tools/check_x86_compile.py` checks the actual full checkout's x86 COFF compilation without CI. Full merged compilation and in-game validation are still outstanding.
 
-**Current scope: 176 native class pairs, 1,392 public callable bindings, and an optional opt-in event layer.** See [gameplay and object names](research/GAMEPLAY_AND_OBJECT_NAMES.md), [gameplay QA](research/GAMEPLAY_QA.txt), [events and object access](research/EVENTS_AND_OBJECTS.md), and [SDK expansion](research/SDK_EXPANSION.md). The original scope and verification sections below are historical.
+**Previous gameplay expansion: 176 native class pairs, 1,392 public callable bindings, and an optional opt-in event layer.** See [gameplay and object names](research/GAMEPLAY_AND_OBJECT_NAMES.md), [gameplay QA](research/GAMEPLAY_QA.txt), [events and object access](research/EVENTS_AND_OBJECTS.md), and [SDK expansion](research/SDK_EXPANSION.md). The original scope and verification sections below are historical.
 
 Optional gameplay helpers support bounded object-name identity lookup, copied object names, shared ammunition pool inspection and checked pocket-ammo addition. They require live borrowed objects and the game thread; identity lookup does not imply a player pointer, and no weapon spawning or full damage transition is claimed. Runtime validation remains outstanding.
 

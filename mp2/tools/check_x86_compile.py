@@ -22,7 +22,7 @@ def main():
     root=a.root.resolve()
     if not (root/'plugin_mp2.h').is_file() or not (root/'CMakeLists.txt').is_file():p.error('root must be the mp2 source directory of a checkout')
     units=sorted((root/'game_mp2').glob('*.cpp'))+sorted((root/'shared').glob('*.cpp'))+sorted((root/'examples').glob('*.cpp'))
-    units += [root/'tests'/n for n in ('headers.cpp','expansion_headers.cpp') if (root/'tests'/n).is_file()]
+    units += [root/'tests'/n for n in ('headers.cpp','expansion_headers.cpp','named_symbol_headers.cpp') if (root/'tests'/n).is_file()]
     if not units:p.error('no source units found')
     with tempfile.TemporaryDirectory(prefix='mp2-x86-') as tmp:
         dest=a.output.resolve() if a.output else pathlib.Path(tmp)

@@ -183,3 +183,5 @@
 #include "game_mp2/R_MemoryFile.h"
 #include "shared/Gameplay.h"
 #include "shared/Registry.h"
+#include "shared/NamedSymbolClasses.h"
+#include "shared/NativeSymbols.h"

@@ -1,0 +1,142 @@
+[
+  {
+    "name": "e2_d3d8_driver_mfc.dll",
+    "sha256": "9d72637c51f7a17dd9d95b079e5508ecbe8f1799c34395e0876945d741ff11ae",
+    "timestamp": 1066393107,
+    "image_size": 552960,
+    "named_exports": 278
+  },
+  {
+    "name": "e2mfc.dll",
+    "sha256": "9107267fd91d101782f00689431d2faaf7ec8e1984b1a37a189f9c26c09d4d72",
+    "timestamp": 1066392784,
+    "image_size": 434176,
+    "named_exports": 1264
+  },
+  {
+    "name": "grphmfc.dll",
+    "sha256": "1a7c6974f66cd7633bcaa7ae799936b301acedb64549e8a0ab734d1e218e8248",
+    "timestamp": 1066392723,
+    "image_size": 122880,
+    "named_exports": 116
+  },
+  {
+    "name": "KF2MFC.dll",
+    "sha256": "ae16ab1360d20c1478334e9d55b989b782baf6db8a3f5a67d95537f882b469ee",
+    "timestamp": 1066392953,
+    "image_size": 372736,
+    "named_exports": 585
+  },
+  {
+    "name": "PSysLibMFC.dll",
+    "sha256": "94be26fe728fb5e3cda23398245846555f20774093346e39f1ba78ca48b5f3e5",
+    "timestamp": 1066392917,
+    "image_size": 106496,
+    "named_exports": 51
+  },
+  {
+    "name": "rlmfc.dll",
+    "sha256": "68e4d7d99d8db08bd05d414fa224eae921a72760ed8b93e377f8c51597ea2e61",
+    "timestamp": 1066392718,
+    "image_size": 397312,
+    "named_exports": 503
+  },
+  {
+    "name": "sndmfc.dll",
+    "sha256": "82940ecb52cdf7ccbf9115f88582ae718f6da9ed8d2a0864e6078a067b41782c",
+    "timestamp": 1066392886,
+    "image_size": 106496,
+    "named_exports": 220
+  },
+  {
+    "name": "SysInfo.dll",
+    "sha256": "f82d757ccafbf914b07f41bb367a5067986a7b68169bed654ae1e66e5fda66a4",
+    "timestamp": 1066311770,
+    "image_size": 57344,
+    "named_exports": 69
+  },
+  {
+    "name": "T_GraphMFC.dll",
+    "sha256": "0d1fc2c9dae1af032b19e29eb8083a73fee95ffed32d97bbfe863f6aa91c8419",
+    "timestamp": 1066392858,
+    "image_size": 36864,
+    "named_exports": 24
+  },
+  {
+    "name": "X_AudioMFC.dll",
+    "sha256": "975efe0460c7417ed15778796c4362f7b24a908800bd53577c0c2a1a4ecebb27",
+    "timestamp": 1066392911,
+    "image_size": 225280,
+    "named_exports": 303
+  },
+  {
+    "name": "X_BasicModesMFC.dll",
+    "sha256": "7812180685d6cc1821b94c71739226ecd461052e2c204e46b824b486bdaf6895",
+    "timestamp": 1066393088,
+    "image_size": 327680,
+    "named_exports": 94
+  },
+  {
+    "name": "X_GameObjectsMFC.dll",
+    "sha256": "98823044e9ba0e9dfd61c0008c1831a2372cfccd7a287314cc93e50b30ae2628",
+    "timestamp": 1066393072,
+    "image_size": 1925120,
+    "named_exports": 1154
+  },
+  {
+    "name": "X_HelpersMFC.dll",
+    "sha256": "770410fe92095c1e0f768f4e10168c8fc551bc0cf6aec03f83c21b12c426689e",
+    "timestamp": 1066392800,
+    "image_size": 53248,
+    "named_exports": 93
+  },
+  {
+    "name": "X_Inputmfc.dll",
+    "sha256": "196dd65447d6614c7ede82fb6f4bf902712df1dbfe15df2589d99247dd69c27c",
+    "timestamp": 1066392898,
+    "image_size": 81920,
+    "named_exports": 167
+  },
+  {
+    "name": "X_LevelMFC.dll",
+    "sha256": "0c37c97e81d93619db6f0a4b03947c4a05a4a45aef50b5df970ee4a58463ccd7",
+    "timestamp": 1066392867,
+    "image_size": 126976,
+    "named_exports": 310
+  },
+  {
+    "name": "X_LevelRuntimeMFC.dll",
+    "sha256": "42565f3579eaf1f2d592cd4b60db9257d1bb1cc5d9f6de17d4a57545c14252b3",
+    "timestamp": 1066392881,
+    "image_size": 118784,
+    "named_exports": 255
+  },
+  {
+    "name": "X_MessageMFC.dll",
+    "sha256": "0cb2b59eec07c6fec01e5390f2a06977c8bfd733005eca87218477baec2649de",
+    "timestamp": 1066392874,
+    "image_size": 135168,
+    "named_exports": 240
+  },
+  {
+    "name": "X_ModesMFC.dll",
+    "sha256": "5491f25aa2d6986511c3af32754108dde2a0220c0aeb69c8db16f0f541c26556",
+    "timestamp": 1066392927,
+    "image_size": 204800,
+    "named_exports": 538
+  },
+  {
+    "name": "X_PhysicalSimulationMFC.dll",
+    "sha256": "cd97cb986712f7f540e7af83353f4980b6c7affc997bd657946b78ec3f77c99f",
+    "timestamp": 1066392855,
+    "image_size": 868352,
+    "named_exports": 604
+  },
+  {
+    "name": "X_SharedDBMFC.dll",
+    "sha256": "02684e6465ea6097a50d01a48d785d98b3197df1966f4ccb1d18e3b576375c54",
+    "timestamp": 1066392826,
+    "image_size": 450560,
+    "named_exports": 946
+  }
+]

@@ -1,5 +1,7 @@
 # General-purpose SDK continuation
 
+**Current user priority: named symbols first.** The index covers all 7,814 named exports in the supplied original 20 engine DLLs and 1,856 main EXE imports. Current typed scope is 302 class pairs / 1,928 bindings. Read [NAMED_SYMBOLS_HANDOFF.md](NAMED_SYMBOLS_HANDOFF.md); use `tools/symbol_coverage.py` and extend existing classes additively for remaining straightforward signatures before recovering complex ABI contracts or unlabelled code. Do not infer ownership, native object size or player globals from a name alone. Full merged and runtime validation remain outstanding.
+
 Current registry continuation: 176 class pairs / 1,392 verified catalog entries, read-only character pool enumeration and validated named character lookup. See [REGISTRY_HANDOFF.md](REGISTRY_HANDOFF.md). Validate against the actual game, establish human-player identity, and recover additional typed entity pools and native lifetimes before publishing spawning interfaces.
 
 Current gameplay continuation: 176 native class pairs / 1,392 named bindings, checked object-name identity and shared ammunition helpers, 36 additional classes and 16 extended classes. Read [GAMEPLAY_HANDOFF.md](GAMEPLAY_HANDOFF.md) and the gameplay QA report before changing native contracts. Live player discovery, entity lifetime, spawning, full gameplay transitions, and full merged Windows/runtime testing remain priorities.

@@ -1,0 +1,9 @@
+Original Steam engine named symbols continuation (base c64f7f6db2d87cebaa36a008a2c3956ba2399681)
+PASS: 20 original engine DLLs; 7814 named exports; 7400 code, 414 data, 76 vtables included in data.
+PASS: all 7802 Microsoft-decorated engine exports demangled without failure; 12 undecorated names preserved.
+PASS: 1856 original main executable import entries recorded, including ordinal imports.
+PASS: 126 new native class pairs / 536 named callable bindings emitted; no guessed layouts, constructors or by-value class ABI.
+PASS: 127 Windows i386 COFF translation units (126 class implementations and NativeSymbols.cpp), plus combined new-class header smoke unit. Compiled against exact existing NativeTypes.h and PluginBase.h retrieved from the prior SDK (Git blob hashes 2d71627fffb339c24bce672a555303d21b74e441 and 2edf1a63362b109a7f253091d2c3c949201e7c7a). Not a full merged SDK build.
+PASS: portable catalog tests with mocked address resolvers, ASan and UBSan: all 7814 lookup/dispatch cases, category totals, exact name and module checks, invalid arguments, data/code separation.
+PASS: 278 generated files reproduced byte-for-byte from owned binaries with LLVM 19 demangler.
+OUTSTANDING: full merged SDK build, Windows linkage, real game execution, and native semantic/ownership validation. Direct Git clone is unavailable in the local container. No game binaries or proprietary assets in this source overlay. No runtime SDK dependency or auto-hook installation.
