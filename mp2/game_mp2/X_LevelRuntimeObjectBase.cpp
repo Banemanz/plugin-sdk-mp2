@@ -21,6 +21,13 @@ constexpr plugin::Binding bindings[]={
     {"?lookAt@X_LevelRuntimeObjectBase@@QAEXABV?$M_Vector3Template@M@@@Z",0x30d0,0x01a4e4a0,0x000000ff},
     {"?shouldBeRenderedWithAllSecondaryRooms@X_LevelRuntimeObjectBase@@QBE_NXZ",0x14d0,0xc35c418a,0xffffffff},
     {"?wasRenderedInLastFrame@X_LevelRuntimeObjectBase@@QBE_NXZ",0x1490,0x01a440a1,0x000000ff},
+    {"?setCurrentFrame@X_LevelRuntimeObjectBase@@SIXH@Z",0x1560,0xa4400d89,0x0000ffff},
+    {"?setDoesntGetLit@X_LevelRuntimeObjectBase@@QAEXXZ",0x1520,0x015e41c6,0xffffffff},
+    {"?setHasBeenRendered@X_LevelRuntimeObjectBase@@QAEXH_N@Z",0x45e0,0x5308ec83,0xffffffff},
+    {"?setLightsOtherObjects@X_LevelRuntimeObjectBase@@QAEXXZ",0x1530,0x015d41c6,0xffffffff},
+    {"?setRenderedInLastFrame@X_LevelRuntimeObjectBase@@QAEXXZ",0x1540,0x01a440a1,0x000000ff},
+    {"?setSecondaryRoomsNoChecks@X_LevelRuntimeObjectBase@@QAEXPAVX_LevelRuntimeRoom@@@Z",0x3d90,0x8bf98b57,0xffffffff},
+    {"?setShouldBeRenderedWithAllSecondaryRooms@X_LevelRuntimeObjectBase@@QAEXXZ",0x1550,0x015c41c6,0xffffffff},
 };
 }
 bool X_LevelRuntimeObjectBase::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -91,5 +98,33 @@ bool X_LevelRuntimeObjectBase::shouldBeRenderedWithAllSecondaryRooms() const {
 bool X_LevelRuntimeObjectBase::wasRenderedInLastFrame() const {
     using Fn=bool (__thiscall*)(X_LevelRuntimeObjectBase const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[16]))(this);
+}
+void X_LevelRuntimeObjectBase::setCurrentFrame(int a0) {
+    using Fn=void (__fastcall*)(int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[17]))(a0);
+}
+void X_LevelRuntimeObjectBase::setDoesntGetLit() {
+    using Fn=void (__thiscall*)(X_LevelRuntimeObjectBase*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[18]))(this);
+}
+void X_LevelRuntimeObjectBase::setHasBeenRendered(int a0, bool a1) {
+    using Fn=void (__thiscall*)(X_LevelRuntimeObjectBase*, int, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[19]))(this, a0, a1);
+}
+void X_LevelRuntimeObjectBase::setLightsOtherObjects() {
+    using Fn=void (__thiscall*)(X_LevelRuntimeObjectBase*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[20]))(this);
+}
+void X_LevelRuntimeObjectBase::setRenderedInLastFrame() {
+    using Fn=void (__thiscall*)(X_LevelRuntimeObjectBase*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[21]))(this);
+}
+void X_LevelRuntimeObjectBase::setSecondaryRoomsNoChecks(X_LevelRuntimeRoom * a0) {
+    using Fn=void (__thiscall*)(X_LevelRuntimeObjectBase*, X_LevelRuntimeRoom *);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[22]))(this, a0);
+}
+void X_LevelRuntimeObjectBase::setShouldBeRenderedWithAllSecondaryRooms() {
+    using Fn=void (__thiscall*)(X_LevelRuntimeObjectBase*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[23]))(this);
 }
 }

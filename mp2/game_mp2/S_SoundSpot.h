@@ -14,5 +14,6 @@ public:
     bool isConstructed() const;
     float setAmbient(float a0);
     float setSpotCone(float a0);
+    char const * getObjectTypeDirect() const;
 };
 }

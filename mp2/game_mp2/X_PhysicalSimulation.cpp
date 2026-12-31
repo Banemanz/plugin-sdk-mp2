@@ -10,6 +10,7 @@ constexpr plugin::Binding bindings[]={
     {"?getMinStep@X_PhysicalSimulation@@QBEMXZ",0x6ee0,0x141405d9,0x0000ffff},
     {"?getTolerance@X_PhysicalSimulation@@QBEMXZ",0x6e50,0x888b018b,0xffffffff},
     {"?isConstructed@X_PhysicalSimulation@@QBE_NXZ",0x10680,0xc310418a,0xffffffff},
+    {"?getArbitraryRigidBodyCollector@X_PhysicalSimulation@@QBEPAVX_RigidBodyCollector@@XZ",0x248d0,0xc304418b,0xffffffff},
 };
 }
 bool X_PhysicalSimulation::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -36,5 +37,9 @@ float X_PhysicalSimulation::getTolerance() const {
 bool X_PhysicalSimulation::isConstructed() const {
     using Fn=bool (__thiscall*)(X_PhysicalSimulation const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[5]))(this);
+}
+X_RigidBodyCollector * X_PhysicalSimulation::getArbitraryRigidBodyCollector() const {
+    using Fn=X_RigidBodyCollector * (__thiscall*)(X_PhysicalSimulation const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[6]))(this);
 }
 }

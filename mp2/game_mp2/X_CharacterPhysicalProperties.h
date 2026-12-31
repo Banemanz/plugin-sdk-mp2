@@ -19,5 +19,10 @@ public:
     float getYOffsetInsideController() const;
     bool isAirborne() const;
     bool isConstructed() const;
+    void setIsAirborne(bool a0);
+    void setLandingVelocity(float a0);
+    void setPhysicalTransformation(M_Matrix4x3Template<float> const & a0);
+    void setUpwardVelocity(float a0);
+    void setYOffsetInsideController(float a0);
 };
 }

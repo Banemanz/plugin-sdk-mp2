@@ -25,5 +25,8 @@ public:
     bool isParentedPathActiveDirect() const;
     bool isSkippableDirect() const;
     bool parentedToPlayerDirect() const;
+    void getParentTransformDirect(M_Matrix4x3Template<float> & a0) const;
+    void getScaledPositionDeltaDirect(M_Vector3Template<float> & a0, M_Vector3Template<float> const & a1) const;
+    void setBulletTimePeakDirect(bool a0);
 };
 }

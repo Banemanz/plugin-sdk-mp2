@@ -2,6 +2,10 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native object view. No native size, inheritance or allocation implied.
+class G_Image;
+class P_Camera;
+class P_Device;
+class P_DriverCaps;
 class P_Driver {
 public:
     P_Driver()=delete;
@@ -19,5 +23,13 @@ public:
     void setRenderTarget(P_Map * a0);
     void swapScreen(P_Camera * a0);
     void swapScreen();
+    void getBackBuffer(G_Image * a0);
+    unsigned int getBitsPerPixel() const;
+    unsigned int getBytesPerPixel() const;
+    static P_Device * getDevice();
+    P_DriverCaps const * getDriverCaps() const;
+    void getScreenShot(G_Image * a0);
+    void setGamma(float a0);
+    void setViewport(P_Camera * a0);
 };
 }

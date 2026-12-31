@@ -16,5 +16,14 @@ public:
     int isDirectory(char const * a0);
     bool isFilenameLengthLimitationEnabled() const;
     bool isPriorityArchiveEnabled() const;
+    char const * findFirst(char const * a0);
+    char const * findNext();
+    char const * getCurrentDirectory();
+    char const * getFullPathName(char const * a0);
+    int getMethod(char const * a0);
+    void setArchiveHandling(int a0);
+    void setFileSystemRoot(char const * a0);
+    void setOverride(int a0);
+    bool setSecondaryArchiveSearchPath(char const * a0);
 };
 }

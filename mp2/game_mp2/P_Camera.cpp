@@ -16,6 +16,14 @@ constexpr plugin::Binding bindings[]={
     {"?setViewport@P_Camera@@QAEXPAVP_Map@@@Z",0x16c00,0x5608ec83,0xffffffff},
     {"?getProjectionMatrix@P_Camera@@QBEABV?$M_Matrix4Template@M@@XZ",0x14ba0,0x0120818d,0xffffffff},
     {"?getViewportMatrix@P_Camera@@QBEABV?$M_Matrix4Template@M@@XZ",0x14bb0,0x0160818d,0xffffffff},
+    {"?getForceEntireViewport@P_Camera@@SI_NXZ",0x14c80,0x061250a0,0x000000ff},
+    {"?getObjectType@P_Camera@@UBEPBDXZ",0x14b90,0x043478b8,0x000000ff},
+    {"?getViewPlaneRay@P_Camera@@QAEABV?$M_Vector3Template@M@@MM@Z",0x15b30,0x12cc05f6,0x0000ffff},
+    {"?getViewconeMatrix@P_Camera@@QBEABV?$M_Matrix4x3Template@M@@XZ",0x8650,0x01a0818d,0xffffffff},
+    {"?getViewportCoordinate@P_Camera@@QAEABV?$M_Vector3Template@M@@ABV2@@Z",0x15bd0,0x0612dca0,0x000000ff},
+    {"?isSphereInsideViewVolume@P_Camera@@QBE_NABV?$M_Vector3Template@M@@M@Z",0x187f0,0x8b575653,0xffffffff},
+    {"?setForceEntireViewport@P_Camera@@SIX_N@Z",0x14c70,0x12500d88,0x0000ffff},
+    {"?usesGuardBandClipping@P_Camera@@QBE_NXZ",0x14be0,0x8bf18b56,0xffffffff},
 };
 }
 bool P_Camera::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -66,5 +74,37 @@ M_Matrix4Template<float> const & P_Camera::getProjectionMatrix() const {
 M_Matrix4Template<float> const & P_Camera::getViewportMatrix() const {
     using Fn=M_Matrix4Template<float> const & (__thiscall*)(P_Camera const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[11]))(this);
+}
+bool P_Camera::getForceEntireViewport() {
+    using Fn=bool (__fastcall*)();
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[12]))();
+}
+char const * P_Camera::getObjectTypeDirect() const {
+    using Fn=char const * (__thiscall*)(P_Camera const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[13]))(this);
+}
+M_Vector3Template<float> const & P_Camera::getViewPlaneRay(float a0, float a1) {
+    using Fn=M_Vector3Template<float> const & (__thiscall*)(P_Camera*, float, float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[14]))(this, a0, a1);
+}
+M_Matrix4x3Template<float> const & P_Camera::getViewconeMatrix() const {
+    using Fn=M_Matrix4x3Template<float> const & (__thiscall*)(P_Camera const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[15]))(this);
+}
+M_Vector3Template<float> const & P_Camera::getViewportCoordinate(M_Vector3Template<float> const & a0) {
+    using Fn=M_Vector3Template<float> const & (__thiscall*)(P_Camera*, M_Vector3Template<float> const &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[16]))(this, a0);
+}
+bool P_Camera::isSphereInsideViewVolume(M_Vector3Template<float> const & a0, float a1) const {
+    using Fn=bool (__thiscall*)(P_Camera const*, M_Vector3Template<float> const &, float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[17]))(this, a0, a1);
+}
+void P_Camera::setForceEntireViewport(bool a0) {
+    using Fn=void (__fastcall*)(bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[18]))(a0);
+}
+bool P_Camera::usesGuardBandClipping() const {
+    using Fn=bool (__thiscall*)(P_Camera const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[19]))(this);
 }
 }

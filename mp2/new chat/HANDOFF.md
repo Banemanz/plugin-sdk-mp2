@@ -1,5 +1,7 @@
 # Current handoff
 
+Read [existing-class handoff](EXISTING_CLASS_HANDOFF.md) and [existing-class symbols](../research/EXISTING_CLASS_SYMBOLS.md) first. Current scope: 302 native class pairs / 2,540 typed bindings; the 7,814-export index is unchanged. The older counts below are historical. The next NoirFX work can use the new native material, driver, vertex format, camera and room interfaces without adding a graphics dependency to the SDK.
+
 Read [symbol-first handoff](NAMED_SYMBOLS_HANDOFF.md) and [complete named-export research](../research/NAMED_SYMBOLS.md) first. Current totals: 302 native class pairs, 1,928 typed bindings, 7,814 indexed named engine exports across 20 DLLs. Continue remaining named methods before guessing unlabelled executable code. The older scope statements below are historical.
 
 Read [registry handoff](REGISTRY_HANDOFF.md) and [registry research](../research/OBJECT_REGISTRY.md) first. The latest revision adds checked live character discovery without changing the native binding count. Earlier handoffs remain applicable to the subsystems they describe.

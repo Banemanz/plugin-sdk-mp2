@@ -12,5 +12,7 @@ public:
     bool get() const;
     bool getReleased() const;
     bool getSingleClicked() const;
+    int getValue() const;
+    bool isConstructed() const;
 };
 }

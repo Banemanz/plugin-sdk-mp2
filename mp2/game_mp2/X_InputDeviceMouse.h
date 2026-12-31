@@ -31,5 +31,6 @@ public:
     void setPositionSensitivityY(float a0);
     void setSensitivityMultiplier(float a0);
     void setWheelAbsolute(float a0);
+    void setProgramFocusDirect();
 };
 }

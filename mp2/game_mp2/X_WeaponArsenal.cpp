@@ -31,6 +31,8 @@ constexpr plugin::Binding bindings[]={
     {"?reloadAsMuchAsPossible@X_WeaponArsenal@@QAEXXZ",0x7a4e0,0xe8f18b56,0xffffffff},
     {"?shouldPickupAmmo@X_WeaponArsenal@@QBE_NH@Z",0x7a7d0,0x530cec83,0xffffffff},
     {"?usePrimaryWeapon@X_WeaponArsenal@@QBEX_N@Z",0x79990,0xe908498b,0xffffffff},
+    {"?setBoneOffsets@X_WeaponArsenal@@QAEXABV?$M_Matrix4x3Template@M@@0@Z",0x79890,0x0424448b,0xffffffff},
+    {"?setSniperZoomOn@X_WeaponArsenal@@QAEX_N0@Z",0x79a80,0x245c8b53,0xffffffff},
 };
 }
 bool X_WeaponArsenal::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -141,5 +143,13 @@ bool X_WeaponArsenal::shouldPickupAmmo(int a0) const {
 void X_WeaponArsenal::usePrimaryWeapon(bool a0) const {
     using Fn=void (__thiscall*)(X_WeaponArsenal const*, bool);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[26]))(this, a0);
+}
+void X_WeaponArsenal::setBoneOffsets(M_Matrix4x3Template<float> const & a0, M_Matrix4x3Template<float> const & a1) {
+    using Fn=void (__thiscall*)(X_WeaponArsenal*, M_Matrix4x3Template<float> const &, M_Matrix4x3Template<float> const &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[27]))(this, a0, a1);
+}
+void X_WeaponArsenal::setSniperZoomOn(bool a0, bool a1) {
+    using Fn=void (__thiscall*)(X_WeaponArsenal*, bool, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[28]))(this, a0, a1);
 }
 }

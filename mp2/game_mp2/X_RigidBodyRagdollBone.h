@@ -14,5 +14,6 @@ public:
     bool isConstructed() const;
     bool isDynamicDirect() const;
     bool isGeometricDirect() const;
+    void getCapsuleExtent(M_Vector3Template<float> & a0, M_Vector3Template<float> & a1, float & a2) const;
 };
 }

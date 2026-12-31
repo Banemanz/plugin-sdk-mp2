@@ -31,6 +31,10 @@ constexpr plugin::Binding bindings[]={
     {"?isAutoAimingAllowed@X_SharedDBWeapon@@QBE_NXZ",0x2fc20,0xc358418a,0xffffffff},
     {"?isConstructed@X_SharedDBWeapon@@QBE_NXZ",0x2fbc0,0x00e8818a,0xffffffff},
     {"?isShootDodgeAllowed@X_SharedDBWeapon@@QBE_NXZ",0x2fc10,0xc357418a,0xffffffff},
+    {"?usesLowerHearingGroup@X_SharedDBWeapon@@QBE_NXZ",0x2fd50,0x00d9818a,0xffffffff},
+    {"?usesMultipleGunBones@X_SharedDBWeapon@@QBE_NXZ",0x2fc00,0xc356418a,0xffffffff},
+    {"?usesTwoHandedAnimations@X_SharedDBWeapon@@QBE_NXZ",0x2fbf0,0xc355418a,0xffffffff},
+    {"?usesTwoHandedBones@X_SharedDBWeapon@@QBE_NXZ",0x2fbe0,0xc354418a,0xffffffff},
 };
 }
 bool X_SharedDBWeapon::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -141,5 +145,21 @@ bool X_SharedDBWeapon::isConstructed() const {
 bool X_SharedDBWeapon::isShootDodgeAllowed() const {
     using Fn=bool (__thiscall*)(X_SharedDBWeapon const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[26]))(this);
+}
+bool X_SharedDBWeapon::usesLowerHearingGroup() const {
+    using Fn=bool (__thiscall*)(X_SharedDBWeapon const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[27]))(this);
+}
+bool X_SharedDBWeapon::usesMultipleGunBones() const {
+    using Fn=bool (__thiscall*)(X_SharedDBWeapon const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[28]))(this);
+}
+bool X_SharedDBWeapon::usesTwoHandedAnimations() const {
+    using Fn=bool (__thiscall*)(X_SharedDBWeapon const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[29]))(this);
+}
+bool X_SharedDBWeapon::usesTwoHandedBones() const {
+    using Fn=bool (__thiscall*)(X_SharedDBWeapon const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[30]))(this);
 }
 }

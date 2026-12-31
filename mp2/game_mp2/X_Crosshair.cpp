@@ -15,6 +15,8 @@ constexpr plugin::Binding bindings[]={
     {"?setSniperZoomOn@X_Crosshair@@QAEX_N@Z",0x6a2d0,0x0424448a,0xffffffff},
     {"?setWeaponUsesCrosshair@X_Crosshair@@QAEX_N@Z",0x6a200,0x0424448a,0xffffffff},
     {"?showCrosshair@X_Crosshair@@QBE_NXZ",0x6a1f0,0x008c818a,0xffffffff},
+    {"?getObjectToRender@X_Crosshair@@UAEPAVP_BaseObject@@_NPAVP_Camera@@@Z",0x6ad80,0x8af18b56,0xffffffff},
+    {"?setCameraPathRunning@X_Crosshair@@SIX_N@Z",0x6a2e0,0x7aa00d88,0x0000ffff},
 };
 }
 bool X_Crosshair::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -61,5 +63,13 @@ void X_Crosshair::setWeaponUsesCrosshair(bool a0) {
 bool X_Crosshair::showCrosshair() const {
     using Fn=bool (__thiscall*)(X_Crosshair const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(this);
+}
+P_BaseObject * X_Crosshair::getObjectToRenderDirect(bool a0, P_Camera * a1) {
+    using Fn=P_BaseObject * (__thiscall*)(X_Crosshair*, bool, P_Camera *);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[11]))(this, a0, a1);
+}
+void X_Crosshair::setCameraPathRunning(bool a0) {
+    using Fn=void (__fastcall*)(bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[12]))(a0);
 }
 }

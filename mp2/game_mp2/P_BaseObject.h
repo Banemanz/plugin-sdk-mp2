@@ -2,6 +2,7 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native object view. No native size, inheritance or allocation implied.
+class P_Camera;
 class P_BaseObject {
 public:
     P_BaseObject()=delete;
@@ -20,5 +21,17 @@ public:
     float getBoundingRadiusDirect();
     void calculateObjectToWorldMatrix();
     void invalidateMatrices();
+    M_Vector3Template<float> & accessPositionDirect();
+    M_Vector3Template<float> const & getBoundingBoxMaxDirect();
+    M_Vector3Template<float> const & getBoundingBoxMinDirect();
+    char const * getObjectTypeDirect() const;
+    static float getVertexNormalVisualizationLength();
+    bool isInsideViewVolumeDirect(P_Camera * a0);
+    void setClipMask(unsigned int a0);
+    void setCollisionGroupDirect(int a0);
+    void setCollisionMaskDirect(unsigned int a0);
+    void setPositionDirect(M_Vector3Template<float> const & a0);
+    void setPositionDirect(float a0, float a1, float a2);
+    static void setVertexNormalVisualizationLength(float a0);
 };
 }

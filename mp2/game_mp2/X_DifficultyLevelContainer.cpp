@@ -29,6 +29,7 @@ constexpr plugin::Binding bindings[]={
     {"?setDifficultyLevel@X_DifficultyLevelContainer@@QAEXH@Z",0xfac40,0x0424448b,0xffffffff},
     {"?setTimedModeEnemyTimeBonus@X_DifficultyLevelContainer@@QAEXM@Z",0xfad00,0x0424448b,0xffffffff},
     {"?setTimedModePlayTime@X_DifficultyLevelContainer@@QAEXM@Z",0xface0,0x0424448b,0xffffffff},
+    {"?getValidGameLevelStrings@X_DifficultyLevelContainer@@QBEPBDXZ",0xfab40,0x125cdcb8,0x000000ff},
 };
 }
 bool X_DifficultyLevelContainer::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -131,5 +132,9 @@ void X_DifficultyLevelContainer::setTimedModeEnemyTimeBonus(float a0) {
 void X_DifficultyLevelContainer::setTimedModePlayTime(float a0) {
     using Fn=void (__thiscall*)(X_DifficultyLevelContainer*, float);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[24]))(this, a0);
+}
+char const * X_DifficultyLevelContainer::getValidGameLevelStrings() const {
+    using Fn=char const * (__thiscall*)(X_DifficultyLevelContainer const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[25]))(this);
 }
 }

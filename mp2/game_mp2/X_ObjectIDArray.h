@@ -14,5 +14,7 @@ public:
     int getUsedIDsCount() const;
     bool isValidID(int a0);
     char const * getObjectName(X_ObjectID const & a0);
+    void setObjectName(X_ObjectID const & a0, char const * a1);
+    void setTimeout(float a0);
 };
 }

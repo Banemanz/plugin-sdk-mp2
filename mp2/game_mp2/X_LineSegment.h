@@ -14,5 +14,6 @@ public:
     float getLength() const;
     M_Vector3Template<float> const & getStart() const;
     bool isConstructed() const;
+    float getDistance(X_LineSegment const & a0) const;
 };
 }

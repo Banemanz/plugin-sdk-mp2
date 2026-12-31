@@ -12,5 +12,6 @@ public:
     static bool IsAvailable(const char* decoratedName=nullptr) noexcept;
     X_ObjectID const * getObjectID() const;
     bool isConstructed() const;
+    void setFocus();
 };
 }

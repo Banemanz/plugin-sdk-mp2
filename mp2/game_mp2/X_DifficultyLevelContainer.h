@@ -34,5 +34,6 @@ public:
     void setDifficultyLevel(int a0);
     void setTimedModeEnemyTimeBonus(float a0);
     void setTimedModePlayTime(float a0);
+    char const * getValidGameLevelStrings() const;
 };
 }

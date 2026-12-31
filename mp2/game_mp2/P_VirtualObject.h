@@ -2,6 +2,9 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native object view. No native size, inheritance or allocation implied.
+class P_DeviceDependentVirtualObject;
+class P_LinePrimitive;
+class P_VolumeLight;
 class P_VirtualObject {
 public:
     P_VirtualObject()=delete;
@@ -22,5 +25,12 @@ public:
     int getSkinMeshIndex(int a0) const;
     int getTriangleMeshIndex(int a0) const;
     bool isSkinOptimizationEnabled() const;
+    P_DeviceDependentVirtualObject * getDeviceDependentVirtualObject() const;
+    P_LinePrimitive * getLinePrimitive(int a0) const;
+    int getLinePrimitiveCount() const;
+    int getLinePrimitiveIndex(int a0) const;
+    char const * getObjectTypeDirect() const;
+    void setPrimitiveCount(int a0);
+    void setVolumeLighting(P_VolumeLight const & a0);
 };
 }

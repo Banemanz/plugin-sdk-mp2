@@ -5,6 +5,7 @@ class X_RigidBody;
 class X_RigidBodyRagdollBone;
 class X_SharedDBRagdoll;
 // Borrowed native view. Never allocate, delete, inherit, or use sizeof as native size.
+class P_VirtualObject;
 class X_RagdollInstance {
 public:
     X_RagdollInstance()=delete;
@@ -20,5 +21,6 @@ public:
     bool isActive() const;
     bool isBlending() const;
     bool isConstructed() const;
+    void setKFBone(int a0, P_VirtualObject * a1);
 };
 }

@@ -10,6 +10,7 @@ constexpr plugin::Binding bindings[]={
     {"?isConstructed@G_Image@@QBE_NXZ",0x16d0,0xc304418a,0xffffffff},
     {"?isDdsFormat@G_Image@@QBE_NXZ",0x1780,0x8511418b,0xffffffff},
     {"?construct@G_Image@@QAEXPBD@Z",0x3e40,0x6aec8b55,0xffffffff},
+    {"?containsAlphaChannel@G_Image@@QBE_NXZ",0x1700,0xc321418a,0xffffffff},
 };
 }
 bool G_Image::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -36,5 +37,9 @@ bool G_Image::isDdsFormat() const {
 void G_Image::construct(char const * a0) {
     using Fn=void (__thiscall*)(G_Image*, char const *);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[5]))(this, a0);
+}
+bool G_Image::containsAlphaChannel() const {
+    using Fn=bool (__thiscall*)(G_Image const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[6]))(this);
 }
 }

@@ -18,5 +18,9 @@ public:
     bool isPressed(int a0) const;
     bool isReleased(int a0) const;
     bool isSingleClicked(int a0) const;
+    void setInvertY(bool a0);
+    void setPositionSensitivity(float a0);
+    void setProgramFocusDirect();
+    void setRotationSensitivity(float a0);
 };
 }

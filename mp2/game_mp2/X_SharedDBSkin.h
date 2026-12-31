@@ -48,5 +48,11 @@ public:
     int getVoiceEventCount() const;
     bool isAutoAimTarget() const;
     bool isConstructed() const;
+    X_SharedDBAnimationContainer * accessAnimationContainer();
+    X_SharedDBShootingTarget * accessShootingTarget(int a0) const;
+    bool areDynamicShadowEnabled() const;
+    bool areShadowsEnabled() const;
+    static void setCharacterVariations(int a0);
+    bool usesAlternativeCamera() const;
 };
 }

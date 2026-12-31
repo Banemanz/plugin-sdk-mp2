@@ -9,6 +9,7 @@ constexpr plugin::Binding bindings[]={
     {"?getMaterialIndex@X_SharedDBShootingTarget@@QBEHXZ",0x16110,0xc344418b,0xffffffff},
     {"?getNoPenetrationMultiplier@X_SharedDBShootingTarget@@QBEMXZ",0x26e40,0xc32041d9,0xffffffff},
     {"?isConstructed@X_SharedDBShootingTarget@@QBE_NXZ",0x9890,0xc350418a,0xffffffff},
+    {"?setMaterialIndex@X_SharedDBShootingTarget@@QAEXH@Z",0x22210,0x0424448b,0xffffffff},
 };
 }
 bool X_SharedDBShootingTarget::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -31,5 +32,9 @@ float X_SharedDBShootingTarget::getNoPenetrationMultiplier() const {
 bool X_SharedDBShootingTarget::isConstructed() const {
     using Fn=bool (__thiscall*)(X_SharedDBShootingTarget const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[4]))(this);
+}
+void X_SharedDBShootingTarget::setMaterialIndex(int a0) {
+    using Fn=void (__thiscall*)(X_SharedDBShootingTarget*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[5]))(this, a0);
 }
 }

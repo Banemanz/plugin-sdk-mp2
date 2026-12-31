@@ -21,5 +21,13 @@ public:
     void setViewport(P_Map * a0);
     M_Matrix4Template<float> const & getProjectionMatrix() const;
     M_Matrix4Template<float> const & getViewportMatrix() const;
+    static bool getForceEntireViewport();
+    char const * getObjectTypeDirect() const;
+    M_Vector3Template<float> const & getViewPlaneRay(float a0, float a1);
+    M_Matrix4x3Template<float> const & getViewconeMatrix() const;
+    M_Vector3Template<float> const & getViewportCoordinate(M_Vector3Template<float> const & a0);
+    bool isSphereInsideViewVolume(M_Vector3Template<float> const & a0, float a1) const;
+    static void setForceEntireViewport(bool a0);
+    bool usesGuardBandClipping() const;
 };
 }

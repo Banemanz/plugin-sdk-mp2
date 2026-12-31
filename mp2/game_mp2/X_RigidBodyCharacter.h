@@ -13,5 +13,7 @@ public:
     X_RuntimeCharacterBase * getRuntimeCharacterBase();
     bool isConstructed() const;
     bool isGeometricDirect() const;
+    void getCapsuleExtent(M_Vector3Template<float> & a0, M_Vector3Template<float> & a1, float & a2) const;
+    void setCollisionMask(bool a0, bool a1, bool a2, bool a3);
 };
 }

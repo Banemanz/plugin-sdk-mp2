@@ -38,5 +38,7 @@ public:
     void reloadAsMuchAsPossible();
     bool shouldPickupAmmo(int a0) const;
     void usePrimaryWeapon(bool a0) const;
+    void setBoneOffsets(M_Matrix4x3Template<float> const & a0, M_Matrix4x3Template<float> const & a1);
+    void setSniperZoomOn(bool a0, bool a1);
 };
 }

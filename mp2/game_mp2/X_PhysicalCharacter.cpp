@@ -12,6 +12,7 @@ constexpr plugin::Binding bindings[]={
     {"?isHidden@X_PhysicalCharacter@@QBE_NXZ",0x1b8b0,0xc314418a,0xffffffff},
     {"?isInCinematicMode@X_PhysicalCharacter@@QBE_NXZ",0xccd0,0xc316418a,0xffffffff},
     {"?isStandingOnTopOfAnotherCharacterOrDynamicObject@X_PhysicalCharacter@@QBE_NXZ",0xcd50,0xe904498b,0xffffffff},
+    {"?isStandingOnTopOfDynamicObject@X_PhysicalCharacter@@QBE_NAAV?$M_Vector3Template@M@@@Z",0xcd60,0x8bf18b56,0xffffffff},
 };
 }
 bool X_PhysicalCharacter::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -46,5 +47,9 @@ bool X_PhysicalCharacter::isInCinematicMode() const {
 bool X_PhysicalCharacter::isStandingOnTopOfAnotherCharacterOrDynamicObject() const {
     using Fn=bool (__thiscall*)(X_PhysicalCharacter const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[7]))(this);
+}
+bool X_PhysicalCharacter::isStandingOnTopOfDynamicObject(M_Vector3Template<float> & a0) const {
+    using Fn=bool (__thiscall*)(X_PhysicalCharacter const*, M_Vector3Template<float> &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this, a0);
 }
 }

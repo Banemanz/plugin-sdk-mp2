@@ -14,6 +14,12 @@ constexpr plugin::Binding bindings[]={
     {"?isKeyframed@X_PhysicalDynamicObject@@QBE_NXZ",0x1bf20,0xc306418a,0xffffffff},
     {"?applySpeedLimits@X_PhysicalDynamicObject@@QAEXXZ",0x1c070,0x79e9098b,0xffffffff},
     {"?collidesAgainstCharacters@X_PhysicalDynamicObject@@QBE_NXZ",0x1bf10,0xc305418a,0xffffffff},
+    {"?getCurrentTransformation@X_PhysicalDynamicObject@@QBEXAAV?$M_Matrix4x3Template@M@@@Z",0x1bf30,0x018b098b,0xffffffff},
+    {"?getCurrentVelocity@X_PhysicalDynamicObject@@QBEXAAV?$M_Vector3Template@M@@0@Z",0x1bfc0,0x83ec8b55,0xffffffff},
+    {"?getPointVelocity@X_PhysicalDynamicObject@@QBEXAAV?$M_Vector3Template@M@@ABV2@11@Z",0x1c2b0,0x8b0cec83,0xffffffff},
+    {"?getPointVelocity@X_PhysicalDynamicObject@@QBEXAAV?$M_Vector3Template@M@@ABV2@@Z",0x1bf70,0x83ec8b55,0xffffffff},
+    {"?setState@X_PhysicalDynamicObject@@QAEX_N000@Z",0x1c590,0x5330ec83,0xffffffff},
+    {"?setVelocities@X_PhysicalDynamicObject@@QAEXAAV?$M_Vector3Template@M@@0ABV?$M_Matrix4x3Template@M@@M@Z",0x1c110,0x1024448b,0xffffffff},
 };
 }
 bool X_PhysicalDynamicObject::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -56,5 +62,29 @@ void X_PhysicalDynamicObject::applySpeedLimits() {
 bool X_PhysicalDynamicObject::collidesAgainstCharacters() const {
     using Fn=bool (__thiscall*)(X_PhysicalDynamicObject const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this);
+}
+void X_PhysicalDynamicObject::getCurrentTransformation(M_Matrix4x3Template<float> & a0) const {
+    using Fn=void (__thiscall*)(X_PhysicalDynamicObject const*, M_Matrix4x3Template<float> &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(this, a0);
+}
+void X_PhysicalDynamicObject::getCurrentVelocity(M_Vector3Template<float> & a0, M_Vector3Template<float> & a1) const {
+    using Fn=void (__thiscall*)(X_PhysicalDynamicObject const*, M_Vector3Template<float> &, M_Vector3Template<float> &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[11]))(this, a0, a1);
+}
+void X_PhysicalDynamicObject::getPointVelocity(M_Vector3Template<float> & a0, M_Vector3Template<float> const & a1, M_Vector3Template<float> const & a2, M_Vector3Template<float> const & a3) const {
+    using Fn=void (__thiscall*)(X_PhysicalDynamicObject const*, M_Vector3Template<float> &, M_Vector3Template<float> const &, M_Vector3Template<float> const &, M_Vector3Template<float> const &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[12]))(this, a0, a1, a2, a3);
+}
+void X_PhysicalDynamicObject::getPointVelocity(M_Vector3Template<float> & a0, M_Vector3Template<float> const & a1) const {
+    using Fn=void (__thiscall*)(X_PhysicalDynamicObject const*, M_Vector3Template<float> &, M_Vector3Template<float> const &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[13]))(this, a0, a1);
+}
+void X_PhysicalDynamicObject::setState(bool a0, bool a1, bool a2, bool a3) {
+    using Fn=void (__thiscall*)(X_PhysicalDynamicObject*, bool, bool, bool, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[14]))(this, a0, a1, a2, a3);
+}
+void X_PhysicalDynamicObject::setVelocities(M_Vector3Template<float> & a0, M_Vector3Template<float> & a1, M_Matrix4x3Template<float> const & a2, float a3) {
+    using Fn=void (__thiscall*)(X_PhysicalDynamicObject*, M_Vector3Template<float> &, M_Vector3Template<float> &, M_Matrix4x3Template<float> const &, float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[15]))(this, a0, a1, a2, a3);
 }
 }

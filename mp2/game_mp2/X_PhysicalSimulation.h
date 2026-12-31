@@ -2,6 +2,7 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native view. Never allocate, delete, inherit, or use sizeof as native size.
+class X_RigidBodyCollector;
 class X_PhysicalSimulation {
 public:
     X_PhysicalSimulation()=delete;
@@ -15,5 +16,6 @@ public:
     float getMinStep() const;
     float getTolerance() const;
     bool isConstructed() const;
+    X_RigidBodyCollector * getArbitraryRigidBodyCollector() const;
 };
 }

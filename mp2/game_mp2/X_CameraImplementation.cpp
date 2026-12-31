@@ -19,6 +19,9 @@ constexpr plugin::Binding bindings[]={
     {"?isParentedPathActive@X_CameraImplementation@@UBE_NXZ",0xe10a0,0x8361418b,0xffffffff},
     {"?isSkippable@X_CameraImplementation@@UBE_NXZ",0xe1070,0x8bf18b56,0xffffffff},
     {"?parentedToPlayer@X_CameraImplementation@@UBE_NXZ",0xe1040,0x3361518b,0xffffffff},
+    {"?getParentTransform@X_CameraImplementation@@UBEXAAV?$M_Matrix4x3Template@M@@@Z",0xe11d0,0x83f18b56,0xffffffff},
+    {"?getScaledPositionDelta@X_CameraImplementation@@UBEXAAV?$M_Vector3Template@M@@ABV2@@Z",0xe1e20,0x8bf18b56,0xffffffff},
+    {"?setBulletTimePeak@X_CameraImplementation@@UAEX_N@Z",0xe1160,0x0424448a,0xffffffff},
 };
 }
 bool X_CameraImplementation::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -81,5 +84,17 @@ bool X_CameraImplementation::isSkippableDirect() const {
 bool X_CameraImplementation::parentedToPlayerDirect() const {
     using Fn=bool (__thiscall*)(X_CameraImplementation const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[14]))(this);
+}
+void X_CameraImplementation::getParentTransformDirect(M_Matrix4x3Template<float> & a0) const {
+    using Fn=void (__thiscall*)(X_CameraImplementation const*, M_Matrix4x3Template<float> &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[15]))(this, a0);
+}
+void X_CameraImplementation::getScaledPositionDeltaDirect(M_Vector3Template<float> & a0, M_Vector3Template<float> const & a1) const {
+    using Fn=void (__thiscall*)(X_CameraImplementation const*, M_Vector3Template<float> &, M_Vector3Template<float> const &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[16]))(this, a0, a1);
+}
+void X_CameraImplementation::setBulletTimePeakDirect(bool a0) {
+    using Fn=void (__thiscall*)(X_CameraImplementation*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[17]))(this, a0);
 }
 }

@@ -2,6 +2,7 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native object view. No native size, inheritance or allocation implied.
+class X_RigidBody;
 class X_LevelRuntimeRoomContainer {
 public:
     X_LevelRuntimeRoomContainer()=delete;
@@ -13,5 +14,7 @@ public:
     int getRooms() const;
     P_VirtualObject * getStaticMesh(int a0) const;
     int getStaticMeshes() const;
+    X_RigidBody * getStaticMeshRigidBody(int a0) const;
+    bool isConstructed() const;
 };
 }

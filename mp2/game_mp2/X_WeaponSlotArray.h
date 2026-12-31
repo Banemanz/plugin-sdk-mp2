@@ -22,5 +22,6 @@ public:
     bool isWeaponInSlotValid(unsigned int a0, unsigned int a1) const;
     bool setSlot(unsigned int a0);
     bool setSlotWithWeaponID(int a0, bool a1);
+    int getNextValidWeapon(unsigned int a0, unsigned int a1, unsigned int a2) const;
 };
 }

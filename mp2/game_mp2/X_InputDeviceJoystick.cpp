@@ -13,6 +13,10 @@ constexpr plugin::Binding bindings[]={
     {"?isPressed@X_InputDeviceJoystick@@QBE_NH@Z",0x4030,0x0424448b,0xffffffff},
     {"?isReleased@X_InputDeviceJoystick@@QBE_NH@Z",0x40b0,0x4c8bc18b,0xffffffff},
     {"?isSingleClicked@X_InputDeviceJoystick@@QBE_NH@Z",0x4080,0x4c8bc18b,0xffffffff},
+    {"?setInvertY@X_InputDeviceJoystick@@QAEX_N@Z",0x4190,0x0424448a,0xffffffff},
+    {"?setPositionSensitivity@X_InputDeviceJoystick@@QAEXM@Z",0x4120,0x0424448b,0xffffffff},
+    {"?setProgramFocus@X_InputDeviceJoystick@@UAEXXZ",0x4010,0x8b09418b,0xffffffff},
+    {"?setRotationSensitivity@X_InputDeviceJoystick@@QAEXM@Z",0x4170,0x0424448b,0xffffffff},
 };
 }
 bool X_InputDeviceJoystick::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -51,5 +55,21 @@ bool X_InputDeviceJoystick::isReleased(int a0) const {
 bool X_InputDeviceJoystick::isSingleClicked(int a0) const {
     using Fn=bool (__thiscall*)(X_InputDeviceJoystick const*, int);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this, a0);
+}
+void X_InputDeviceJoystick::setInvertY(bool a0) {
+    using Fn=void (__thiscall*)(X_InputDeviceJoystick*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this, a0);
+}
+void X_InputDeviceJoystick::setPositionSensitivity(float a0) {
+    using Fn=void (__thiscall*)(X_InputDeviceJoystick*, float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(this, a0);
+}
+void X_InputDeviceJoystick::setProgramFocusDirect() {
+    using Fn=void (__thiscall*)(X_InputDeviceJoystick*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[11]))(this);
+}
+void X_InputDeviceJoystick::setRotationSensitivity(float a0) {
+    using Fn=void (__thiscall*)(X_InputDeviceJoystick*, float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[12]))(this, a0);
 }
 }

@@ -8,6 +8,7 @@ constexpr plugin::Binding bindings[]={
     {"?getProperties@X_Sound@@QBEPBVX_SharedDBSoundSound@@XZ",0x176e0,0x0292818b,0xffffffff},
     {"?getSoundIndex@X_Sound@@QBEHXZ",0x17700,0x028e818b,0xffffffff},
     {"?isConstructed@X_Sound@@QBE_NXZ",0x176c0,0x026d818a,0xffffffff},
+    {"?setProperties@X_Sound@@QAEXPBVX_SharedDBSoundSound@@@Z",0x176d0,0x0424448b,0xffffffff},
 };
 }
 bool X_Sound::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -26,5 +27,9 @@ int X_Sound::getSoundIndex() const {
 bool X_Sound::isConstructed() const {
     using Fn=bool (__thiscall*)(X_Sound const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[3]))(this);
+}
+void X_Sound::setProperties(X_SharedDBSoundSound const * a0) {
+    using Fn=void (__thiscall*)(X_Sound*, X_SharedDBSoundSound const *);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[4]))(this, a0);
 }
 }

@@ -13,5 +13,6 @@ public:
     void invalidateNormals();
     bool isLocked();
     void setNormalsValid();
+    bool areNormalsValid() const;
 };
 }

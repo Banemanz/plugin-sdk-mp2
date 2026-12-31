@@ -1,5 +1,7 @@
 # General-purpose SDK continuation
 
+Current symbol-first scope: 302 class pairs / 2,540 typed methods. The existing-class continuation covers the conservative generator's remaining straightforward signatures; see [EXISTING_CLASS_HANDOFF.md](EXISTING_CLASS_HANDOFF.md). Next recover the more complex named contracts (native allocators, constructor/destructor ownership, by-value types, containers, enums, pointer adjustments, nonpublic exports and action semantics), and validate the full merged build and actual game before guessing unlabelled code.
+
 **Current user priority: named symbols first.** The index covers all 7,814 named exports in the supplied original 20 engine DLLs and 1,856 main EXE imports. Current typed scope is 302 class pairs / 1,928 bindings. Read [NAMED_SYMBOLS_HANDOFF.md](NAMED_SYMBOLS_HANDOFF.md); use `tools/symbol_coverage.py` and extend existing classes additively for remaining straightforward signatures before recovering complex ABI contracts or unlabelled code. Do not infer ownership, native object size or player globals from a name alone. Full merged and runtime validation remain outstanding.
 
 Current registry continuation: 176 class pairs / 1,392 verified catalog entries, read-only character pool enumeration and validated named character lookup. See [REGISTRY_HANDOFF.md](REGISTRY_HANDOFF.md). Validate against the actual game, establish human-player identity, and recover additional typed entity pools and native lifetimes before publishing spawning interfaces.

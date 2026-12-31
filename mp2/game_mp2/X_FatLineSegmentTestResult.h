@@ -12,5 +12,7 @@ public:
     float getCollisionDistance() const;
     bool hasCollided() const;
     bool isConstructed() const;
+    void setCollisionDistance(float a0);
+    void setHasCollided(bool a0);
 };
 }

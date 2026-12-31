@@ -15,6 +15,8 @@ constexpr plugin::Binding bindings[]={
     {"?isInterpolationEnabled@X_SharedDBParticle@@QBE_NXZ",0x160c0,0xc337418a,0xffffffff},
     {"?isLoopingEnabled@X_SharedDBParticle@@QBE_NXZ",0x160b0,0xc336418a,0xffffffff},
     {"?isSortingEnabled@X_SharedDBParticle@@QBE_NXZ",0x26e80,0xc335418a,0xffffffff},
+    {"?setParticleDetail@X_SharedDBParticle@@SIXH@Z",0x16120,0xd8780d89,0x0000ffff},
+    {"?usesSecondaryRoomUpdate@X_SharedDBParticle@@QBE_NXZ",0x160e0,0xc348418a,0xffffffff},
 };
 }
 bool X_SharedDBParticle::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -61,5 +63,13 @@ bool X_SharedDBParticle::isLoopingEnabled() const {
 bool X_SharedDBParticle::isSortingEnabled() const {
     using Fn=bool (__thiscall*)(X_SharedDBParticle const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(this);
+}
+void X_SharedDBParticle::setParticleDetail(int a0) {
+    using Fn=void (__fastcall*)(int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[11]))(a0);
+}
+bool X_SharedDBParticle::usesSecondaryRoomUpdate() const {
+    using Fn=bool (__thiscall*)(X_SharedDBParticle const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[12]))(this);
 }
 }

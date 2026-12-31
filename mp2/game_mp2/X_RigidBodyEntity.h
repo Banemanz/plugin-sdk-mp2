@@ -21,5 +21,9 @@ public:
     void applySpeedLimits();
     void forceActivate();
     void forceDeactivate();
+    void getAABBDirect(M_Vector3Template<float> & a0, M_Vector3Template<float> & a1) const;
+    void getCenterOfMassInWorldSpace(M_Vector3Template<float> & a0) const;
+    void getDisplayToWorldTransformDirect(M_Matrix4x3Template<float> & a0) const;
+    void setDisplayToWorldTransformDirect(M_Matrix4x3Template<float> const & a0);
 };
 }

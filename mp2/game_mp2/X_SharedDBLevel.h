@@ -15,5 +15,23 @@ public:
     float getFogStart() const;
     M_Vector3Template<float> const & getUpVector() const;
     bool isFoggingEnabled() const;
+    int getDebrisProjectileCountInLevel() const;
+    int getDebrisProjectileCountPerRoom() const;
+    float getEnemyTimeBonus() const;
+    M_Vector3Template<float> const & getGravity() const;
+    int getHardcoreDeaths() const;
+    float getHardcoreHealth() const;
+    float getHardcoreTime() const;
+    int getMaximumDeaths() const;
+    float getMaximumHealth() const;
+    float getMaximumTime() const;
+    int getMinimumDeaths() const;
+    float getMinimumHealth() const;
+    float getMinimumTime() const;
+    float getPlayTime() const;
+    int getSingleLevelInitMessageCount() const;
+    bool isConstructed() const;
+    bool isExitLevel() const;
+    bool isStartupLevel() const;
 };
 }

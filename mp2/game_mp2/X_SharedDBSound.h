@@ -16,5 +16,6 @@ public:
     int getSoundMaterialCount() const;
     static int getSoundVariations();
     bool isConstructed() const;
+    static void setSoundVariations(int a0);
 };
 }

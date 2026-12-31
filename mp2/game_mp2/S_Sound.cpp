@@ -42,6 +42,14 @@ constexpr plugin::Binding bindings[]={
     {"?setRepeatCount@S_Sound@@QAEII@Z",0x8550,0x0424448b,0xffffffff},
     {"?setVolume@S_Sound@@QAEMM@Z",0x85c0,0x2444d951,0xffffffff},
     {"?setVolumeTrackingInterval@S_Sound@@QAEXM@Z",0x86d0,0x0424448b,0xffffffff},
+    {"?getObjectType@S_Sound@@UBEPBDXZ",0x1110,0x01029cb8,0x000000ff},
+    {"?setDialogue@S_Sound@@QAEX_N@Z",0x8730,0x0424448a,0xffffffff},
+    {"?setID@S_Sound@@QAEXH@Z",0x82c0,0x0424448b,0xffffffff},
+    {"?setLoopEnd@S_Sound@@QAEXI@Z",0x8430,0x0424448b,0xffffffff},
+    {"?setLoopStart@S_Sound@@QAEXI@Z",0x8400,0x0424448b,0xffffffff},
+    {"?setPlayStart@S_Sound@@QAEXI@Z",0x83e0,0x0424448b,0xffffffff},
+    {"?setPlayingPosition@S_Sound@@QAEXI@Z",0x82e0,0x4968ff6a,0x00ffffff},
+    {"?setType@S_Sound@@QAEII@Z",0x8590,0x0424548b,0xffffffff},
 };
 }
 bool S_Sound::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -196,5 +204,37 @@ float S_Sound::setVolume(float a0) {
 void S_Sound::setVolumeTrackingInterval(float a0) {
     using Fn=void (__thiscall*)(S_Sound*, float);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[37]))(this, a0);
+}
+char const * S_Sound::getObjectTypeDirect() const {
+    using Fn=char const * (__thiscall*)(S_Sound const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[38]))(this);
+}
+void S_Sound::setDialogue(bool a0) {
+    using Fn=void (__thiscall*)(S_Sound*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[39]))(this, a0);
+}
+void S_Sound::setID(int a0) {
+    using Fn=void (__thiscall*)(S_Sound*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[40]))(this, a0);
+}
+void S_Sound::setLoopEnd(unsigned int a0) {
+    using Fn=void (__thiscall*)(S_Sound*, unsigned int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[41]))(this, a0);
+}
+void S_Sound::setLoopStart(unsigned int a0) {
+    using Fn=void (__thiscall*)(S_Sound*, unsigned int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[42]))(this, a0);
+}
+void S_Sound::setPlayStart(unsigned int a0) {
+    using Fn=void (__thiscall*)(S_Sound*, unsigned int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[43]))(this, a0);
+}
+void S_Sound::setPlayingPosition(unsigned int a0) {
+    using Fn=void (__thiscall*)(S_Sound*, unsigned int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[44]))(this, a0);
+}
+unsigned int S_Sound::setType(unsigned int a0) {
+    using Fn=unsigned int (__thiscall*)(S_Sound*, unsigned int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[45]))(this, a0);
 }
 }

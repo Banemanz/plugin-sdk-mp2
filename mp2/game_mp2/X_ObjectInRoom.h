@@ -12,5 +12,7 @@ public:
     X_ObjectInRoom * getNextObjectInRoom() const;
     X_LevelRuntimeObjectBase * getParentObject() const;
     X_LevelRuntimeRoom * getParentRoom() const;
+    X_ObjectInRoom * getPreviousObjectInRoom() const;
+    bool isLinked() const;
 };
 }

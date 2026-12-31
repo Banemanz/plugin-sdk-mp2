@@ -13,6 +13,8 @@ constexpr plugin::Binding bindings[]={
     {"?getUniqueID@P_MaterialInfo@@QBEIXZ",0xbdc0,0xc340418b,0xffffffff},
     {"?getUsableCount@P_MaterialInfo@@SIHXZ",0xbe30,0x06159ca1,0x000000ff},
     {"?hasNewMaterialInfosBeenCreated@P_MaterialInfo@@SI_NXZ",0xbe40,0x0615a8a0,0x000000ff},
+    {"?usesTextureProjection@P_MaterialInfo@@QBE_NH@Z",0x227f0,0x4c8bc18b,0xffffffff},
+    {"?usesTextureTransformation@P_MaterialInfo@@QBE_NH@Z",0x227d0,0x4c8bc18b,0xffffffff},
 };
 }
 bool P_MaterialInfo::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -51,5 +53,13 @@ int P_MaterialInfo::getUsableCount() {
 bool P_MaterialInfo::hasNewMaterialInfosBeenCreated() {
     using Fn=bool (__fastcall*)();
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))();
+}
+bool P_MaterialInfo::usesTextureProjection(int a0) const {
+    using Fn=bool (__thiscall*)(P_MaterialInfo const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this, a0);
+}
+bool P_MaterialInfo::usesTextureTransformation(int a0) const {
+    using Fn=bool (__thiscall*)(P_MaterialInfo const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(this, a0);
 }
 }

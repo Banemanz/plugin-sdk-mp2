@@ -2,6 +2,7 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native object view. No native size, inheritance or allocation implied.
+class P_Camera;
 class P_VirtualLight {
 public:
     P_VirtualLight()=delete;
@@ -13,5 +14,12 @@ public:
     int getSceneIndex() const;
     static unsigned int getMaximumLightsPerObject();
     static void setMaximumLightsPerObject(unsigned int a0);
+    float getBoundingRadiusDirect();
+    int getIndex() const;
+    static int getLightCount();
+    char const * getObjectTypeDirect() const;
+    bool isInsideViewVolumeDirect(P_Camera * a0);
+    void setCollisionGroupDirect(int a0);
+    void setCollisionMaskDirect(unsigned int a0);
 };
 }

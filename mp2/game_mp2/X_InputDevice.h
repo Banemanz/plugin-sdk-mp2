@@ -11,5 +11,6 @@ public:
     static bool IsAvailable(const char* decoratedName=nullptr) noexcept;
     static float getDoubleClickSpeed();
     bool isConstructed() const;
+    static void setDoubleClickSpeed(float a0);
 };
 }

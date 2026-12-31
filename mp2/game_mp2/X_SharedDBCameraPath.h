@@ -19,5 +19,6 @@ public:
     bool isAbortable() const;
     bool isConstructed() const;
     bool isSkippable() const;
+    bool usesGameTime() const;
 };
 }

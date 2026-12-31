@@ -21,5 +21,7 @@ public:
     bool isInterpolationEnabled() const;
     bool isLoopingEnabled() const;
     bool isSortingEnabled() const;
+    static void setParticleDetail(int a0);
+    bool usesSecondaryRoomUpdate() const;
 };
 }

@@ -14,5 +14,6 @@ public:
     int getMaterialIndex() const;
     float getNoPenetrationMultiplier() const;
     bool isConstructed() const;
+    void setMaterialIndex(int a0);
 };
 }

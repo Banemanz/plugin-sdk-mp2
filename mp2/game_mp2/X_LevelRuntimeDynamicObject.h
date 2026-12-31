@@ -22,5 +22,9 @@ public:
     float getBoundRadiusDirect() const;
     bool blocksExplosion() const;
     bool explosionAffects() const;
+    int getClassIDDirect() const;
+    bool isConstructed() const;
+    static void setDOMovedToInvalidPositionEnergyThresholdForSimulatedDOs(float a0);
+    static void setDOMovedToInvalidPositionVelocityThresholdForSimulatedDOs(float a0);
 };
 }

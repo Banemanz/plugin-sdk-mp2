@@ -1,0 +1,6 @@
+Local verification (Steam PC x86)
+- Original 20 engine DLL SHA-256 hashes match NamedSymbolModules.json.
+- Compared original sorted export identity with pinned canonical 1,928 typed method coverage.
+- Generated 612 additional public straightforward method candidates in 103 existing classes; all source rows are derived from exact original decorated names, code RVAs and masked prefixes.
+- 103 class implementation fixtures and one combined header compiled successfully as i686-pc-windows-msvc C++17 COFF with clang++; fixtures contain the 902 previous straightforward signatures in those classes plus additions.
+- Fixture compilation does not prove the actual merged repository compiles, nor prove runtime behavior or native lifecycle. Remote integration separately checks base tables, duplicate overloads, exact class/module identity and original file preservation. No original game binaries distributed. No GitHub Actions minutes consumed.

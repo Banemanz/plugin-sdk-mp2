@@ -11,5 +11,6 @@ public:
     static bool IsAvailable(const char* decoratedName=nullptr) noexcept;
     bool isConstructed() const;
     static bool isDemoVersion();
+    static void setDemoVersion(bool a0);
 };
 }

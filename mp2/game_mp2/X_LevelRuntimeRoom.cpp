@@ -16,6 +16,25 @@ constexpr plugin::Binding bindings[]={
     {"?getStaticMesh@X_LevelRuntimeRoom@@QBEPAVP_VirtualObject@@H@Z",0x4cd0,0xff14498b,0xffffffff},
     {"?getStaticMeshCount@X_LevelRuntimeRoom@@QBEHXZ",0x4cc0,0x000001b8,0xffffffff},
     {"?usesSkyBoxMaterial@X_LevelRuntimeRoom@@QBE_NXZ",0x4c80,0x0096818a,0xffffffff},
+    {"?getBoundingSphereRadius@X_LevelRuntimeRoom@@QBEMXZ",0x5bb0,0x8d18ec83,0xffffffff},
+    {"?getDebugCapsule@X_LevelRuntimeRoom@@QBEABVX_DebugCapsule@@H@Z",0x58a0,0x0424448b,0xffffffff},
+    {"?getDebugCapsuleCount@X_LevelRuntimeRoom@@QBEHXZ",0x54c0,0x8568418b,0xffffffff},
+    {"?getDebugLine@X_LevelRuntimeRoom@@QBEABVX_DebugLine@@H@Z",0x5880,0x0424448b,0xffffffff},
+    {"?getDebugLineCount@X_LevelRuntimeRoom@@QBEHXZ",0x5480,0x8558418b,0xffffffff},
+    {"?getDebugSphere@X_LevelRuntimeRoom@@QBEABVX_DebugSphere@@H@Z",0x5890,0x0424448b,0xffffffff},
+    {"?getDebugSphereCount@X_LevelRuntimeRoom@@QBEHXZ",0x54a0,0x8578418b,0xffffffff},
+    {"?getDebugText@X_LevelRuntimeRoom@@QAEAAVX_DebugText@@H@Z",0x5c00,0x0088818b,0xffffffff},
+    {"?getDebugTextCount@X_LevelRuntimeRoom@@QBEHXZ",0x54e0,0x0088918b,0xffffffff},
+    {"?getDebugVisualization@X_LevelRuntimeRoom@@SI_NXZ",0x4de0,0x01a200a0,0x000000ff},
+    {"?getNextContainedObject@X_LevelRuntimeRoom@@QBEPAVX_LevelRuntimeObjectBase@@XZ",0x4cf0,0x8524418b,0xffffffff},
+    {"?getSoundEnvironment@X_LevelRuntimeRoom@@QBEPBVX_SharedDBSoundEnvironment@@XZ",0x4dc0,0x0098818b,0xffffffff},
+    {"?getVisitedFlag@X_LevelRuntimeRoom@@QBE_NXZ",0x4da0,0x009c818a,0xffffffff},
+    {"?isConnectedTo@X_LevelRuntimeRoom@@QBE_NPAV1@@Z",0x58b0,0x7c8b5755,0xffffffff},
+    {"?isConstructed@X_LevelRuntimeRoom@@QBE_NXZ",0x4c70,0xc350418a,0xffffffff},
+    {"?isInsideBoundingBox@X_LevelRuntimeRoom@@QBE_NABV?$M_Vector3Template@M@@@Z",0x4d10,0x0424548b,0xffffffff},
+    {"?setDebugVisualization@X_LevelRuntimeRoom@@SIX_N@Z",0x4dd0,0xa2000d88,0x0000ffff},
+    {"?setSoundEnvironment@X_LevelRuntimeRoom@@QAEXPBVX_SharedDBSoundEnvironment@@@Z",0x4db0,0x0424448b,0xffffffff},
+    {"?setVisitedFlag@X_LevelRuntimeRoom@@QAEX_N@Z",0x4d90,0x0424448a,0xffffffff},
 };
 }
 bool X_LevelRuntimeRoom::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -66,5 +85,81 @@ int X_LevelRuntimeRoom::getStaticMeshCount() const {
 bool X_LevelRuntimeRoom::usesSkyBoxMaterial() const {
     using Fn=bool (__thiscall*)(X_LevelRuntimeRoom const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[11]))(this);
+}
+float X_LevelRuntimeRoom::getBoundingSphereRadius() const {
+    using Fn=float (__thiscall*)(X_LevelRuntimeRoom const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[12]))(this);
+}
+X_DebugCapsule const & X_LevelRuntimeRoom::getDebugCapsule(int a0) const {
+    using Fn=X_DebugCapsule const & (__thiscall*)(X_LevelRuntimeRoom const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[13]))(this, a0);
+}
+int X_LevelRuntimeRoom::getDebugCapsuleCount() const {
+    using Fn=int (__thiscall*)(X_LevelRuntimeRoom const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[14]))(this);
+}
+X_DebugLine const & X_LevelRuntimeRoom::getDebugLine(int a0) const {
+    using Fn=X_DebugLine const & (__thiscall*)(X_LevelRuntimeRoom const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[15]))(this, a0);
+}
+int X_LevelRuntimeRoom::getDebugLineCount() const {
+    using Fn=int (__thiscall*)(X_LevelRuntimeRoom const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[16]))(this);
+}
+X_DebugSphere const & X_LevelRuntimeRoom::getDebugSphere(int a0) const {
+    using Fn=X_DebugSphere const & (__thiscall*)(X_LevelRuntimeRoom const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[17]))(this, a0);
+}
+int X_LevelRuntimeRoom::getDebugSphereCount() const {
+    using Fn=int (__thiscall*)(X_LevelRuntimeRoom const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[18]))(this);
+}
+X_DebugText & X_LevelRuntimeRoom::getDebugText(int a0) {
+    using Fn=X_DebugText & (__thiscall*)(X_LevelRuntimeRoom*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[19]))(this, a0);
+}
+int X_LevelRuntimeRoom::getDebugTextCount() const {
+    using Fn=int (__thiscall*)(X_LevelRuntimeRoom const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[20]))(this);
+}
+bool X_LevelRuntimeRoom::getDebugVisualization() {
+    using Fn=bool (__fastcall*)();
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[21]))();
+}
+X_LevelRuntimeObjectBase * X_LevelRuntimeRoom::getNextContainedObject() const {
+    using Fn=X_LevelRuntimeObjectBase * (__thiscall*)(X_LevelRuntimeRoom const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[22]))(this);
+}
+X_SharedDBSoundEnvironment const * X_LevelRuntimeRoom::getSoundEnvironment() const {
+    using Fn=X_SharedDBSoundEnvironment const * (__thiscall*)(X_LevelRuntimeRoom const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[23]))(this);
+}
+bool X_LevelRuntimeRoom::getVisitedFlag() const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeRoom const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[24]))(this);
+}
+bool X_LevelRuntimeRoom::isConnectedTo(X_LevelRuntimeRoom * a0) const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeRoom const*, X_LevelRuntimeRoom *);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[25]))(this, a0);
+}
+bool X_LevelRuntimeRoom::isConstructed() const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeRoom const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[26]))(this);
+}
+bool X_LevelRuntimeRoom::isInsideBoundingBox(M_Vector3Template<float> const & a0) const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeRoom const*, M_Vector3Template<float> const &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[27]))(this, a0);
+}
+void X_LevelRuntimeRoom::setDebugVisualization(bool a0) {
+    using Fn=void (__fastcall*)(bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[28]))(a0);
+}
+void X_LevelRuntimeRoom::setSoundEnvironment(X_SharedDBSoundEnvironment const * a0) {
+    using Fn=void (__thiscall*)(X_LevelRuntimeRoom*, X_SharedDBSoundEnvironment const *);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[29]))(this, a0);
+}
+void X_LevelRuntimeRoom::setVisitedFlag(bool a0) {
+    using Fn=void (__thiscall*)(X_LevelRuntimeRoom*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[30]))(this, a0);
 }
 }

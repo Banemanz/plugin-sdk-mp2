@@ -13,5 +13,6 @@ public:
     float getJumpingVelocity() const;
     M_Vector3Template<float> const & getVelocity() const;
     bool isConstructed() const;
+    void setJumpingVelocity(float a0);
 };
 }

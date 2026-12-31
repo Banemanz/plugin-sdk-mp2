@@ -12,5 +12,6 @@ public:
     M_Vector3Template<float> const & getGravity() const;
     bool isConstructed() const;
     void setGravity(M_Vector3Template<float> const & a0);
+    void setMaxSlopeAngleDirect(float a0);
 };
 }

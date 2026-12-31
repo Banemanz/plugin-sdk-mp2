@@ -80,6 +80,56 @@ constexpr plugin::Binding bindings[]={
     {"?setUseAnimationIndex@X_CharacterProperties@@QAEXH@Z",0x55cb0,0x0424448b,0xffffffff},
     {"?setUseHighShootDodge@X_CharacterProperties@@QAEX_N@Z",0x55f70,0x0424448a,0xffffffff},
     {"?setUsingBulletTime@X_CharacterProperties@@QAEX_N@Z",0x55f90,0x0424448a,0xffffffff},
+    {"?setAirborne@X_CharacterProperties@@QAEX_N@Z",0x558e0,0x0424448a,0xffffffff},
+    {"?setAlerted@X_CharacterProperties@@QAEX_N@Z",0xa66b0,0x0424448a,0xffffffff},
+    {"?setAnimationEnded@X_CharacterProperties@@QAEX_N@Z",0xa6670,0x0424448a,0xffffffff},
+    {"?setBeingPushed@X_CharacterProperties@@QAEX_N@Z",0x55f50,0x0424448a,0xffffffff},
+    {"?setCanCrossfadeToShootDodge@X_CharacterProperties@@QAEX_N@Z",0x55b50,0x0424448a,0xffffffff},
+    {"?setCanEndShootDodge@X_CharacterProperties@@QAEX_N@Z",0x55b60,0x0424448a,0xffffffff},
+    {"?setCanShootDodgeWithCurrentWeapon@X_CharacterProperties@@QAEX_N@Z",0x55b30,0x0424448a,0xffffffff},
+    {"?setCantPerformShootDodge@X_CharacterProperties@@QAEX_N@Z",0x55c60,0x0424448a,0xffffffff},
+    {"?setCombat@X_CharacterProperties@@QAEX_N@Z",0xa66c0,0x0424448a,0xffffffff},
+    {"?setCrosshairCollidesToMe@X_CharacterProperties@@QAEX_N@Z",0x55ff0,0x0424448a,0xffffffff},
+    {"?setCurrentSecondaryWeapon@X_CharacterProperties@@QAEXH@Z",0x55a50,0x0424448b,0xffffffff},
+    {"?setCurrentWeapon@X_CharacterProperties@@QAEXH@Z",0x55a10,0x0424448b,0xffffffff},
+    {"?setDamageFlashHitPoints@X_CharacterProperties@@QAEXM@Z",0x55fb0,0x0424448b,0xffffffff},
+    {"?setDamageType@X_CharacterProperties@@QAEXH@Z",0x55fd0,0x0424448b,0xffffffff},
+    {"?setDeathAnim@X_CharacterProperties@@QAEXH@Z",0x55e60,0x0424448b,0xffffffff},
+    {"?setDodging@X_CharacterProperties@@QAEX_N@Z",0x55b80,0x0424448a,0xffffffff},
+    {"?setDying@X_CharacterProperties@@QAEX_N@Z",0x55970,0x0424448a,0xffffffff},
+    {"?setFalling@X_CharacterProperties@@QAEX_N@Z",0x55900,0x0424448a,0xffffffff},
+    {"?setForceNextAnimationWithoutBlend@X_CharacterProperties@@QAEX_N@Z",0x56010,0x0424448a,0xffffffff},
+    {"?setGettingDamage@X_CharacterProperties@@QAEX_N@Z",0x55940,0x0424448a,0xffffffff},
+    {"?setGettingDamageFromAlly@X_CharacterProperties@@QAEX_N@Z",0x55950,0x0424448a,0xffffffff},
+    {"?setHasBulletTimeLeftToShootDodge@X_CharacterProperties@@QAEX_N@Z",0x55c20,0x0424448a,0xffffffff},
+    {"?setHasShootDodged@X_CharacterProperties@@QAEX_N@Z",0x55c40,0x0424448a,0xffffffff},
+    {"?setImpactDirection@X_CharacterProperties@@QAEXABV?$M_Vector3Template@M@@@Z",0x55e80,0x0424448b,0xffffffff},
+    {"?setImpactPosition@X_CharacterProperties@@QAEXABV?$M_Vector3Template@M@@@Z",0x55f00,0x0424448b,0xffffffff},
+    {"?setIsShooting@X_CharacterProperties@@QAEX_N@Z",0x55ad0,0x0424448a,0xffffffff},
+    {"?setKilledAnEnemy@X_CharacterProperties@@QAEX_N@Z",0x56060,0x0424448a,0xffffffff},
+    {"?setLastKnockDirection@X_CharacterProperties@@QAEXABV?$M_Vector3Template@M@@@Z",0x55cf0,0x0424448b,0xffffffff},
+    {"?setMeleeWeapon@X_CharacterProperties@@QAEXH@Z",0x55a90,0x0424448b,0xffffffff},
+    {"?setNextWeapon@X_CharacterProperties@@QAEXH@Z",0x55a30,0x0424448b,0xffffffff},
+    {"?setPlayGettingDamageAnimation@X_CharacterProperties@@QAEX_N@Z",0x55930,0x0424448a,0xffffffff},
+    {"?setPlayLandingAnimation@X_CharacterProperties@@QAEX_N@Z",0x55920,0x0424448a,0xffffffff},
+    {"?setPrimaryAiming@X_CharacterProperties@@QAEX_N@Z",0x7b740,0x0424448a,0xffffffff},
+    {"?setRagdollActive@X_CharacterProperties@@QAEX_N@Z",0x56030,0x0424448a,0xffffffff},
+    {"?setReloading@X_CharacterProperties@@QAEX_N@Z",0xa66a0,0x0424448a,0xffffffff},
+    {"?setSecondaryAiming@X_CharacterProperties@@QAEX_N@Z",0x559a0,0x0424448a,0xffffffff},
+    {"?setSecondaryWeaponInUse@X_CharacterProperties@@QAEXH@Z",0x55a70,0x0424448b,0xffffffff},
+    {"?setSelectedWeaponID@X_CharacterProperties@@QAEXH@Z",0x55f30,0x0424448b,0xffffffff},
+    {"?setSendOnActivateMessages@X_CharacterProperties@@QAEX_N@Z",0x55db0,0x0424448a,0xffffffff},
+    {"?setShootDodgeAnimationIndex@X_CharacterProperties@@QAEXHI@Z",0x55bc0,0x0824448b,0xffffffff},
+    {"?setShootDodgeFacingDirection@X_CharacterProperties@@QAEXM@Z",0x55be0,0x0424448b,0xffffffff},
+    {"?setShootDodging@X_CharacterProperties@@QAEX_N@Z",0x55ba0,0x0424448a,0xffffffff},
+    {"?setTakingAim@X_CharacterProperties@@QAEX_N@Z",0x55d90,0x0424448a,0xffffffff},
+    {"?setTransform@X_CharacterProperties@@QAEXABV?$M_Matrix4x3Template@M@@@Z",0x56310,0xe912c183,0xffffffff},
+    {"?setTryingToChangeWeapon@X_CharacterProperties@@QAEX_N@Z",0x55ab0,0x0424448a,0xffffffff},
+    {"?setTwoHandedAnimations@X_CharacterProperties@@QAEX_N@Z",0x55af0,0x0424448a,0xffffffff},
+    {"?setTwoHandedBoneGroups@X_CharacterProperties@@QAEX_N@Z",0x55b10,0x0424448a,0xffffffff},
+    {"?setUpdateRequired@X_CharacterProperties@@QAEX_N@Z",0x55e00,0x0424448a,0xffffffff},
+    {"?setWeaponChanged@X_CharacterProperties@@QAEX_N@Z",0x559f0,0x0424448a,0xffffffff},
+    {"?usingEmptyWeapon@X_CharacterProperties@@QBE_NXZ",0x56050,0x0092918b,0xffffffff},
 };
 }
 bool X_CharacterProperties::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -386,5 +436,205 @@ void X_CharacterProperties::setUseHighShootDodge(bool a0) {
 void X_CharacterProperties::setUsingBulletTime(bool a0) {
     using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[75]))(this, a0);
+}
+void X_CharacterProperties::setAirborne(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[76]))(this, a0);
+}
+void X_CharacterProperties::setAlerted(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[77]))(this, a0);
+}
+void X_CharacterProperties::setAnimationEnded(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[78]))(this, a0);
+}
+void X_CharacterProperties::setBeingPushed(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[79]))(this, a0);
+}
+void X_CharacterProperties::setCanCrossfadeToShootDodge(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[80]))(this, a0);
+}
+void X_CharacterProperties::setCanEndShootDodge(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[81]))(this, a0);
+}
+void X_CharacterProperties::setCanShootDodgeWithCurrentWeapon(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[82]))(this, a0);
+}
+void X_CharacterProperties::setCantPerformShootDodge(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[83]))(this, a0);
+}
+void X_CharacterProperties::setCombat(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[84]))(this, a0);
+}
+void X_CharacterProperties::setCrosshairCollidesToMe(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[85]))(this, a0);
+}
+void X_CharacterProperties::setCurrentSecondaryWeapon(int a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[86]))(this, a0);
+}
+void X_CharacterProperties::setCurrentWeapon(int a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[87]))(this, a0);
+}
+void X_CharacterProperties::setDamageFlashHitPoints(float a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[88]))(this, a0);
+}
+void X_CharacterProperties::setDamageType(int a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[89]))(this, a0);
+}
+void X_CharacterProperties::setDeathAnim(int a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[90]))(this, a0);
+}
+void X_CharacterProperties::setDodging(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[91]))(this, a0);
+}
+void X_CharacterProperties::setDying(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[92]))(this, a0);
+}
+void X_CharacterProperties::setFalling(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[93]))(this, a0);
+}
+void X_CharacterProperties::setForceNextAnimationWithoutBlend(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[94]))(this, a0);
+}
+void X_CharacterProperties::setGettingDamage(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[95]))(this, a0);
+}
+void X_CharacterProperties::setGettingDamageFromAlly(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[96]))(this, a0);
+}
+void X_CharacterProperties::setHasBulletTimeLeftToShootDodge(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[97]))(this, a0);
+}
+void X_CharacterProperties::setHasShootDodged(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[98]))(this, a0);
+}
+void X_CharacterProperties::setImpactDirection(M_Vector3Template<float> const & a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, M_Vector3Template<float> const &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[99]))(this, a0);
+}
+void X_CharacterProperties::setImpactPosition(M_Vector3Template<float> const & a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, M_Vector3Template<float> const &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[100]))(this, a0);
+}
+void X_CharacterProperties::setIsShooting(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[101]))(this, a0);
+}
+void X_CharacterProperties::setKilledAnEnemy(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[102]))(this, a0);
+}
+void X_CharacterProperties::setLastKnockDirection(M_Vector3Template<float> const & a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, M_Vector3Template<float> const &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[103]))(this, a0);
+}
+void X_CharacterProperties::setMeleeWeapon(int a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[104]))(this, a0);
+}
+void X_CharacterProperties::setNextWeapon(int a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[105]))(this, a0);
+}
+void X_CharacterProperties::setPlayGettingDamageAnimation(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[106]))(this, a0);
+}
+void X_CharacterProperties::setPlayLandingAnimation(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[107]))(this, a0);
+}
+void X_CharacterProperties::setPrimaryAiming(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[108]))(this, a0);
+}
+void X_CharacterProperties::setRagdollActive(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[109]))(this, a0);
+}
+void X_CharacterProperties::setReloading(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[110]))(this, a0);
+}
+void X_CharacterProperties::setSecondaryAiming(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[111]))(this, a0);
+}
+void X_CharacterProperties::setSecondaryWeaponInUse(int a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[112]))(this, a0);
+}
+void X_CharacterProperties::setSelectedWeaponID(int a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[113]))(this, a0);
+}
+void X_CharacterProperties::setSendOnActivateMessages(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[114]))(this, a0);
+}
+void X_CharacterProperties::setShootDodgeAnimationIndex(int a0, unsigned int a1) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, int, unsigned int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[115]))(this, a0, a1);
+}
+void X_CharacterProperties::setShootDodgeFacingDirection(float a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[116]))(this, a0);
+}
+void X_CharacterProperties::setShootDodging(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[117]))(this, a0);
+}
+void X_CharacterProperties::setTakingAim(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[118]))(this, a0);
+}
+void X_CharacterProperties::setTransform(M_Matrix4x3Template<float> const & a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, M_Matrix4x3Template<float> const &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[119]))(this, a0);
+}
+void X_CharacterProperties::setTryingToChangeWeapon(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[120]))(this, a0);
+}
+void X_CharacterProperties::setTwoHandedAnimations(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[121]))(this, a0);
+}
+void X_CharacterProperties::setTwoHandedBoneGroups(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[122]))(this, a0);
+}
+void X_CharacterProperties::setUpdateRequired(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[123]))(this, a0);
+}
+void X_CharacterProperties::setWeaponChanged(bool a0) {
+    using Fn=void (__thiscall*)(X_CharacterProperties*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[124]))(this, a0);
+}
+bool X_CharacterProperties::usingEmptyWeapon() const {
+    using Fn=bool (__thiscall*)(X_CharacterProperties const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[125]))(this);
 }
 }

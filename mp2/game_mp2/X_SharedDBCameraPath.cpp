@@ -13,6 +13,7 @@ constexpr plugin::Binding bindings[]={
     {"?isAbortable@X_SharedDBCameraPath@@QBE_NXZ",0x18920,0xc344418a,0xffffffff},
     {"?isConstructed@X_SharedDBCameraPath@@QBE_NXZ",0x71a0,0xc35c418a,0xffffffff},
     {"?isSkippable@X_SharedDBCameraPath@@QBE_NXZ",0x3a00,0xc345418a,0xffffffff},
+    {"?usesGameTime@X_SharedDBCameraPath@@QBE_NXZ",0x71b0,0xc346418a,0xffffffff},
 };
 }
 bool X_SharedDBCameraPath::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -51,5 +52,9 @@ bool X_SharedDBCameraPath::isConstructed() const {
 bool X_SharedDBCameraPath::isSkippable() const {
     using Fn=bool (__thiscall*)(X_SharedDBCameraPath const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this);
+}
+bool X_SharedDBCameraPath::usesGameTime() const {
+    using Fn=bool (__thiscall*)(X_SharedDBCameraPath const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this);
 }
 }

@@ -13,5 +13,13 @@ public:
     bool canReceiveShadows() const;
     bool castNoShadows() const;
     bool isSkyBox() const;
+    int getAvailableInDetailLevels() const;
+    float getDefaultMaxEdgeLength() const;
+    unsigned int getDetailOffset() const;
+    unsigned int getSortPriority() const;
+    bool isConstructed() const;
+    bool isFresnel() const;
+    bool isMirror() const;
+    static void setMaterialVariations(int a0);
 };
 }

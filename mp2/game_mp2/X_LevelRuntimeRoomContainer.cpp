@@ -8,6 +8,8 @@ constexpr plugin::Binding bindings[]={
     {"?getRooms@X_LevelRuntimeRoomContainer@@QBEHXZ",0x8600,0x8504518b,0xffffffff},
     {"?getStaticMesh@X_LevelRuntimeRoomContainer@@QBEPAVP_VirtualObject@@H@Z",0x8790,0x8b14418b,0xffffffff},
     {"?getStaticMeshes@X_LevelRuntimeRoomContainer@@QBEHXZ",0x8620,0x8514518b,0xffffffff},
+    {"?getStaticMeshRigidBody@X_LevelRuntimeRoomContainer@@QBEPAVX_RigidBody@@H@Z",0x87a0,0x8b24418b,0xffffffff},
+    {"?isConstructed@X_LevelRuntimeRoomContainer@@QBE_NXZ",0x85b0,0x0080818a,0xffffffff},
 };
 }
 bool X_LevelRuntimeRoomContainer::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -26,5 +28,13 @@ P_VirtualObject * X_LevelRuntimeRoomContainer::getStaticMesh(int a0) const {
 int X_LevelRuntimeRoomContainer::getStaticMeshes() const {
     using Fn=int (__thiscall*)(X_LevelRuntimeRoomContainer const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[3]))(this);
+}
+X_RigidBody * X_LevelRuntimeRoomContainer::getStaticMeshRigidBody(int a0) const {
+    using Fn=X_RigidBody * (__thiscall*)(X_LevelRuntimeRoomContainer const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[4]))(this, a0);
+}
+bool X_LevelRuntimeRoomContainer::isConstructed() const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeRoomContainer const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[5]))(this);
 }
 }

@@ -10,6 +10,7 @@ constexpr plugin::Binding bindings[]={
     {"?getSoundMaterialCount@X_SharedDBSound@@QBEHXZ",0x27040,0xc32c418b,0xffffffff},
     {"?getSoundVariations@X_SharedDBSound@@SIHXZ",0x26e50,0x05f2aca1,0x000000ff},
     {"?isConstructed@X_SharedDBSound@@QBE_NXZ",0x2a800,0xc33c418a,0xffffffff},
+    {"?setSoundVariations@X_SharedDBSound@@SIXH@Z",0x26e60,0xf2ac0d89,0x0000ffff},
 };
 }
 bool X_SharedDBSound::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -36,5 +37,9 @@ int X_SharedDBSound::getSoundVariations() {
 bool X_SharedDBSound::isConstructed() const {
     using Fn=bool (__thiscall*)(X_SharedDBSound const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[5]))(this);
+}
+void X_SharedDBSound::setSoundVariations(int a0) {
+    using Fn=void (__fastcall*)(int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[6]))(a0);
 }
 }

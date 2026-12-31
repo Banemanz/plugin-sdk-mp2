@@ -15,5 +15,6 @@ public:
     int getDestinationRoomIndex() const;
     M_Vector3Template<float> const & getNormal() const;
     bool isConstructed() const;
+    M_Vector3Template<float> const * getConvexHullVertexArray() const;
 };
 }

@@ -12,6 +12,10 @@ constexpr plugin::Binding bindings[]={
     {"?getBoundRadius@X_LevelRuntimeDynamicObject@@UBEMXZ",0xc5e00,0xc0898b51,0xffffffff},
     {"?blocksExplosion@X_LevelRuntimeDynamicObject@@QBE_NXZ",0xc5ff0,0x0290898b,0xffffffff},
     {"?explosionAffects@X_LevelRuntimeDynamicObject@@QBE_NXZ",0xc5fc0,0x8bf18b56,0xffffffff},
+    {"?getClassID@X_LevelRuntimeDynamicObject@@UBEHXZ",0xce430,0x198594a1,0x000000ff},
+    {"?isConstructed@X_LevelRuntimeDynamicObject@@QBE_NXZ",0xc5b20,0x028f818a,0xffffffff},
+    {"?setDOMovedToInvalidPositionEnergyThresholdForSimulatedDOs@X_LevelRuntimeDynamicObject@@SIXM@Z",0xc5c90,0x0424448b,0xffffffff},
+    {"?setDOMovedToInvalidPositionVelocityThresholdForSimulatedDOs@X_LevelRuntimeDynamicObject@@SIXM@Z",0xc5ca0,0x0424448b,0xffffffff},
 };
 }
 bool X_LevelRuntimeDynamicObject::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -46,5 +50,21 @@ bool X_LevelRuntimeDynamicObject::blocksExplosion() const {
 bool X_LevelRuntimeDynamicObject::explosionAffects() const {
     using Fn=bool (__thiscall*)(X_LevelRuntimeDynamicObject const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[7]))(this);
+}
+int X_LevelRuntimeDynamicObject::getClassIDDirect() const {
+    using Fn=int (__thiscall*)(X_LevelRuntimeDynamicObject const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this);
+}
+bool X_LevelRuntimeDynamicObject::isConstructed() const {
+    using Fn=bool (__thiscall*)(X_LevelRuntimeDynamicObject const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this);
+}
+void X_LevelRuntimeDynamicObject::setDOMovedToInvalidPositionEnergyThresholdForSimulatedDOs(float a0) {
+    using Fn=void (__fastcall*)(float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(a0);
+}
+void X_LevelRuntimeDynamicObject::setDOMovedToInvalidPositionVelocityThresholdForSimulatedDOs(float a0) {
+    using Fn=void (__fastcall*)(float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[11]))(a0);
 }
 }

@@ -2,6 +2,7 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native object view. No native size, inheritance or allocation implied.
+class G_FColor;
 class P_Scene {
 public:
     P_Scene()=delete;
@@ -19,5 +20,12 @@ public:
     void setFogDensity(float a0);
     void setFogEnd(float a0);
     void setFogStart(float a0);
+    G_FColor const & getLineColor() const;
+    float getLineWidth2D() const;
+    void setAmbientColor(G_FColor const & a0);
+    void setAmbientColor(float a0, float a1, float a2);
+    void setLineColor(G_FColor const & a0);
+    void setLineColor(float a0, float a1, float a2);
+    void setLineWidth2D(float a0);
 };
 }

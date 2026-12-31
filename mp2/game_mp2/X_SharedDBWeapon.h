@@ -37,5 +37,9 @@ public:
     bool isAutoAimingAllowed() const;
     bool isConstructed() const;
     bool isShootDodgeAllowed() const;
+    bool usesLowerHearingGroup() const;
+    bool usesMultipleGunBones() const;
+    bool usesTwoHandedAnimations() const;
+    bool usesTwoHandedBones() const;
 };
 }

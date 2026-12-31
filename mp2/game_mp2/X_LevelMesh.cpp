@@ -13,6 +13,7 @@ constexpr plugin::Binding bindings[]={
     {"?getTextureAnimationFrameCount@X_LevelMesh@@QBEHXZ",0xa1a0,0x8b20418b,0xffffffff},
     {"?hasTextureAnimation@X_LevelMesh@@QBE_NXZ",0x9d20,0xc32c418a,0xffffffff},
     {"?isConstructed@X_LevelMesh@@QBE_NXZ",0xc500,0xc334418a,0xffffffff},
+    {"?setTextureAnimationFrame@X_LevelMesh@@QAEXE@Z",0xa1d0,0x245c8b53,0xffffffff},
 };
 }
 bool X_LevelMesh::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -51,5 +52,9 @@ bool X_LevelMesh::hasTextureAnimation() const {
 bool X_LevelMesh::isConstructed() const {
     using Fn=bool (__thiscall*)(X_LevelMesh const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this);
+}
+void X_LevelMesh::setTextureAnimationFrame(unsigned char a0) {
+    using Fn=void (__thiscall*)(X_LevelMesh*, unsigned char);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this, a0);
 }
 }

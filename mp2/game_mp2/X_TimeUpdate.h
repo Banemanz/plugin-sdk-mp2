@@ -11,5 +11,12 @@ public:
     static bool IsAvailable(const char* decoratedName=nullptr) noexcept;
     float getAbsoluteTime() const;
     float getRelativeTime() const;
+    float getAbsoluteTimeUnscaled() const;
+    int getFrame() const;
+    float getRelativeTimeUnscaled() const;
+    float getTimeScaler() const;
+    bool isConstructed() const;
+    void setFrame(int a0);
+    void setTimeScaler(float a0);
 };
 }

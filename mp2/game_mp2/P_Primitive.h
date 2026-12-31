@@ -13,5 +13,8 @@ public:
     static P_Primitive * getFirstPrimitive();
     static P_Primitive * getNextPrimitive();
     int getReferenceCount() const;
+    bool areBoundingVolumesValid() const;
+    void setBoundingVolumesValid(bool a0);
+    void setVertexBoneCountList(int const * a0);
 };
 }

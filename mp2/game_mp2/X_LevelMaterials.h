@@ -15,5 +15,10 @@ public:
     int getTextureAnimationFPS(int a0) const;
     int getTextureAnimationFrameCount(int a0) const;
     bool isConstructed() const;
+    static void setCubeMaps(bool a0);
+    static void setDetailTextures(bool a0);
+    static void setPrimitiveVisualization(bool a0);
+    void setTextureAnimationFrame(int a0, unsigned char a1);
+    static void setTextureMipmaps(int a0);
 };
 }

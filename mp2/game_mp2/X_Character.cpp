@@ -96,6 +96,14 @@ constexpr plugin::Binding bindings[]={
     {"?setForceUpdate@X_Character@@QAEXXZ",0xd500,0x015481c6,0xffffffff},
     {"?setLookAtCharacter@X_Character@@QAEXPAV1@M@Z",0xd9b0,0x0424448b,0xffffffff},
     {"?tryingToChangeWeapon@X_Character@@QBE_NXZ",0xe000,0x01e2c181,0xffffffff},
+    {"?getBoneOffset@X_Character@@QBEXPBDAAV?$M_Matrix4x3Template@M@@@Z",0x38920,0x7e68ff6a,0x00ffffff},
+    {"?getParticleSystemBoneOffset@X_Character@@UAEXPBDAAV?$M_Matrix4x3Template@M@@@Z",0x38d20,0xff4cc181,0xffffffff},
+    {"?setCharacterDead@X_Character@@QAEX_N@Z",0xe180,0x245c8b53,0xffffffff},
+    {"?setCrosshairCollides@X_Character@@QAEXI@Z",0xe160,0x042444c7,0xffffffff},
+    {"?setInitialWeapon@X_Character@@QAEXH@Z",0x15060,0x245c8b53,0xffffffff},
+    {"?setSecondaryCharacter@X_Character@@SIXPAV1@@Z",0xd530,0x71a40d89,0x0000ffff},
+    {"?setWaypointArray@X_Character@@SIXHPBVX_LevelWaypoint@@@Z",0xe570,0x71980d89,0x0000ffff},
+    {"?usesAlternativeCamera@X_Character@@UBE_NXZ",0xdb10,0x0418898b,0xffffffff},
 };
 }
 bool X_Character::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -466,5 +474,37 @@ void X_Character::setLookAtCharacter(X_Character * a0, float a1) {
 bool X_Character::tryingToChangeWeapon() const {
     using Fn=bool (__thiscall*)(X_Character const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[91]))(this);
+}
+void X_Character::getBoneOffset(char const * a0, M_Matrix4x3Template<float> & a1) const {
+    using Fn=void (__thiscall*)(X_Character const*, char const *, M_Matrix4x3Template<float> &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[92]))(this, a0, a1);
+}
+void X_Character::getParticleSystemBoneOffsetDirect(char const * a0, M_Matrix4x3Template<float> & a1) {
+    using Fn=void (__thiscall*)(X_Character*, char const *, M_Matrix4x3Template<float> &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[93]))(this, a0, a1);
+}
+void X_Character::setCharacterDead(bool a0) {
+    using Fn=void (__thiscall*)(X_Character*, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[94]))(this, a0);
+}
+void X_Character::setCrosshairCollides(unsigned int a0) {
+    using Fn=void (__thiscall*)(X_Character*, unsigned int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[95]))(this, a0);
+}
+void X_Character::setInitialWeapon(int a0) {
+    using Fn=void (__thiscall*)(X_Character*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[96]))(this, a0);
+}
+void X_Character::setSecondaryCharacter(X_Character * a0) {
+    using Fn=void (__fastcall*)(X_Character *);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[97]))(a0);
+}
+void X_Character::setWaypointArray(int a0, X_LevelWaypoint const * a1) {
+    using Fn=void (__fastcall*)(int, X_LevelWaypoint const *);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[98]))(a0, a1);
+}
+bool X_Character::usesAlternativeCameraDirect() const {
+    using Fn=bool (__thiscall*)(X_Character const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[99]))(this);
 }
 }

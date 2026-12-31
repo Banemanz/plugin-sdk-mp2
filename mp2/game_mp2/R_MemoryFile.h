@@ -12,5 +12,8 @@ public:
     char const * getFilename() const;
     unsigned int getPosition() const;
     unsigned int getSize() const;
+    bool areTagsEnabled() const;
+    void const * getAddress() const;
+    void setFilename(char const * a0);
 };
 }

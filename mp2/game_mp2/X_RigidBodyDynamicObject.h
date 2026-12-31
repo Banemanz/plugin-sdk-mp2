@@ -21,5 +21,6 @@ public:
     bool isGeometricDirect() const;
     void haltMovement();
     void setVelocities(M_Matrix4x3Template<float> const & a0, float a1);
+    void setState(bool a0, bool a1);
 };
 }

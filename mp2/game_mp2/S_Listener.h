@@ -3,6 +3,7 @@
 namespace mp2 {
 class S_Sound;
 // Borrowed native view; do not allocate, destroy, or infer native size.
+class S_Device;
 class S_Listener {
 public:
     S_Listener()=delete;
@@ -40,5 +41,16 @@ public:
     float setPriorityTimeFactor(float a0);
     float setPriorityVolumeFactor(float a0);
     float setScaleFactor(float a0);
+    static S_Device * getFirstDevice();
+    static S_Device * getNextDevice();
+    char const * getObjectTypeDirect() const;
+    void setActive();
+    void setEAXEnvironmentValue(int a0, float a1);
+    void setFrequency(float a0);
+    void setMatrixDirect(M_Matrix4x3Template<float> const & a0);
+    void setPositionDirect(M_Vector3Template<float> const & a0);
+    static void setProgramFocus();
+    static void setThreadPriority(int a0);
+    static void setUpdateInterval(float a0);
 };
 }

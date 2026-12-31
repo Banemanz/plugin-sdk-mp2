@@ -14,6 +14,7 @@ constexpr plugin::Binding bindings[]={
     {"?isGeometric@X_RigidBodyDynamicObject@@UBE_NXZ",0x4cc0,0xc30d418a,0xffffffff},
     {"?haltMovement@X_RigidBodyDynamicObject@@QAEXXZ",0x1d3c0,0x83ec8b55,0xffffffff},
     {"?setVelocities@X_RigidBodyDynamicObject@@QAEXABV?$M_Matrix4x3Template@M@@M@Z",0x1d360,0x83ec8b55,0xffffffff},
+    {"?setState@X_RigidBodyDynamicObject@@QAEX_N0@Z",0x1cb50,0xf18b5651,0xffffffff},
 };
 }
 bool X_RigidBodyDynamicObject::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -56,5 +57,9 @@ void X_RigidBodyDynamicObject::haltMovement() {
 void X_RigidBodyDynamicObject::setVelocities(M_Matrix4x3Template<float> const & a0, float a1) {
     using Fn=void (__thiscall*)(X_RigidBodyDynamicObject*, M_Matrix4x3Template<float> const &, float);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this, a0, a1);
+}
+void X_RigidBodyDynamicObject::setState(bool a0, bool a1) {
+    using Fn=void (__thiscall*)(X_RigidBodyDynamicObject*, bool, bool);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(this, a0, a1);
 }
 }

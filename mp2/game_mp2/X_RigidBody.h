@@ -14,5 +14,8 @@ public:
     bool isConstructed() const;
     int getConcaveGeometryCount() const;
     bool isInside(M_Vector3Template<float> const & a0) const;
+    float getDistance(M_Vector3Template<float> & a0, M_Vector3Template<float> & a1, X_RigidBody const * a2) const;
+    float getDistance(X_RigidBody const * a0) const;
+    void getGeometryLocalTransform(M_Matrix4x3Template<float> & a0, int a1) const;
 };
 }

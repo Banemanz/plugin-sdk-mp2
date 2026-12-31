@@ -40,6 +40,12 @@ constexpr plugin::Binding bindings[]={
     {"?getVoiceEventCount@X_SharedDBSkin@@QBEHXZ",0x22020,0x015b818b,0xffffffff},
     {"?isAutoAimTarget@X_SharedDBSkin@@QBE_NXZ",0x21f20,0x00cd818a,0xffffffff},
     {"?isConstructed@X_SharedDBSkin@@QBE_NXZ",0x21e60,0x01bb818a,0xffffffff},
+    {"?accessAnimationContainer@X_SharedDBSkin@@QAEPAVX_SharedDBAnimationContainer@@XZ",0x21ff0,0x014f818b,0xffffffff},
+    {"?accessShootingTarget@X_SharedDBSkin@@QBEPAVX_SharedDBShootingTarget@@H@Z",0x22010,0x0157818b,0xffffffff},
+    {"?areDynamicShadowEnabled@X_SharedDBSkin@@QBE_NXZ",0x21f50,0x00d3818a,0xffffffff},
+    {"?areShadowsEnabled@X_SharedDBSkin@@QBE_NXZ",0x21f40,0x00d2818a,0xffffffff},
+    {"?setCharacterVariations@X_SharedDBSkin@@SIXH@Z",0x22270,0xe8600d89,0x0000ffff},
+    {"?usesAlternativeCamera@X_SharedDBSkin@@QBE_NXZ",0x21fd0,0x014a818a,0xffffffff},
 };
 }
 bool X_SharedDBSkin::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -186,5 +192,29 @@ bool X_SharedDBSkin::isAutoAimTarget() const {
 bool X_SharedDBSkin::isConstructed() const {
     using Fn=bool (__thiscall*)(X_SharedDBSkin const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[35]))(this);
+}
+X_SharedDBAnimationContainer * X_SharedDBSkin::accessAnimationContainer() {
+    using Fn=X_SharedDBAnimationContainer * (__thiscall*)(X_SharedDBSkin*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[36]))(this);
+}
+X_SharedDBShootingTarget * X_SharedDBSkin::accessShootingTarget(int a0) const {
+    using Fn=X_SharedDBShootingTarget * (__thiscall*)(X_SharedDBSkin const*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[37]))(this, a0);
+}
+bool X_SharedDBSkin::areDynamicShadowEnabled() const {
+    using Fn=bool (__thiscall*)(X_SharedDBSkin const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[38]))(this);
+}
+bool X_SharedDBSkin::areShadowsEnabled() const {
+    using Fn=bool (__thiscall*)(X_SharedDBSkin const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[39]))(this);
+}
+void X_SharedDBSkin::setCharacterVariations(int a0) {
+    using Fn=void (__fastcall*)(int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[40]))(a0);
+}
+bool X_SharedDBSkin::usesAlternativeCamera() const {
+    using Fn=bool (__thiscall*)(X_SharedDBSkin const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[41]))(this);
 }
 }

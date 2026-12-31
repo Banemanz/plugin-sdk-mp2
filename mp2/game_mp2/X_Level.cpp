@@ -30,6 +30,7 @@ constexpr plugin::Binding bindings[]={
     {"?getWaypoint@X_Level@@QBEPBVX_LevelWaypoint@@H@Z",0x1630,0x0424448b,0xffffffff},
     {"?getWaypointCount@X_Level@@QBEHXZ",0x1620,0xc32c418b,0xffffffff},
     {"?isConstructed@X_Level@@QBE_NXZ",0x15b0,0x0080818a,0xffffffff},
+    {"?getWaypointArray@X_Level@@QBEPBVX_LevelWaypoint@@XZ",0xc5a0,0xc330418b,0xffffffff},
 };
 }
 bool X_Level::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -136,5 +137,9 @@ int X_Level::getWaypointCount() const {
 bool X_Level::isConstructed() const {
     using Fn=bool (__thiscall*)(X_Level const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[25]))(this);
+}
+X_LevelWaypoint const * X_Level::getWaypointArray() const {
+    using Fn=X_LevelWaypoint const * (__thiscall*)(X_Level const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[26]))(this);
 }
 }

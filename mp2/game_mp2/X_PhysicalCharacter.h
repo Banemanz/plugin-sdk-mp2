@@ -17,5 +17,6 @@ public:
     bool isHidden() const;
     bool isInCinematicMode() const;
     bool isStandingOnTopOfAnotherCharacterOrDynamicObject() const;
+    bool isStandingOnTopOfDynamicObject(M_Vector3Template<float> & a0) const;
 };
 }

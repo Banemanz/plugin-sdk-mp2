@@ -18,5 +18,8 @@ public:
     int getSwitchMessagesID() const;
     int getTimerCount() const;
     bool isConstructed() const;
+    char const * getDefaultState() const;
+    char const * getName() const;
+    X_LevelFSM const * getParentDynamicMeshFSM() const;
 };
 }

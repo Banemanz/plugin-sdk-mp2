@@ -2,6 +2,8 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native object view. No native size, inheritance or allocation implied.
+class P_Material;
+class P_Primitive;
 class P_PrimitiveInstance {
 public:
     P_PrimitiveInstance()=delete;
@@ -16,5 +18,12 @@ public:
     unsigned int getVertexShaderConstantCount() const;
     bool isEnabled() const;
     P_Material * getMaterial() const;
+    M_Matrix4Template<float> const & getTextureMatrix(int a0) const;
+    bool isSorting() const;
+    void setMaterial(P_Material * a0);
+    void setPixelShaderConstantCount(unsigned int a0);
+    void setPrimitive(P_Primitive * a0);
+    void setTextureMatrix(int a0, M_Matrix4Template<float> const & a1);
+    void setVertexShaderConstantCount(unsigned int a0);
 };
 }

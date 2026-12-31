@@ -25,6 +25,30 @@ constexpr plugin::Binding bindings[]={
     {"?isUsageSoftware@P_VertexFormat@@QBE_NXZ",0x5b10,0xc104418b,0xffffffff},
     {"?isUsageSystemMemory@P_VertexFormat@@QBE_NXZ",0x5af0,0xc104418b,0xffffffff},
     {"?isZero@P_VertexFormat@@QBE_NXZ",0x5bf0,0x75003983,0xffffffff},
+    {"?set@P_VertexFormat@@QAEXII@Z",0x5c10,0x0824448b,0xffffffff},
+    {"?setBoneCount@P_VertexFormat@@QAEXH@Z",0x6960,0x0000a164,0xffffffff},
+    {"?setBoneCountChanged@P_VertexFormat@@QAEXXZ",0x5c20,0x07000981,0xffffffff},
+    {"?setDynamic@P_VertexFormat@@QAEXXZ",0x5b50,0x01044983,0xffffffff},
+    {"?setHasDiffuseAndAlpha@P_VertexFormat@@QAEXXZ",0x5870,0xc3400983,0xffffffff},
+    {"?setHasNormal@P_VertexFormat@@QAEXXZ",0x5860,0xc3200983,0xffffffff},
+    {"?setHasPosition@P_VertexFormat@@QAEXXZ",0x5850,0xc3100983,0xffffffff},
+    {"?setHasSpecularAndFog@P_VertexFormat@@QAEXXZ",0x5880,0x00800981,0xffffffff},
+    {"?setHasTriangleIndices@P_VertexFormat@@QAEXXZ",0x5b70,0xc3010983,0xffffffff},
+    {"?setHasTriangleNormals@P_VertexFormat@@QAEXXZ",0x5ba0,0xc3020983,0xffffffff},
+    {"?setTextureCoordinateCount@P_VertexFormat@@QAEXH@Z",0x5a30,0x548b018b,0xffffffff},
+    {"?setTextureCoordinateCountChanged@P_VertexFormat@@QAEXXZ",0x5c30,0xc30f0983,0xffffffff},
+    {"?setTextureCoordinateSet2D@P_VertexFormat@@QAEXH@Z",0x59a0,0x4c8bc18b,0xffffffff},
+    {"?setTextureCoordinateSet3D@P_VertexFormat@@QAEXH@Z",0x59d0,0x4c8bc18b,0xffffffff},
+    {"?setTextureCoordinateSet4D@P_VertexFormat@@QAEXH@Z",0x5a00,0x4c8bc18b,0xffffffff},
+    {"?setTransformed@P_VertexFormat@@QAEXXZ",0x5bc0,0x00000981,0xffffffff},
+    {"?setTrianglesAreDynamic@P_VertexFormat@@QAEXXZ",0x5bc0,0x00000981,0xffffffff},
+    {"?setUsageNPatches@P_VertexFormat@@QAEXXZ",0x5ac0,0x00044981,0xffffffff},
+    {"?setUsageReadAccess@P_VertexFormat@@QAEXXZ",0x5ae0,0x00044981,0xffffffff},
+    {"?setUsageSoftware@P_VertexFormat@@QAEXXZ",0x5b20,0x00044981,0xffffffff},
+    {"?setUsageSystemMemory@P_VertexFormat@@QAEXXZ",0x5b00,0x00044981,0xffffffff},
+    {"?setVSVectorCount@P_VertexFormat@@QAEXH@Z",0x5a40,0x8b04418b,0xffffffff},
+    {"?setVSVectorCountChanged@P_VertexFormat@@QAEXXZ",0x5c40,0x3e044983,0xffffffff},
+    {"?setVSVectorType@P_VertexFormat@@QAEXH@Z",0x5a70,0x0424448b,0xffffffff},
 };
 }
 bool P_VertexFormat::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -111,5 +135,101 @@ bool P_VertexFormat::isUsageSystemMemory() const {
 bool P_VertexFormat::isZero() const {
     using Fn=bool (__thiscall*)(P_VertexFormat const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[20]))(this);
+}
+void P_VertexFormat::set(unsigned int a0, unsigned int a1) {
+    using Fn=void (__thiscall*)(P_VertexFormat*, unsigned int, unsigned int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[21]))(this, a0, a1);
+}
+void P_VertexFormat::setBoneCount(int a0) {
+    using Fn=void (__thiscall*)(P_VertexFormat*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[22]))(this, a0);
+}
+void P_VertexFormat::setBoneCountChanged() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[23]))(this);
+}
+void P_VertexFormat::setDynamic() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[24]))(this);
+}
+void P_VertexFormat::setHasDiffuseAndAlpha() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[25]))(this);
+}
+void P_VertexFormat::setHasNormal() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[26]))(this);
+}
+void P_VertexFormat::setHasPosition() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[27]))(this);
+}
+void P_VertexFormat::setHasSpecularAndFog() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[28]))(this);
+}
+void P_VertexFormat::setHasTriangleIndices() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[29]))(this);
+}
+void P_VertexFormat::setHasTriangleNormals() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[30]))(this);
+}
+void P_VertexFormat::setTextureCoordinateCount(int a0) {
+    using Fn=void (__thiscall*)(P_VertexFormat*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[31]))(this, a0);
+}
+void P_VertexFormat::setTextureCoordinateCountChanged() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[32]))(this);
+}
+void P_VertexFormat::setTextureCoordinateSet2D(int a0) {
+    using Fn=void (__thiscall*)(P_VertexFormat*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[33]))(this, a0);
+}
+void P_VertexFormat::setTextureCoordinateSet3D(int a0) {
+    using Fn=void (__thiscall*)(P_VertexFormat*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[34]))(this, a0);
+}
+void P_VertexFormat::setTextureCoordinateSet4D(int a0) {
+    using Fn=void (__thiscall*)(P_VertexFormat*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[35]))(this, a0);
+}
+void P_VertexFormat::setTransformed() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[36]))(this);
+}
+void P_VertexFormat::setTrianglesAreDynamic() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[37]))(this);
+}
+void P_VertexFormat::setUsageNPatches() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[38]))(this);
+}
+void P_VertexFormat::setUsageReadAccess() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[39]))(this);
+}
+void P_VertexFormat::setUsageSoftware() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[40]))(this);
+}
+void P_VertexFormat::setUsageSystemMemory() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[41]))(this);
+}
+void P_VertexFormat::setVSVectorCount(int a0) {
+    using Fn=void (__thiscall*)(P_VertexFormat*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[42]))(this, a0);
+}
+void P_VertexFormat::setVSVectorCountChanged() {
+    using Fn=void (__thiscall*)(P_VertexFormat*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[43]))(this);
+}
+void P_VertexFormat::setVSVectorType(int a0) {
+    using Fn=void (__thiscall*)(P_VertexFormat*, int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[44]))(this, a0);
 }
 }

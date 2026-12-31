@@ -3,6 +3,7 @@
 namespace mp2 {
 // Borrowed native object view. No native size, inheritance or allocation implied.
 class X_ObjectID;
+class X_LevelRuntimeRoom;
 class X_LevelRuntimeObjectBase {
 public:
     X_LevelRuntimeObjectBase()=delete;
@@ -28,5 +29,12 @@ public:
     void lookAt(M_Vector3Template<float> const & a0);
     bool shouldBeRenderedWithAllSecondaryRooms() const;
     bool wasRenderedInLastFrame() const;
+    static void setCurrentFrame(int a0);
+    void setDoesntGetLit();
+    void setHasBeenRendered(int a0, bool a1);
+    void setLightsOtherObjects();
+    void setRenderedInLastFrame();
+    void setSecondaryRoomsNoChecks(X_LevelRuntimeRoom * a0);
+    void setShouldBeRenderedWithAllSecondaryRooms();
 };
 }

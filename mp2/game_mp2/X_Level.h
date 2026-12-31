@@ -44,5 +44,6 @@ public:
     X_LevelWaypoint const * getWaypoint(int a0) const;
     int getWaypointCount() const;
     bool isConstructed() const;
+    X_LevelWaypoint const * getWaypointArray() const;
 };
 }

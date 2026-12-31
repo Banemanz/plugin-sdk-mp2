@@ -14,5 +14,6 @@ public:
     X_SharedDBSoundSound const * getProperties() const;
     int getSoundIndex() const;
     bool isConstructed() const;
+    void setProperties(X_SharedDBSoundSound const * a0);
 };
 }

@@ -12,6 +12,7 @@ constexpr plugin::Binding bindings[]={
     {"?isActive@X_RagdollInstance@@QBE_NXZ",0x12200,0x8b08498b,0xffffffff},
     {"?isBlending@X_RagdollInstance@@QBE_NXZ",0x121d0,0x8bf18b56,0xffffffff},
     {"?isConstructed@X_RagdollInstance@@QBE_NXZ",0x110d0,0x0084818a,0xffffffff},
+    {"?setKFBone@X_RagdollInstance@@QAEXHPAVP_VirtualObject@@@Z",0x12cf0,0x8b18418b,0xffffffff},
 };
 }
 bool X_RagdollInstance::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -46,5 +47,9 @@ bool X_RagdollInstance::isBlending() const {
 bool X_RagdollInstance::isConstructed() const {
     using Fn=bool (__thiscall*)(X_RagdollInstance const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[7]))(this);
+}
+void X_RagdollInstance::setKFBone(int a0, P_VirtualObject * a1) {
+    using Fn=void (__thiscall*)(X_RagdollInstance*, int, P_VirtualObject *);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this, a0, a1);
 }
 }

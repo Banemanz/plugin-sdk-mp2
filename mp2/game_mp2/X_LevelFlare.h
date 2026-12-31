@@ -12,5 +12,6 @@ public:
     M_Matrix4x3Template<float> const & getMatrix() const;
     int getRoomIndex() const;
     bool isConstructed() const;
+    char const * getSharedDBName() const;
 };
 }

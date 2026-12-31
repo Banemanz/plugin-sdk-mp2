@@ -17,6 +17,7 @@ constexpr plugin::Binding bindings[]={
     {"?isWeaponInSlotValid@X_WeaponSlotArray@@QBE_NII@Z",0x87840,0x0424448b,0xffffffff},
     {"?setSlot@X_WeaponSlotArray@@QAE_NI@Z",0x87750,0x748b5653,0xffffffff},
     {"?setSlotWithWeaponID@X_WeaponSlotArray@@QAE_NH_N@Z",0x87a30,0x0824548a,0xffffffff},
+    {"?getNextValidWeapon@X_WeaponSlotArray@@QBEHIII@Z",0x87970,0x8b575351,0xffffffff},
 };
 }
 bool X_WeaponSlotArray::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -71,5 +72,9 @@ bool X_WeaponSlotArray::setSlot(unsigned int a0) {
 bool X_WeaponSlotArray::setSlotWithWeaponID(int a0, bool a1) {
     using Fn=bool (__thiscall*)(X_WeaponSlotArray*, int, bool);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[12]))(this, a0, a1);
+}
+int X_WeaponSlotArray::getNextValidWeapon(unsigned int a0, unsigned int a1, unsigned int a2) const {
+    using Fn=int (__thiscall*)(X_WeaponSlotArray const*, unsigned int, unsigned int, unsigned int);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[13]))(this, a0, a1, a2);
 }
 }

@@ -7,6 +7,7 @@ constexpr plugin::Binding bindings[]={
     {"?getMatrix@X_LevelFlare@@QBEABV?$M_Matrix4x3Template@M@@XZ",0x6a30,0xc308418d,0xffffffff},
     {"?getRoomIndex@X_LevelFlare@@QBEHXZ",0x67e0,0xc338418b,0xffffffff},
     {"?isConstructed@X_LevelFlare@@QBE_NXZ",0x67d0,0xc33c418a,0xffffffff},
+    {"?getSharedDBName@X_LevelFlare@@QBEPBDXZ",0x6a20,0xe904498b,0xffffffff},
 };
 }
 bool X_LevelFlare::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -21,5 +22,9 @@ int X_LevelFlare::getRoomIndex() const {
 bool X_LevelFlare::isConstructed() const {
     using Fn=bool (__thiscall*)(X_LevelFlare const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[2]))(this);
+}
+char const * X_LevelFlare::getSharedDBName() const {
+    using Fn=char const * (__thiscall*)(X_LevelFlare const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[3]))(this);
 }
 }

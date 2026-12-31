@@ -47,5 +47,13 @@ public:
     unsigned int setRepeatCount(unsigned int a0);
     float setVolume(float a0);
     void setVolumeTrackingInterval(float a0);
+    char const * getObjectTypeDirect() const;
+    void setDialogue(bool a0);
+    void setID(int a0);
+    void setLoopEnd(unsigned int a0);
+    void setLoopStart(unsigned int a0);
+    void setPlayStart(unsigned int a0);
+    void setPlayingPosition(unsigned int a0);
+    unsigned int setType(unsigned int a0);
 };
 }

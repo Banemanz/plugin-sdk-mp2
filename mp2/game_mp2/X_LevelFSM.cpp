@@ -13,6 +13,9 @@ constexpr plugin::Binding bindings[]={
     {"?getSwitchMessagesID@X_LevelFSM@@QBEHXZ",0x6ab0,0x008c818b,0xffffffff},
     {"?getTimerCount@X_LevelFSM@@QBEHXZ",0x6ad0,0x0094818b,0xffffffff},
     {"?isConstructed@X_LevelFSM@@QBE_NXZ",0x6a10,0x009c818a,0xffffffff},
+    {"?getDefaultState@X_LevelFSM@@QBEPBDXZ",0x6a70,0xe970498b,0xffffffff},
+    {"?getName@X_LevelFSM@@QBEPBDXZ",0x6a20,0xe904498b,0xffffffff},
+    {"?getParentDynamicMeshFSM@X_LevelFSM@@QBEPBV1@XZ",0x6a60,0xc368418b,0xffffffff},
 };
 }
 bool X_LevelFSM::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -51,5 +54,17 @@ int X_LevelFSM::getTimerCount() const {
 bool X_LevelFSM::isConstructed() const {
     using Fn=bool (__thiscall*)(X_LevelFSM const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this);
+}
+char const * X_LevelFSM::getDefaultState() const {
+    using Fn=char const * (__thiscall*)(X_LevelFSM const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this);
+}
+char const * X_LevelFSM::getName() const {
+    using Fn=char const * (__thiscall*)(X_LevelFSM const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(this);
+}
+X_LevelFSM const * X_LevelFSM::getParentDynamicMeshFSM() const {
+    using Fn=X_LevelFSM const * (__thiscall*)(X_LevelFSM const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[11]))(this);
 }
 }

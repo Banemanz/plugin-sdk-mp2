@@ -2,6 +2,8 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native view. Never allocate, delete, inherit, or use sizeof as native size.
+class P_BaseObject;
+class P_Camera;
 class X_Crosshair {
 public:
     X_Crosshair()=delete;
@@ -20,5 +22,7 @@ public:
     void setSniperZoomOn(bool a0);
     void setWeaponUsesCrosshair(bool a0);
     bool showCrosshair() const;
+    P_BaseObject * getObjectToRenderDirect(bool a0, P_Camera * a1);
+    static void setCameraPathRunning(bool a0);
 };
 }

@@ -18,5 +18,7 @@ public:
     bool isAddedToSimulation() const;
     bool isConstructed() const;
     bool isPenetrating() const;
+    void getCurrentTransformation(M_Matrix4x3Template<float> & a0) const;
+    void setAngularVelocity(M_Vector3Template<float> const & a0);
 };
 }

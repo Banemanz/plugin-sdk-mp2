@@ -3,6 +3,8 @@
 namespace mp2 {
 class X_SoundInterface;
 // Borrowed native view. Never allocate, delete, inherit, or use sizeof as native size.
+class X_AudioMessage_PlaySound;
+class X_SoundOmni;
 class X_Receiver3DSound {
 public:
     X_Receiver3DSound()=delete;
@@ -17,5 +19,12 @@ public:
     static bool getVisualization();
     float getVolumeOverride() const;
     bool isConstructed() const;
+    bool areAll3DSoundsInaudible() const;
+    X_SoundOmni * getEquivalentlyPlaying3DSound(X_AudioMessage_PlaySound const * a0);
+    X_SoundOmni * getEquivalentlyPlayingFloating3DSound(X_AudioMessage_PlaySound const * a0);
+    static void setCinematicBlock(bool a0);
+    void setEarRadio(bool a0);
+    void setFrequencyMultiplier(float a0);
+    static void setVisualization(bool a0);
 };
 }

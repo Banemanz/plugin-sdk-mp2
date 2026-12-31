@@ -20,5 +20,6 @@ public:
     int getTextureAnimationFrameCount() const;
     bool hasTextureAnimation() const;
     bool isConstructed() const;
+    void setTextureAnimationFrame(unsigned char a0);
 };
 }

@@ -18,5 +18,7 @@ public:
     unsigned int getUniqueID() const;
     static int getUsableCount();
     static bool hasNewMaterialInfosBeenCreated();
+    bool usesTextureProjection(int a0) const;
+    bool usesTextureTransformation(int a0) const;
 };
 }

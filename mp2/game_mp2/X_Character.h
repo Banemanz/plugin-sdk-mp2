@@ -12,6 +12,7 @@ class X_ObjectID;
 class X_SharedDBSkeleton;
 class X_SharedDBSkin;
 class X_CharacterProperties;
+class X_LevelWaypoint;
 class X_Character {
 public:
     X_Character()=delete;
@@ -111,5 +112,13 @@ public:
     void setForceUpdate();
     void setLookAtCharacter(X_Character * a0, float a1);
     bool tryingToChangeWeapon() const;
+    void getBoneOffset(char const * a0, M_Matrix4x3Template<float> & a1) const;
+    void getParticleSystemBoneOffsetDirect(char const * a0, M_Matrix4x3Template<float> & a1);
+    void setCharacterDead(bool a0);
+    void setCrosshairCollides(unsigned int a0);
+    void setInitialWeapon(int a0);
+    static void setSecondaryCharacter(X_Character * a0);
+    static void setWaypointArray(int a0, X_LevelWaypoint const * a1);
+    bool usesAlternativeCameraDirect() const;
 };
 }

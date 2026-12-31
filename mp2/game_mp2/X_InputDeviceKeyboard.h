@@ -18,5 +18,6 @@ public:
     void clearKeyboardBuffer();
     bool peekKeyboardBuffer(int & a0, char & a1);
     bool readKeyboardBuffer(int & a0, char & a1);
+    void setProgramFocusDirect();
 };
 }

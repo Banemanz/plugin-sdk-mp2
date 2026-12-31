@@ -11,6 +11,11 @@ constexpr plugin::Binding bindings[]={
     {"?setScale@P_Text@@QAEXM@Z",0x9d60,0x0424448b,0xffffffff},
     {"?setScale@P_Text@@QAEXMM@Z",0x9d40,0x0424448b,0xffffffff},
     {"?setZAngle@P_Text@@QAEXM@Z",0x9cf0,0x0424448b,0xffffffff},
+    {"?getObjectType@P_Text@@UBEPBDXZ",0x9e10,0x042a4cb8,0x000000ff},
+    {"?getString@P_Text@@QBEPBDXZ",0xa210,0x0188b983,0xffffffff},
+    {"?isInsideViewVolume@P_Text@@UAE_NPAVP_Camera@@@Z",0x9e20,0x0003fc68,0xffffffff},
+    {"?setColor@P_Text@@QAEXABVG_FColor@@@Z",0x9f80,0x24748b56,0xffffffff},
+    {"?setFont@P_Text@@QAEXPAVP_Font@@@Z",0x9d10,0x0424448b,0xffffffff},
 };
 }
 bool P_Text::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -41,5 +46,25 @@ void P_Text::setScale(float a0, float a1) {
 void P_Text::setZAngle(float a0) {
     using Fn=void (__thiscall*)(P_Text*, float);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[6]))(this, a0);
+}
+char const * P_Text::getObjectTypeDirect() const {
+    using Fn=char const * (__thiscall*)(P_Text const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[7]))(this);
+}
+char const * P_Text::getString() const {
+    using Fn=char const * (__thiscall*)(P_Text const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this);
+}
+bool P_Text::isInsideViewVolumeDirect(P_Camera * a0) {
+    using Fn=bool (__thiscall*)(P_Text*, P_Camera *);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this, a0);
+}
+void P_Text::setColor(G_FColor const & a0) {
+    using Fn=void (__thiscall*)(P_Text*, G_FColor const &);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[10]))(this, a0);
+}
+void P_Text::setFont(P_Font * a0) {
+    using Fn=void (__thiscall*)(P_Text*, P_Font *);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[11]))(this, a0);
 }
 }

@@ -23,7 +23,9 @@ mp2/
 
 ## Scope
 
-**Current scope: 302 native class pairs, 1,928 typed bindings, and a complete named-export index of the 20 supplied original engine DLLs (7,814 exports).** See [named symbols](research/NAMED_SYMBOLS.md), [QA](research/NAMED_SYMBOL_QA.txt), and [per-module symbol tables](research/symbols). All 1,856 original main-executable import entries are indexed separately. The checked `mp2::Symbols` resolver returns native addresses, not proof of safe invocation. Typed wrappers, raw export metadata and runtime-confirmed behavior are distinct. No mandatory runtime SDK DLL.
+**Existing-class continuation:** 612 additional straightforward native methods in 103 existing classes, including material/pass state, camera, vertex format, scene/room, character state, physics, audio, input, scripting and level interfaces. See [existing-class symbol research](research/EXISTING_CLASS_SYMBOLS.md) and [QA](research/EXISTING_CLASS_QA.txt). Native lifecycle/argument semantics and full merged/runtime validation remain outstanding.
+
+**Current scope: 302 native class pairs, 2,540 typed bindings, and a complete named-export index of the 20 supplied original engine DLLs (7,814 exports).** See [named symbols](research/NAMED_SYMBOLS.md), [QA](research/NAMED_SYMBOL_QA.txt), and [per-module symbol tables](research/symbols). All 1,856 original main-executable import entries are indexed separately. The checked `mp2::Symbols` resolver returns native addresses, not proof of safe invocation. Typed wrappers, raw export metadata and runtime-confirmed behavior are distinct. No mandatory runtime SDK DLL.
 
 Run `python mp2/tools/symbol_coverage.py --json` to calculate typed vs. remaining named-signature coverage; `verify_named_symbols.py` reproduces this expansion from owned binaries. Full merged build and actual game tests remain outstanding.
 

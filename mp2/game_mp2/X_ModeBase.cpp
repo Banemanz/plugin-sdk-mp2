@@ -12,6 +12,8 @@ constexpr plugin::Binding bindings[]={
     {"?isFadingIn@X_ModeBase@@UBE_NXZ",0xd7e0,0xc36f418a,0xffffffff},
     {"?isFadingOut@X_ModeBase@@UBE_NXZ",0xd7f0,0xc370418a,0xffffffff},
     {"?resetTimer@X_ModeBase@@QAEXXZ",0xd650,0x72718d56,0xffffffff},
+    {"?accessTimeUpdate@X_ModeBase@@QAEAAVX_TimeUpdate@@XZ",0xd640,0xc372418d,0xffffffff},
+    {"?setInputFocus@X_ModeBase@@UAEXXZ",0xd690,0x856b498b,0xffffffff},
 };
 }
 bool X_ModeBase::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -46,5 +48,13 @@ bool X_ModeBase::isFadingOutDirect() const {
 void X_ModeBase::resetTimer() {
     using Fn=void (__thiscall*)(X_ModeBase*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[7]))(this);
+}
+X_TimeUpdate & X_ModeBase::accessTimeUpdate() {
+    using Fn=X_TimeUpdate & (__thiscall*)(X_ModeBase*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[8]))(this);
+}
+void X_ModeBase::setInputFocusDirect() {
+    using Fn=void (__thiscall*)(X_ModeBase*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[9]))(this);
 }
 }

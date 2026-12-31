@@ -8,6 +8,7 @@ constexpr plugin::Binding bindings[]={
     {"?getJumpingVelocity@X_CharacterMovementProperties@@QBEMXZ",0x1b8d0,0xc31041d9,0xffffffff},
     {"?getVelocity@X_CharacterMovementProperties@@QBEABV?$M_Vector3Template@M@@XZ",0x1060,0xccc3c18b,0xffffffff},
     {"?isConstructed@X_CharacterMovementProperties@@QBE_NXZ",0x1b8b0,0xc314418a,0xffffffff},
+    {"?setJumpingVelocity@X_CharacterMovementProperties@@QAEXM@Z",0x4de0,0x0424448b,0xffffffff},
 };
 }
 bool X_CharacterMovementProperties::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -26,5 +27,9 @@ M_Vector3Template<float> const & X_CharacterMovementProperties::getVelocity() co
 bool X_CharacterMovementProperties::isConstructed() const {
     using Fn=bool (__thiscall*)(X_CharacterMovementProperties const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[3]))(this);
+}
+void X_CharacterMovementProperties::setJumpingVelocity(float a0) {
+    using Fn=void (__thiscall*)(X_CharacterMovementProperties*, float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[4]))(this, a0);
 }
 }

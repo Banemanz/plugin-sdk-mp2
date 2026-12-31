@@ -11,5 +11,9 @@ public:
     static bool IsAvailable(const char* decoratedName=nullptr) noexcept;
     void beginParticleDump();
     void endParticleDump();
+    int getFirstAliveParticle();
+    int getNextAliveParticle(int a0);
+    M_Matrix4x3Template<float> const & getReferenceMatrix() const;
+    void setReferenceMatrix(M_Matrix4x3Template<float> const & a0);
 };
 }

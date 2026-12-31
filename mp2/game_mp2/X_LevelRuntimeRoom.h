@@ -2,6 +2,12 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native object view. No native size, inheritance or allocation implied.
+class X_DebugCapsule;
+class X_DebugLine;
+class X_DebugSphere;
+class X_DebugText;
+class X_LevelRuntimeObjectBase;
+class X_SharedDBSoundEnvironment;
 class X_LevelRuntimeRoom {
 public:
     X_LevelRuntimeRoom()=delete;
@@ -22,5 +28,24 @@ public:
     P_VirtualObject * getStaticMesh(int a0) const;
     int getStaticMeshCount() const;
     bool usesSkyBoxMaterial() const;
+    float getBoundingSphereRadius() const;
+    X_DebugCapsule const & getDebugCapsule(int a0) const;
+    int getDebugCapsuleCount() const;
+    X_DebugLine const & getDebugLine(int a0) const;
+    int getDebugLineCount() const;
+    X_DebugSphere const & getDebugSphere(int a0) const;
+    int getDebugSphereCount() const;
+    X_DebugText & getDebugText(int a0);
+    int getDebugTextCount() const;
+    static bool getDebugVisualization();
+    X_LevelRuntimeObjectBase * getNextContainedObject() const;
+    X_SharedDBSoundEnvironment const * getSoundEnvironment() const;
+    bool getVisitedFlag() const;
+    bool isConnectedTo(X_LevelRuntimeRoom * a0) const;
+    bool isConstructed() const;
+    bool isInsideBoundingBox(M_Vector3Template<float> const & a0) const;
+    static void setDebugVisualization(bool a0);
+    void setSoundEnvironment(X_SharedDBSoundEnvironment const * a0);
+    void setVisitedFlag(bool a0);
 };
 }

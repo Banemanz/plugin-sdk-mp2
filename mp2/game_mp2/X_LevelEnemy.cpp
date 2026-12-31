@@ -8,6 +8,8 @@ constexpr plugin::Binding bindings[]={
     {"?getMatrix@X_LevelEnemy@@QBEABV?$M_Matrix4x3Template@M@@XZ",0x5c30,0xc30c418d,0xffffffff},
     {"?getRoomIndex@X_LevelEnemy@@QBEHXZ",0x1660,0xc33c418b,0xffffffff},
     {"?isConstructed@X_LevelEnemy@@QBE_NXZ",0x5c20,0xc360418a,0xffffffff},
+    {"?getName@X_LevelEnemy@@QBEPBDXZ",0x6a20,0xe904498b,0xffffffff},
+    {"?getSkinName@X_LevelEnemy@@QBEPBDXZ",0x7bc0,0xe908498b,0xffffffff},
 };
 }
 bool X_LevelEnemy::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -26,5 +28,13 @@ int X_LevelEnemy::getRoomIndex() const {
 bool X_LevelEnemy::isConstructed() const {
     using Fn=bool (__thiscall*)(X_LevelEnemy const*);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[3]))(this);
+}
+char const * X_LevelEnemy::getName() const {
+    using Fn=char const * (__thiscall*)(X_LevelEnemy const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[4]))(this);
+}
+char const * X_LevelEnemy::getSkinName() const {
+    using Fn=char const * (__thiscall*)(X_LevelEnemy const*);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[5]))(this);
 }
 }

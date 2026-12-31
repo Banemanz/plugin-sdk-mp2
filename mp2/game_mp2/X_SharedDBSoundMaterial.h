@@ -13,5 +13,6 @@ public:
     X_SharedDBSoundSound const * getSound(int a0) const;
     int getSoundCount() const;
     bool isConstructed() const;
+    int getShuffledIndex() const;
 };
 }

@@ -16,5 +16,6 @@ public:
     bool isConstructed() const;
     bool isDdsFormat() const;
     void construct(char const * a0);
+    bool containsAlphaChannel() const;
 };
 }

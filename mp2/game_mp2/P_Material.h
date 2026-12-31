@@ -2,6 +2,12 @@
 #include "NativeTypes.h"
 namespace mp2 {
 // Borrowed native object view. No native size, inheritance or allocation implied.
+class G_FColor;
+class P_DeviceMaterialInfo;
+class P_Map;
+class P_MaterialInfo;
+class P_MaterialSwitchObject;
+class P_VertexFormat;
 class P_Material {
 public:
     P_Material()=delete;
@@ -20,5 +26,67 @@ public:
     bool isOpaque() const;
     bool usesAlphaTest() const;
     bool isBlendingEnabled() const;
+    G_FColor const & getAmbientColor() const;
+    static G_FColor const & getDefaultFogColor();
+    static bool getDefaultFogEnable();
+    float getDetailOffset() const;
+    P_DeviceMaterialInfo * getDeviceMaterial() const;
+    G_FColor const & getDiffuseColor() const;
+    G_FColor const & getEmissiveColor() const;
+    static P_Material * getFirstMaterial();
+    G_FColor const & getFogColor() const;
+    P_MaterialInfo * getInfoBlock() const;
+    int getLayerCount() const;
+    unsigned int getLightingColorSource() const;
+    int getMappingCount() const;
+    P_MaterialSwitchObject * getMaterialSwitchObjectAfter() const;
+    P_MaterialSwitchObject * getMaterialSwitchObjectBefore() const;
+    static P_Material * getNextMaterial();
+    unsigned int getPassCount() const;
+    int getPipelineTextureCoordinateCount() const;
+    P_VertexFormat const & getPipelineVertexFormat() const;
+    static bool getRuntimeFogEnable();
+    static bool getRuntimeReverseCulling();
+    static bool getShadowMaterial();
+    unsigned int getSortPriority() const;
+    G_FColor const & getSpecularColor() const;
+    float getSpecularExponent() const;
+    float getTesselation() const;
+    unsigned int getUniqueID() const;
+    static bool getVisualizeOverdraw();
+    bool hasChanged() const;
+    bool isLightingEnabled() const;
+    bool isSpecularEnabled() const;
+    void setAlphaReference(unsigned char a0);
+    void setAmbientColor(G_FColor const & a0);
+    void setAmbientColor(float a0, float a1, float a2);
+    void setChanged(bool a0);
+    static void setDefaultFogColor(G_FColor const & a0);
+    static void setDefaultFogEnable(bool a0);
+    void setDetailOffset(float a0);
+    void setDiffuseColor(G_FColor const & a0);
+    void setDiffuseColor(float a0, float a1, float a2);
+    void setEmissiveColor(G_FColor const & a0);
+    void setEmissiveColor(float a0, float a1, float a2);
+    void setFogColor(G_FColor const & a0);
+    void setFogColor(float a0, float a1, float a2);
+    void setLightingColorSource(unsigned int a0);
+    void setMaterialSwitchObjectAfter(P_MaterialSwitchObject * a0);
+    void setMaterialSwitchObjectBefore(P_MaterialSwitchObject * a0);
+    void setPixelShaderFromFile(char const * a0);
+    static void setRuntimeFogEnable(bool a0);
+    static void setRuntimeReverseCulling(bool a0);
+    static void setShadowMaterial(bool a0);
+    void setSortPriority(unsigned int a0);
+    void setSpecularColor(G_FColor const & a0);
+    void setSpecularColor(float a0, float a1, float a2);
+    void setSpecularExponent(float a0);
+    void setTesselation(float a0);
+    void setTexture(unsigned int a0, P_Map * a1);
+    void setVertexShaderFromFile(char const * a0, P_VertexFormat const & a1);
+    static void setVisualizeOverdraw(bool a0);
+    bool usesFogging() const;
+    bool usesTextureProjection(int a0) const;
+    bool usesTextureTransformation(int a0) const;
 };
 }

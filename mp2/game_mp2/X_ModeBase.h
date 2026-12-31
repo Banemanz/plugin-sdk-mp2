@@ -5,6 +5,7 @@ namespace mp2 {
 class X_AudioInterface;
 class X_Input;
 class X_VideoInterface;
+class X_TimeUpdate;
 class X_ModeBase {
 public:
     X_ModeBase()=delete;
@@ -20,5 +21,7 @@ public:
     bool isFadingInDirect() const;
     bool isFadingOutDirect() const;
     void resetTimer();
+    X_TimeUpdate & accessTimeUpdate();
+    void setInputFocusDirect();
 };
 }

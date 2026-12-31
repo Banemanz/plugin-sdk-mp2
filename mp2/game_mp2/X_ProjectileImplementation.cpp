@@ -7,6 +7,7 @@ constexpr plugin::Binding bindings[]={
     {"?getGravity@X_ProjectileImplementation@@QBEABV?$M_Vector3Template@M@@XZ",0x98620,0xc310418d,0xffffffff},
     {"?isConstructed@X_ProjectileImplementation@@QBE_NXZ",0x985f0,0xc371418a,0xffffffff},
     {"?setGravity@X_ProjectileImplementation@@QAEXABV?$M_Vector3Template@M@@@Z",0x98600,0x0424448b,0xffffffff},
+    {"?setMaxSlopeAngle@X_ProjectileImplementation@@UAEXM@Z",0x98630,0xff114be9,0xffffffff},
 };
 }
 bool X_ProjectileImplementation::IsAvailable(const char* name) noexcept { return plugin::Available(module,bindings,sizeof(bindings)/sizeof(bindings[0]),name); }
@@ -21,5 +22,9 @@ bool X_ProjectileImplementation::isConstructed() const {
 void X_ProjectileImplementation::setGravity(M_Vector3Template<float> const & a0) {
     using Fn=void (__thiscall*)(X_ProjectileImplementation*, M_Vector3Template<float> const &);
     return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[2]))(this, a0);
+}
+void X_ProjectileImplementation::setMaxSlopeAngleDirect(float a0) {
+    using Fn=void (__thiscall*)(X_ProjectileImplementation*, float);
+    return reinterpret_cast<Fn>(plugin::RequireAddress(module,bindings[3]))(this, a0);
 }
 }
